@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-11-28T20:25:42Z",
+  "generated_at": "2026-11-29T20:45:52Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 63,
+    "available_snapshot_days": 64,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-11-21",
-      "end": "2026-11-28"
+      "start": "2026-11-22",
+      "end": "2026-11-29"
     },
     "latest_totals": {
-      "impression_count": 1397339,
-      "page_view_count": 57018,
-      "like_count": 39599,
-      "comment_count": 6683
+      "impression_count": 1404376,
+      "page_view_count": 57346,
+      "like_count": 39792,
+      "comment_count": 6715
     },
     "current_period_growth": {
-      "impression_count": 50763,
-      "page_view_count": 1647,
-      "like_count": 1061,
-      "comment_count": 235
+      "impression_count": 50039,
+      "page_view_count": 1756,
+      "like_count": 1091,
+      "comment_count": 222
     },
     "rates": {
-      "pv_per_impression_percent": 3.24,
-      "like_per_pv_percent": 64.42,
-      "comment_per_pv_percent": 14.27
+      "pv_per_impression_percent": 3.51,
+      "like_per_pv_percent": 62.13,
+      "comment_per_pv_percent": 12.64
     },
     "previous_period_growth": {
-      "impression_count": 76590,
-      "page_view_count": 2106,
-      "like_count": 1323,
-      "comment_count": 290
+      "impression_count": 73923,
+      "page_view_count": 1795,
+      "like_count": 1269,
+      "comment_count": 296
     },
     "period_comparison": {
       "impression_count": {
-        "current": 50763,
-        "previous": 76590,
-        "difference": -25827,
-        "change_percent": -33.7
+        "current": 50039,
+        "previous": 73923,
+        "difference": -23884,
+        "change_percent": -32.3
       },
       "page_view_count": {
-        "current": 1647,
-        "previous": 2106,
-        "difference": -459,
-        "change_percent": -21.8
+        "current": 1756,
+        "previous": 1795,
+        "difference": -39,
+        "change_percent": -2.2
       },
       "like_count": {
-        "current": 1061,
-        "previous": 1323,
-        "difference": -262,
-        "change_percent": -19.8
+        "current": 1091,
+        "previous": 1269,
+        "difference": -178,
+        "change_percent": -14.0
       },
       "comment_count": {
-        "current": 235,
-        "previous": 290,
-        "difference": -55,
-        "change_percent": -19.0
+        "current": 222,
+        "previous": 296,
+        "difference": -74,
+        "change_percent": -25.0
       }
     }
   },
@@ -68,42 +68,20 @@
           "published_at": "2026-11-18T10:42:12.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 6471,
-            "page_view_count": 66,
-            "like_count": 48,
-            "comment_count": 8
+            "impression_count": 6331,
+            "page_view_count": 57,
+            "like_count": 39,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 11716,
-            "page_view_count": 430,
-            "like_count": 285,
+            "impression_count": 12423,
+            "page_view_count": 438,
+            "like_count": 289,
             "comment_count": 89
-          }
-        },
-        {
-          "note_key": "ne3775e5a7d04",
-          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
-          "published_at": "2026-11-21T11:08:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 5256,
-            "page_view_count": 246,
-            "like_count": 164,
-            "comment_count": 46
-          },
-          "latest_totals": {
-            "impression_count": 6498,
-            "page_view_count": 312,
-            "like_count": 233,
-            "comment_count": 50
           }
         },
         {
@@ -113,19 +91,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-23",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3695,
-            "page_view_count": 307,
-            "like_count": 150,
-            "comment_count": 70
+            "impression_count": 4086,
+            "page_view_count": 331,
+            "like_count": 159,
+            "comment_count": 74
           },
           "latest_totals": {
-            "impression_count": 5364,
-            "page_view_count": 397,
-            "like_count": 228,
-            "comment_count": 77
+            "impression_count": 5755,
+            "page_view_count": 421,
+            "like_count": 237,
+            "comment_count": 81
           }
         },
         {
@@ -135,129 +113,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-25",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3461,
-            "page_view_count": 201,
-            "like_count": 110,
+            "impression_count": 4009,
+            "page_view_count": 212,
+            "like_count": 117,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4852,
-            "page_view_count": 257,
-            "like_count": 179,
+            "impression_count": 5400,
+            "page_view_count": 268,
+            "like_count": 186,
             "comment_count": 50
           }
         },
         {
-          "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
-          "published_at": "2026-11-08T10:56:55.000Z",
+          "note_key": "ne3775e5a7d04",
+          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
+          "published_at": "2026-11-21T11:08:03.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3139,
-            "page_view_count": 103,
-            "like_count": 86,
-            "comment_count": 17
+            "impression_count": 3706,
+            "page_view_count": 157,
+            "like_count": 85,
+            "comment_count": 21
           },
           "latest_totals": {
-            "impression_count": 13394,
-            "page_view_count": 471,
-            "like_count": 443,
-            "comment_count": 51
-          }
-        },
-        {
-          "note_key": "n64ec8f6150b4",
-          "title": "✨ハッピーライティングマラソンお題#71｜「なぜか惹かれる」と感じているものはありますか？",
-          "published_at": "2026-11-04T11:02:56.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2855,
-            "page_view_count": 2,
-            "like_count": 7,
-            "comment_count": 0
-          },
-          "latest_totals": {
-            "impression_count": 24025,
-            "page_view_count": 323,
-            "like_count": 269,
-            "comment_count": 47
-          }
-        },
-        {
-          "note_key": "nda77b1923f5b",
-          "title": "✨ハッピーライティングマラソンお題#73｜「最近、やってみてよかった」と思ったことは何ですか？",
-          "published_at": "2026-11-17T10:53:47.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2669,
-            "page_view_count": 25,
-            "like_count": 32,
-            "comment_count": 0
-          },
-          "latest_totals": {
-            "impression_count": 6841,
-            "page_view_count": 226,
-            "like_count": 198,
-            "comment_count": 43
-          }
-        },
-        {
-          "note_key": "n118ce03d0927",
-          "title": "🌱 スキのタネ研究所だより Vol.011",
-          "published_at": "2026-11-16T10:56:22.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2299,
-            "page_view_count": 22,
-            "like_count": 28,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 7781,
-            "page_view_count": 231,
-            "like_count": 205,
-            "comment_count": 40
-          }
-        },
-        {
-          "note_key": "n8fb3cec9e0db",
-          "title": "ガラスの中で🧴好きがつながった✨赤柴さんのボトルジオラマで四季を旅してみた🌸",
-          "published_at": "2026-11-20T10:07:39.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2215,
-            "page_view_count": 82,
-            "like_count": 42,
-            "comment_count": 12
-          },
-          "latest_totals": {
-            "impression_count": 4734,
-            "page_view_count": 253,
-            "like_count": 186,
-            "comment_count": 41
+            "impression_count": 6898,
+            "page_view_count": 324,
+            "like_count": 237,
+            "comment_count": 50
           }
         },
         {
@@ -267,19 +157,129 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-27",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2174,
-            "page_view_count": 66,
-            "like_count": 72,
+            "impression_count": 3259,
+            "page_view_count": 138,
+            "like_count": 124,
+            "comment_count": 23
+          },
+          "latest_totals": {
+            "impression_count": 4784,
+            "page_view_count": 209,
+            "like_count": 195,
+            "comment_count": 28
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 3154,
+            "page_view_count": 110,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 13897,
+            "page_view_count": 495,
+            "like_count": 454,
+            "comment_count": 55
+          }
+        },
+        {
+          "note_key": "nda77b1923f5b",
+          "title": "✨ハッピーライティングマラソンお題#73｜「最近、やってみてよかった」と思ったことは何ですか？",
+          "published_at": "2026-11-17T10:53:47.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 2408,
+            "page_view_count": 24,
+            "like_count": 23,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 7037,
+            "page_view_count": 229,
+            "like_count": 198,
+            "comment_count": 43
+          }
+        },
+        {
+          "note_key": "n64ec8f6150b4",
+          "title": "✨ハッピーライティングマラソンお題#71｜「なぜか惹かれる」と感じているものはありますか？",
+          "published_at": "2026-11-04T11:02:56.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 2166,
+            "page_view_count": 2,
+            "like_count": 7,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 24140,
+            "page_view_count": 323,
+            "like_count": 269,
+            "comment_count": 47
+          }
+        },
+        {
+          "note_key": "n118ce03d0927",
+          "title": "🌱 スキのタネ研究所だより Vol.011",
+          "published_at": "2026-11-16T10:56:22.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1998,
+            "page_view_count": 18,
+            "like_count": 20,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 7950,
+            "page_view_count": 234,
+            "like_count": 206,
+            "comment_count": 40
+          }
+        },
+        {
+          "note_key": "n4a5a519ed19f",
+          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "published_at": "2026-11-06T10:10:00.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1705,
+            "page_view_count": 121,
+            "like_count": 17,
             "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 3699,
-            "page_view_count": 137,
-            "like_count": 143,
-            "comment_count": 9
+            "impression_count": 21999,
+            "page_view_count": 854,
+            "like_count": 325,
+            "comment_count": 113
           }
         }
       ],
@@ -291,41 +291,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-23",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3695,
-            "page_view_count": 307,
-            "like_count": 150,
-            "comment_count": 70
+            "impression_count": 4086,
+            "page_view_count": 331,
+            "like_count": 159,
+            "comment_count": 74
           },
           "latest_totals": {
-            "impression_count": 5364,
-            "page_view_count": 397,
-            "like_count": 228,
-            "comment_count": 77
-          }
-        },
-        {
-          "note_key": "ne3775e5a7d04",
-          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
-          "published_at": "2026-11-21T11:08:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 5256,
-            "page_view_count": 246,
-            "like_count": 164,
-            "comment_count": 46
-          },
-          "latest_totals": {
-            "impression_count": 6498,
-            "page_view_count": 312,
-            "like_count": 233,
-            "comment_count": 50
+            "impression_count": 5755,
+            "page_view_count": 421,
+            "like_count": 237,
+            "comment_count": 81
           }
         },
         {
@@ -335,19 +313,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-25",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3461,
-            "page_view_count": 201,
-            "like_count": 110,
+            "impression_count": 4009,
+            "page_view_count": 212,
+            "like_count": 117,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4852,
-            "page_view_count": 257,
-            "like_count": 179,
+            "impression_count": 5400,
+            "page_view_count": 268,
+            "like_count": 186,
             "comment_count": 50
+          }
+        },
+        {
+          "note_key": "ne3775e5a7d04",
+          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
+          "published_at": "2026-11-21T11:08:03.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 3706,
+            "page_view_count": 157,
+            "like_count": 85,
+            "comment_count": 21
+          },
+          "latest_totals": {
+            "impression_count": 6898,
+            "page_view_count": 324,
+            "like_count": 237,
+            "comment_count": 50
+          }
+        },
+        {
+          "note_key": "n855127fa102f",
+          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
+          "published_at": "2026-11-27T11:13:02.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-27",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 3259,
+            "page_view_count": 138,
+            "like_count": 124,
+            "comment_count": 23
+          },
+          "latest_totals": {
+            "impression_count": 4784,
+            "page_view_count": 209,
+            "like_count": 195,
+            "comment_count": 28
           }
         },
         {
@@ -356,19 +378,19 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2057,
-            "page_view_count": 128,
-            "like_count": 14,
-            "comment_count": 5
+            "impression_count": 1705,
+            "page_view_count": 121,
+            "like_count": 17,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 21867,
-            "page_view_count": 839,
-            "like_count": 321,
+            "impression_count": 21999,
+            "page_view_count": 854,
+            "like_count": 325,
             "comment_count": 113
           }
         },
@@ -378,42 +400,20 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3139,
-            "page_view_count": 103,
-            "like_count": 86,
-            "comment_count": 17
+            "impression_count": 3154,
+            "page_view_count": 110,
+            "like_count": 81,
+            "comment_count": 16
           },
           "latest_totals": {
-            "impression_count": 13394,
-            "page_view_count": 471,
-            "like_count": 443,
-            "comment_count": 51
-          }
-        },
-        {
-          "note_key": "n8fb3cec9e0db",
-          "title": "ガラスの中で🧴好きがつながった✨赤柴さんのボトルジオラマで四季を旅してみた🌸",
-          "published_at": "2026-11-20T10:07:39.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2215,
-            "page_view_count": 82,
-            "like_count": 42,
-            "comment_count": 12
-          },
-          "latest_totals": {
-            "impression_count": 4734,
-            "page_view_count": 253,
-            "like_count": 186,
-            "comment_count": 41
+            "impression_count": 13897,
+            "page_view_count": 495,
+            "like_count": 454,
+            "comment_count": 55
           }
         },
         {
@@ -422,20 +422,110 @@
           "published_at": "2026-11-18T10:42:12.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 6471,
-            "page_view_count": 66,
-            "like_count": 48,
-            "comment_count": 8
+            "impression_count": 6331,
+            "page_view_count": 57,
+            "like_count": 39,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 11716,
-            "page_view_count": 430,
-            "like_count": 285,
+            "impression_count": 12423,
+            "page_view_count": 438,
+            "like_count": 289,
             "comment_count": 89
+          }
+        },
+        {
+          "note_key": "n8fb3cec9e0db",
+          "title": "ガラスの中で🧴好きがつながった✨赤柴さんのボトルジオラマで四季を旅してみた🌸",
+          "published_at": "2026-11-20T10:07:39.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1674,
+            "page_view_count": 57,
+            "like_count": 28,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 4930,
+            "page_view_count": 256,
+            "like_count": 188,
+            "comment_count": 41
+          }
+        },
+        {
+          "note_key": "nda77b1923f5b",
+          "title": "✨ハッピーライティングマラソンお題#73｜「最近、やってみてよかった」と思ったことは何ですか？",
+          "published_at": "2026-11-17T10:53:47.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 2408,
+            "page_view_count": 24,
+            "like_count": 23,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 7037,
+            "page_view_count": 229,
+            "like_count": 198,
+            "comment_count": 43
+          }
+        },
+        {
+          "note_key": "n29d242464fac",
+          "title": "✨LEDマスクを2週間使ってみた！肌の変化は？お風呂上がりの10分が習慣になるまで〜🌸",
+          "published_at": "2026-11-15T10:30:32.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1036,
+            "page_view_count": 23,
+            "like_count": 11,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 6016,
+            "page_view_count": 204,
+            "like_count": 171,
+            "comment_count": 33
+          }
+        }
+      ],
+      "like_count": [
+        {
+          "note_key": "n8e6202081799",
+          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
+          "published_at": "2026-11-23T10:39:37.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-23",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 4086,
+            "page_view_count": 331,
+            "like_count": 159,
+            "comment_count": 74
+          },
+          "latest_totals": {
+            "impression_count": 5755,
+            "page_view_count": 421,
+            "like_count": 237,
+            "comment_count": 81
           }
         },
         {
@@ -445,109 +535,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-27",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2174,
-            "page_view_count": 66,
-            "like_count": 72,
-            "comment_count": 4
+            "impression_count": 3259,
+            "page_view_count": 138,
+            "like_count": 124,
+            "comment_count": 23
           },
           "latest_totals": {
-            "impression_count": 3699,
-            "page_view_count": 137,
-            "like_count": 143,
-            "comment_count": 9
-          }
-        },
-        {
-          "note_key": "nda77b1923f5b",
-          "title": "✨ハッピーライティングマラソンお題#73｜「最近、やってみてよかった」と思ったことは何ですか？",
-          "published_at": "2026-11-17T10:53:47.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2669,
-            "page_view_count": 25,
-            "like_count": 32,
-            "comment_count": 0
-          },
-          "latest_totals": {
-            "impression_count": 6841,
-            "page_view_count": 226,
-            "like_count": 198,
-            "comment_count": 43
-          }
-        },
-        {
-          "note_key": "n118ce03d0927",
-          "title": "🌱 スキのタネ研究所だより Vol.011",
-          "published_at": "2026-11-16T10:56:22.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2299,
-            "page_view_count": 22,
-            "like_count": 28,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 7781,
-            "page_view_count": 231,
-            "like_count": 205,
-            "comment_count": 40
-          }
-        }
-      ],
-      "like_count": [
-        {
-          "note_key": "ne3775e5a7d04",
-          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
-          "published_at": "2026-11-21T11:08:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 5256,
-            "page_view_count": 246,
-            "like_count": 164,
-            "comment_count": 46
-          },
-          "latest_totals": {
-            "impression_count": 6498,
-            "page_view_count": 312,
-            "like_count": 233,
-            "comment_count": 50
-          }
-        },
-        {
-          "note_key": "n8e6202081799",
-          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
-          "published_at": "2026-11-23T10:39:37.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-23",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 3695,
-            "page_view_count": 307,
-            "like_count": 150,
-            "comment_count": 70
-          },
-          "latest_totals": {
-            "impression_count": 5364,
-            "page_view_count": 397,
-            "like_count": 228,
-            "comment_count": 77
+            "impression_count": 4784,
+            "page_view_count": 209,
+            "like_count": 195,
+            "comment_count": 28
           }
         },
         {
@@ -557,18 +557,40 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-25",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3461,
-            "page_view_count": 201,
-            "like_count": 110,
+            "impression_count": 4009,
+            "page_view_count": 212,
+            "like_count": 117,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4852,
-            "page_view_count": 257,
-            "like_count": 179,
+            "impression_count": 5400,
+            "page_view_count": 268,
+            "like_count": 186,
+            "comment_count": 50
+          }
+        },
+        {
+          "note_key": "ne3775e5a7d04",
+          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
+          "published_at": "2026-11-21T11:08:03.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 3706,
+            "page_view_count": 157,
+            "like_count": 85,
+            "comment_count": 21
+          },
+          "latest_totals": {
+            "impression_count": 6898,
+            "page_view_count": 324,
+            "like_count": 237,
             "comment_count": 50
           }
         },
@@ -578,42 +600,20 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3139,
-            "page_view_count": 103,
-            "like_count": 86,
-            "comment_count": 17
+            "impression_count": 3154,
+            "page_view_count": 110,
+            "like_count": 81,
+            "comment_count": 16
           },
           "latest_totals": {
-            "impression_count": 13394,
-            "page_view_count": 471,
-            "like_count": 443,
-            "comment_count": 51
-          }
-        },
-        {
-          "note_key": "n855127fa102f",
-          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
-          "published_at": "2026-11-27T11:13:02.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-27",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2174,
-            "page_view_count": 66,
-            "like_count": 72,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 3699,
-            "page_view_count": 137,
-            "like_count": 143,
-            "comment_count": 9
+            "impression_count": 13897,
+            "page_view_count": 495,
+            "like_count": 454,
+            "comment_count": 55
           }
         },
         {
@@ -622,19 +622,19 @@
           "published_at": "2026-11-18T10:42:12.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 6471,
-            "page_view_count": 66,
-            "like_count": 48,
-            "comment_count": 8
+            "impression_count": 6331,
+            "page_view_count": 57,
+            "like_count": 39,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 11716,
-            "page_view_count": 430,
-            "like_count": 285,
+            "impression_count": 12423,
+            "page_view_count": 438,
+            "like_count": 289,
             "comment_count": 89
           }
         },
@@ -644,19 +644,19 @@
           "published_at": "2026-11-20T10:07:39.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2215,
-            "page_view_count": 82,
-            "like_count": 42,
-            "comment_count": 12
+            "impression_count": 1674,
+            "page_view_count": 57,
+            "like_count": 28,
+            "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 4734,
-            "page_view_count": 253,
-            "like_count": 186,
+            "impression_count": 4930,
+            "page_view_count": 256,
+            "like_count": 188,
             "comment_count": 41
           }
         },
@@ -666,18 +666,18 @@
           "published_at": "2026-11-17T10:53:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2669,
-            "page_view_count": 25,
-            "like_count": 32,
+            "impression_count": 2408,
+            "page_view_count": 24,
+            "like_count": 23,
             "comment_count": 0
           },
           "latest_totals": {
-            "impression_count": 6841,
-            "page_view_count": 226,
+            "impression_count": 7037,
+            "page_view_count": 229,
             "like_count": 198,
             "comment_count": 43
           }
@@ -688,19 +688,19 @@
           "published_at": "2026-11-16T10:56:22.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2299,
-            "page_view_count": 22,
-            "like_count": 28,
-            "comment_count": 4
+            "impression_count": 1998,
+            "page_view_count": 18,
+            "like_count": 20,
+            "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 7781,
-            "page_view_count": 231,
-            "like_count": 205,
+            "impression_count": 7950,
+            "page_view_count": 234,
+            "like_count": 206,
             "comment_count": 40
           }
         },
@@ -710,19 +710,19 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2057,
-            "page_view_count": 128,
-            "like_count": 14,
-            "comment_count": 5
+            "impression_count": 1705,
+            "page_view_count": 121,
+            "like_count": 17,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 21867,
-            "page_view_count": 839,
-            "like_count": 321,
+            "impression_count": 21999,
+            "page_view_count": 854,
+            "like_count": 325,
             "comment_count": 113
           }
         }
@@ -735,19 +735,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-23",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3695,
-            "page_view_count": 307,
-            "like_count": 150,
-            "comment_count": 70
+            "impression_count": 4086,
+            "page_view_count": 331,
+            "like_count": 159,
+            "comment_count": 74
           },
           "latest_totals": {
-            "impression_count": 5364,
-            "page_view_count": 397,
-            "like_count": 228,
-            "comment_count": 77
+            "impression_count": 5755,
+            "page_view_count": 421,
+            "like_count": 237,
+            "comment_count": 81
           }
         },
         {
@@ -757,151 +757,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-25",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 3461,
-            "page_view_count": 201,
-            "like_count": 110,
+            "impression_count": 4009,
+            "page_view_count": 212,
+            "like_count": 117,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4852,
-            "page_view_count": 257,
-            "like_count": 179,
-            "comment_count": 50
-          }
-        },
-        {
-          "note_key": "ne3775e5a7d04",
-          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
-          "published_at": "2026-11-21T11:08:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 5256,
-            "page_view_count": 246,
-            "like_count": 164,
-            "comment_count": 46
-          },
-          "latest_totals": {
-            "impression_count": 6498,
-            "page_view_count": 312,
-            "like_count": 233,
-            "comment_count": 50
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 3139,
-            "page_view_count": 103,
-            "like_count": 86,
-            "comment_count": 17
-          },
-          "latest_totals": {
-            "impression_count": 13394,
-            "page_view_count": 471,
-            "like_count": 443,
-            "comment_count": 51
-          }
-        },
-        {
-          "note_key": "n8fb3cec9e0db",
-          "title": "ガラスの中で🧴好きがつながった✨赤柴さんのボトルジオラマで四季を旅してみた🌸",
-          "published_at": "2026-11-20T10:07:39.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2215,
-            "page_view_count": 82,
-            "like_count": 42,
-            "comment_count": 12
-          },
-          "latest_totals": {
-            "impression_count": 4734,
-            "page_view_count": 253,
+            "impression_count": 5400,
+            "page_view_count": 268,
             "like_count": 186,
-            "comment_count": 41
-          }
-        },
-        {
-          "note_key": "n120530a2b957",
-          "title": "🍂秋といえば食べ物ばっかり！？🤣 8本作って挑戦した 7秒の物語｜スキ動画コンテスト秋の陣",
-          "published_at": "2026-11-18T10:42:12.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 6471,
-            "page_view_count": 66,
-            "like_count": 48,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 11716,
-            "page_view_count": 430,
-            "like_count": 285,
-            "comment_count": 89
-          }
-        },
-        {
-          "note_key": "n4a5a519ed19f",
-          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
-          "published_at": "2026-11-06T10:10:00.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2057,
-            "page_view_count": 128,
-            "like_count": 14,
-            "comment_count": 5
-          },
-          "latest_totals": {
-            "impression_count": 21867,
-            "page_view_count": 839,
-            "like_count": 321,
-            "comment_count": 113
-          }
-        },
-        {
-          "note_key": "n118ce03d0927",
-          "title": "🌱 スキのタネ研究所だより Vol.011",
-          "published_at": "2026-11-16T10:56:22.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
-          },
-          "growth": {
-            "impression_count": 2299,
-            "page_view_count": 22,
-            "like_count": 28,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 7781,
-            "page_view_count": 231,
-            "like_count": 205,
-            "comment_count": 40
+            "comment_count": 50
           }
         },
         {
@@ -911,41 +779,173 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-27",
-            "end": "2026-11-28"
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 2174,
-            "page_view_count": 66,
-            "like_count": 72,
-            "comment_count": 4
+            "impression_count": 3259,
+            "page_view_count": 138,
+            "like_count": 124,
+            "comment_count": 23
           },
           "latest_totals": {
-            "impression_count": 3699,
-            "page_view_count": 137,
-            "like_count": 143,
-            "comment_count": 9
+            "impression_count": 4784,
+            "page_view_count": 209,
+            "like_count": 195,
+            "comment_count": 28
           }
         },
         {
-          "note_key": "n4775e8e4608a",
-          "title": "✨ 活動休止前の最後の一歩❣️素敵なプレゼントを受け取って🎁",
-          "published_at": "2026-11-14T10:33:35.000Z",
+          "note_key": "ne3775e5a7d04",
+          "title": "🌟もしも私がベルサイユに転生したら🌹〜憧れのオスカルに変身！ 舞踏会から絵本まで、AIと遊んでみた〜",
+          "published_at": "2026-11-21T11:08:03.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-21",
-            "end": "2026-11-28"
+            "start": "2026-11-22",
+            "end": "2026-11-29"
           },
           "growth": {
-            "impression_count": 728,
-            "page_view_count": 19,
-            "like_count": 6,
-            "comment_count": 3
+            "impression_count": 3706,
+            "page_view_count": 157,
+            "like_count": 85,
+            "comment_count": 21
           },
           "latest_totals": {
-            "impression_count": 5950,
-            "page_view_count": 292,
-            "like_count": 176,
-            "comment_count": 34
+            "impression_count": 6898,
+            "page_view_count": 324,
+            "like_count": 237,
+            "comment_count": 50
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 3154,
+            "page_view_count": 110,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 13897,
+            "page_view_count": 495,
+            "like_count": 454,
+            "comment_count": 55
+          }
+        },
+        {
+          "note_key": "n8fb3cec9e0db",
+          "title": "ガラスの中で🧴好きがつながった✨赤柴さんのボトルジオラマで四季を旅してみた🌸",
+          "published_at": "2026-11-20T10:07:39.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1674,
+            "page_view_count": 57,
+            "like_count": 28,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 4930,
+            "page_view_count": 256,
+            "like_count": 188,
+            "comment_count": 41
+          }
+        },
+        {
+          "note_key": "n4a5a519ed19f",
+          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "published_at": "2026-11-06T10:10:00.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1705,
+            "page_view_count": 121,
+            "like_count": 17,
+            "comment_count": 4
+          },
+          "latest_totals": {
+            "impression_count": 21999,
+            "page_view_count": 854,
+            "like_count": 325,
+            "comment_count": 113
+          }
+        },
+        {
+          "note_key": "n120530a2b957",
+          "title": "🍂秋といえば食べ物ばっかり！？🤣 8本作って挑戦した 7秒の物語｜スキ動画コンテスト秋の陣",
+          "published_at": "2026-11-18T10:42:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 6331,
+            "page_view_count": 57,
+            "like_count": 39,
+            "comment_count": 4
+          },
+          "latest_totals": {
+            "impression_count": 12423,
+            "page_view_count": 438,
+            "like_count": 289,
+            "comment_count": 89
+          }
+        },
+        {
+          "note_key": "n8573001cd0ab",
+          "title": "写本模写、できたよーーーー！！金箔失敗からの怒涛の２週間💦",
+          "published_at": "2026-10-24T10:51:05.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 201,
+            "page_view_count": 10,
+            "like_count": 2,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 7162,
+            "page_view_count": 372,
+            "like_count": 210,
+            "comment_count": 65
+          }
+        },
+        {
+          "note_key": "n118ce03d0927",
+          "title": "🌱 スキのタネ研究所だより Vol.011",
+          "published_at": "2026-11-16T10:56:22.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-29"
+          },
+          "growth": {
+            "impression_count": 1998,
+            "page_view_count": 18,
+            "like_count": 20,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 7950,
+            "page_view_count": 234,
+            "like_count": 206,
+            "comment_count": 40
           }
         }
       ]
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +50,763、PV +1,647、スキ +1,061、コメント +235。"
+      "text": "期間中にインプレッション +50,039、PV +1,756、スキ +1,091、コメント +222。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて21.8%減少。"
+      "text": "PVの増加量は前の7日間と比べて2.2%減少。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて33.7%減少。"
+      "text": "インプレッションの増加量は前の7日間と比べて32.3%減少。"
     },
     {
       "type": "top_article",
       "note_key": "n8e6202081799",
-      "text": "期間中もっともPVが伸びた記事は「✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄」で +307PV。"
+      "text": "期間中もっともPVが伸びた記事は「✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄」で +331PV。"
     }
   ]
 }
