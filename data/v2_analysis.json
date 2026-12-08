@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-06T20:47:08Z",
+  "generated_at": "2026-12-08T02:25:07Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 70,
+    "available_snapshot_days": 71,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-11-28",
-      "end": "2026-12-06"
+      "start": "2026-11-29",
+      "end": "2026-12-08"
     },
     "latest_totals": {
-      "impression_count": 1451715,
-      "page_view_count": 59042,
-      "like_count": 40851,
-      "comment_count": 6947
+      "impression_count": 1459811,
+      "page_view_count": 59395,
+      "like_count": 41051,
+      "comment_count": 7018
     },
     "current_period_growth": {
-      "impression_count": 54376,
-      "page_view_count": 2024,
-      "like_count": 1252,
-      "comment_count": 264
+      "impression_count": 55435,
+      "page_view_count": 2049,
+      "like_count": 1259,
+      "comment_count": 303
     },
     "rates": {
-      "pv_per_impression_percent": 3.72,
-      "like_per_pv_percent": 61.86,
-      "comment_per_pv_percent": 13.04
+      "pv_per_impression_percent": 3.7,
+      "like_per_pv_percent": 61.44,
+      "comment_per_pv_percent": 14.79
     },
     "previous_period_growth": {
-      "impression_count": 50763,
-      "page_view_count": 1647,
-      "like_count": 1061,
-      "comment_count": 235
+      "impression_count": 50039,
+      "page_view_count": 1756,
+      "like_count": 1091,
+      "comment_count": 222
     },
     "period_comparison": {
       "impression_count": {
-        "current": 54376,
-        "previous": 50763,
-        "difference": 3613,
-        "change_percent": 7.1
+        "current": 55435,
+        "previous": 50039,
+        "difference": 5396,
+        "change_percent": 10.8
       },
       "page_view_count": {
-        "current": 2024,
-        "previous": 1647,
-        "difference": 377,
-        "change_percent": 22.9
+        "current": 2049,
+        "previous": 1756,
+        "difference": 293,
+        "change_percent": 16.7
       },
       "like_count": {
-        "current": 1252,
-        "previous": 1061,
-        "difference": 191,
-        "change_percent": 18.0
+        "current": 1259,
+        "previous": 1091,
+        "difference": 168,
+        "change_percent": 15.4
       },
       "comment_count": {
-        "current": 264,
-        "previous": 235,
-        "difference": 29,
-        "change_percent": 12.3
+        "current": 303,
+        "previous": 222,
+        "difference": 81,
+        "change_percent": 36.5
       }
     }
   },
@@ -69,18 +69,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-29",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 6988,
-            "page_view_count": 194,
-            "like_count": 127,
+            "impression_count": 7745,
+            "page_view_count": 208,
+            "like_count": 132,
             "comment_count": 37
           },
           "latest_totals": {
-            "impression_count": 8508,
-            "page_view_count": 291,
-            "like_count": 218,
+            "impression_count": 9265,
+            "page_view_count": 305,
+            "like_count": 223,
             "comment_count": 42
           }
         },
@@ -91,19 +91,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-01",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 214,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 219,
+            "comment_count": 53
           },
           "latest_totals": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 238,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 243,
+            "comment_count": 53
           }
         },
         {
@@ -113,129 +113,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-03",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 4972,
-            "page_view_count": 232,
-            "like_count": 139,
-            "comment_count": 47
+            "impression_count": 5662,
+            "page_view_count": 264,
+            "like_count": 153,
+            "comment_count": 55
           },
           "latest_totals": {
-            "impression_count": 6169,
-            "page_view_count": 282,
-            "like_count": 220,
-            "comment_count": 57
-          }
-        },
-        {
-          "note_key": "n855127fa102f",
-          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
-          "published_at": "2026-11-27T11:13:02.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3663,
-            "page_view_count": 162,
-            "like_count": 103,
-            "comment_count": 33
-          },
-          "latest_totals": {
-            "impression_count": 7362,
-            "page_view_count": 299,
-            "like_count": 246,
-            "comment_count": 42
-          }
-        },
-        {
-          "note_key": "n120530a2b957",
-          "title": "🍂秋といえば食べ物ばっかり！？🤣 8本作って挑戦した 7秒の物語｜スキ動画コンテスト秋の陣",
-          "published_at": "2026-11-18T10:42:12.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3538,
-            "page_view_count": 40,
-            "like_count": 20,
-            "comment_count": 2
-          },
-          "latest_totals": {
-            "impression_count": 15254,
-            "page_view_count": 470,
-            "like_count": 305,
-            "comment_count": 91
-          }
-        },
-        {
-          "note_key": "n5fd444b06943",
-          "title": "📕境界の図書館｜心のトランジットラウンジ＃03🌙まだ始まらない物語と、魔術師の夜🃏",
-          "published_at": "2026-11-25T10:32:19.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3142,
-            "page_view_count": 62,
-            "like_count": 34,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 7994,
-            "page_view_count": 319,
-            "like_count": 213,
-            "comment_count": 54
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3070,
-            "page_view_count": 112,
-            "like_count": 79,
-            "comment_count": 16
-          },
-          "latest_totals": {
-            "impression_count": 16464,
-            "page_view_count": 583,
-            "like_count": 522,
-            "comment_count": 67
-          }
-        },
-        {
-          "note_key": "n8e6202081799",
-          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
-          "published_at": "2026-11-23T10:39:37.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 2296,
-            "page_view_count": 93,
-            "like_count": 25,
-            "comment_count": 6
-          },
-          "latest_totals": {
-            "impression_count": 7660,
-            "page_view_count": 490,
-            "like_count": 253,
-            "comment_count": 83
+            "impression_count": 6859,
+            "page_view_count": 314,
+            "like_count": 234,
+            "comment_count": 65
           }
         },
         {
@@ -245,19 +135,129 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-05",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2293,
-            "page_view_count": 141,
-            "like_count": 90,
-            "comment_count": 38
+            "impression_count": 4940,
+            "page_view_count": 264,
+            "like_count": 143,
+            "comment_count": 75
           },
           "latest_totals": {
-            "impression_count": 3665,
-            "page_view_count": 219,
-            "like_count": 163,
-            "comment_count": 46
+            "impression_count": 6312,
+            "page_view_count": 342,
+            "like_count": 216,
+            "comment_count": 83
+          }
+        },
+        {
+          "note_key": "n120530a2b957",
+          "title": "🍂秋といえば食べ物ばっかり！？🤣 8本作って挑戦した 7秒の物語｜スキ動画コンテスト秋の陣",
+          "published_at": "2026-11-18T10:42:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 3046,
+            "page_view_count": 34,
+            "like_count": 18,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 15469,
+            "page_view_count": 472,
+            "like_count": 307,
+            "comment_count": 91
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2878,
+            "page_view_count": 99,
+            "like_count": 73,
+            "comment_count": 14
+          },
+          "latest_totals": {
+            "impression_count": 16775,
+            "page_view_count": 594,
+            "like_count": 527,
+            "comment_count": 69
+          }
+        },
+        {
+          "note_key": "n855127fa102f",
+          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
+          "published_at": "2026-11-27T11:13:02.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2789,
+            "page_view_count": 95,
+            "like_count": 53,
+            "comment_count": 14
+          },
+          "latest_totals": {
+            "impression_count": 7573,
+            "page_view_count": 304,
+            "like_count": 248,
+            "comment_count": 42
+          }
+        },
+        {
+          "note_key": "n5fd444b06943",
+          "title": "📕境界の図書館｜心のトランジットラウンジ＃03🌙まだ始まらない物語と、魔術師の夜🃏",
+          "published_at": "2026-11-25T10:32:19.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2785,
+            "page_view_count": 51,
+            "like_count": 27,
+            "comment_count": 4
+          },
+          "latest_totals": {
+            "impression_count": 8185,
+            "page_view_count": 319,
+            "like_count": 213,
+            "comment_count": 54
+          }
+        },
+        {
+          "note_key": "n8e6202081799",
+          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
+          "published_at": "2026-11-23T10:39:37.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 1982,
+            "page_view_count": 75,
+            "like_count": 17,
+            "comment_count": 5
+          },
+          "latest_totals": {
+            "impression_count": 7737,
+            "page_view_count": 496,
+            "like_count": 254,
+            "comment_count": 86
           }
         },
         {
@@ -266,18 +266,18 @@
           "published_at": "2026-11-15T10:30:32.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 1564,
-            "page_view_count": 24,
-            "like_count": 13,
+            "impression_count": 1584,
+            "page_view_count": 21,
+            "like_count": 10,
             "comment_count": 0
           },
           "latest_totals": {
-            "impression_count": 7467,
-            "page_view_count": 222,
+            "impression_count": 7600,
+            "page_view_count": 225,
             "like_count": 181,
             "comment_count": 33
           }
@@ -291,19 +291,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-01",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 214,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 219,
+            "comment_count": 53
           },
           "latest_totals": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 238,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 243,
+            "comment_count": 53
           }
         },
         {
@@ -313,63 +313,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-03",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 4972,
-            "page_view_count": 232,
-            "like_count": 139,
-            "comment_count": 47
+            "impression_count": 5662,
+            "page_view_count": 264,
+            "like_count": 153,
+            "comment_count": 55
           },
           "latest_totals": {
-            "impression_count": 6169,
-            "page_view_count": 282,
-            "like_count": 220,
-            "comment_count": 57
-          }
-        },
-        {
-          "note_key": "nbc5f90f1b2e1",
-          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
-          "published_at": "2026-11-29T10:31:41.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-29",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 6988,
-            "page_view_count": 194,
-            "like_count": 127,
-            "comment_count": 37
-          },
-          "latest_totals": {
-            "impression_count": 8508,
-            "page_view_count": 291,
-            "like_count": 218,
-            "comment_count": 42
-          }
-        },
-        {
-          "note_key": "n855127fa102f",
-          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
-          "published_at": "2026-11-27T11:13:02.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3663,
-            "page_view_count": 162,
-            "like_count": 103,
-            "comment_count": 33
-          },
-          "latest_totals": {
-            "impression_count": 7362,
-            "page_view_count": 299,
-            "like_count": 246,
-            "comment_count": 42
+            "impression_count": 6859,
+            "page_view_count": 314,
+            "like_count": 234,
+            "comment_count": 65
           }
         },
         {
@@ -379,19 +335,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-05",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2293,
-            "page_view_count": 141,
-            "like_count": 90,
-            "comment_count": 38
+            "impression_count": 4940,
+            "page_view_count": 264,
+            "like_count": 143,
+            "comment_count": 75
           },
           "latest_totals": {
-            "impression_count": 3665,
-            "page_view_count": 219,
-            "like_count": 163,
-            "comment_count": 46
+            "impression_count": 6312,
+            "page_view_count": 342,
+            "like_count": 216,
+            "comment_count": 83
+          }
+        },
+        {
+          "note_key": "nbc5f90f1b2e1",
+          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
+          "published_at": "2026-11-29T10:31:41.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 7745,
+            "page_view_count": 208,
+            "like_count": 132,
+            "comment_count": 37
+          },
+          "latest_totals": {
+            "impression_count": 9265,
+            "page_view_count": 305,
+            "like_count": 223,
+            "comment_count": 42
           }
         },
         {
@@ -400,20 +378,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3070,
-            "page_view_count": 112,
-            "like_count": 79,
-            "comment_count": 16
+            "impression_count": 2878,
+            "page_view_count": 99,
+            "like_count": 73,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 16464,
-            "page_view_count": 583,
-            "like_count": 522,
-            "comment_count": 67
+            "impression_count": 16775,
+            "page_view_count": 594,
+            "like_count": 527,
+            "comment_count": 69
+          }
+        },
+        {
+          "note_key": "n855127fa102f",
+          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
+          "published_at": "2026-11-27T11:13:02.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2789,
+            "page_view_count": 95,
+            "like_count": 53,
+            "comment_count": 14
+          },
+          "latest_totals": {
+            "impression_count": 7573,
+            "page_view_count": 304,
+            "like_count": 248,
+            "comment_count": 42
           }
         },
         {
@@ -422,18 +422,18 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 743,
-            "page_view_count": 96,
-            "like_count": 22,
+            "impression_count": 668,
+            "page_view_count": 82,
+            "like_count": 18,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 22610,
-            "page_view_count": 935,
+            "impression_count": 22667,
+            "page_view_count": 936,
             "like_count": 343,
             "comment_count": 115
           }
@@ -444,42 +444,20 @@
           "published_at": "2026-11-23T10:39:37.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2296,
-            "page_view_count": 93,
-            "like_count": 25,
-            "comment_count": 6
+            "impression_count": 1982,
+            "page_view_count": 75,
+            "like_count": 17,
+            "comment_count": 5
           },
           "latest_totals": {
-            "impression_count": 7660,
-            "page_view_count": 490,
-            "like_count": 253,
-            "comment_count": 83
-          }
-        },
-        {
-          "note_key": "n5fd444b06943",
-          "title": "📕境界の図書館｜心のトランジットラウンジ＃03🌙まだ始まらない物語と、魔術師の夜🃏",
-          "published_at": "2026-11-25T10:32:19.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3142,
-            "page_view_count": 62,
-            "like_count": 34,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 7994,
-            "page_view_count": 319,
-            "like_count": 213,
-            "comment_count": 54
+            "impression_count": 7737,
+            "page_view_count": 496,
+            "like_count": 254,
+            "comment_count": 86
           }
         },
         {
@@ -488,20 +466,42 @@
           "published_at": "2026-11-20T10:07:39.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 883,
-            "page_view_count": 45,
+            "impression_count": 729,
+            "page_view_count": 59,
             "like_count": 12,
-            "comment_count": 0
+            "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 5617,
-            "page_view_count": 298,
-            "like_count": 198,
-            "comment_count": 41
+            "impression_count": 5659,
+            "page_view_count": 315,
+            "like_count": 200,
+            "comment_count": 43
+          }
+        },
+        {
+          "note_key": "n5fd444b06943",
+          "title": "📕境界の図書館｜心のトランジットラウンジ＃03🌙まだ始まらない物語と、魔術師の夜🃏",
+          "published_at": "2026-11-25T10:32:19.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2785,
+            "page_view_count": 51,
+            "like_count": 27,
+            "comment_count": 4
+          },
+          "latest_totals": {
+            "impression_count": 8185,
+            "page_view_count": 319,
+            "like_count": 213,
+            "comment_count": 54
           }
         }
       ],
@@ -513,19 +513,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-01",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 214,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 219,
+            "comment_count": 53
           },
           "latest_totals": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 238,
-            "comment_count": 51
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 243,
+            "comment_count": 53
           }
         },
         {
@@ -535,63 +535,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-03",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 4972,
-            "page_view_count": 232,
-            "like_count": 139,
-            "comment_count": 47
+            "impression_count": 5662,
+            "page_view_count": 264,
+            "like_count": 153,
+            "comment_count": 55
           },
           "latest_totals": {
-            "impression_count": 6169,
-            "page_view_count": 282,
-            "like_count": 220,
-            "comment_count": 57
-          }
-        },
-        {
-          "note_key": "nbc5f90f1b2e1",
-          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
-          "published_at": "2026-11-29T10:31:41.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-29",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 6988,
-            "page_view_count": 194,
-            "like_count": 127,
-            "comment_count": 37
-          },
-          "latest_totals": {
-            "impression_count": 8508,
-            "page_view_count": 291,
-            "like_count": 218,
-            "comment_count": 42
-          }
-        },
-        {
-          "note_key": "n855127fa102f",
-          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
-          "published_at": "2026-11-27T11:13:02.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3663,
-            "page_view_count": 162,
-            "like_count": 103,
-            "comment_count": 33
-          },
-          "latest_totals": {
-            "impression_count": 7362,
-            "page_view_count": 299,
-            "like_count": 246,
-            "comment_count": 42
+            "impression_count": 6859,
+            "page_view_count": 314,
+            "like_count": 234,
+            "comment_count": 65
           }
         },
         {
@@ -601,19 +557,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-05",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2293,
-            "page_view_count": 141,
-            "like_count": 90,
-            "comment_count": 38
+            "impression_count": 4940,
+            "page_view_count": 264,
+            "like_count": 143,
+            "comment_count": 75
           },
           "latest_totals": {
-            "impression_count": 3665,
-            "page_view_count": 219,
-            "like_count": 163,
-            "comment_count": 46
+            "impression_count": 6312,
+            "page_view_count": 342,
+            "like_count": 216,
+            "comment_count": 83
+          }
+        },
+        {
+          "note_key": "nbc5f90f1b2e1",
+          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
+          "published_at": "2026-11-29T10:31:41.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 7745,
+            "page_view_count": 208,
+            "like_count": 132,
+            "comment_count": 37
+          },
+          "latest_totals": {
+            "impression_count": 9265,
+            "page_view_count": 305,
+            "like_count": 223,
+            "comment_count": 42
           }
         },
         {
@@ -622,20 +600,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3070,
-            "page_view_count": 112,
-            "like_count": 79,
-            "comment_count": 16
+            "impression_count": 2878,
+            "page_view_count": 99,
+            "like_count": 73,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 16464,
-            "page_view_count": 583,
-            "like_count": 522,
-            "comment_count": 67
+            "impression_count": 16775,
+            "page_view_count": 594,
+            "like_count": 527,
+            "comment_count": 69
+          }
+        },
+        {
+          "note_key": "n855127fa102f",
+          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
+          "published_at": "2026-11-27T11:13:02.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2789,
+            "page_view_count": 95,
+            "like_count": 53,
+            "comment_count": 14
+          },
+          "latest_totals": {
+            "impression_count": 7573,
+            "page_view_count": 304,
+            "like_count": 248,
+            "comment_count": 42
           }
         },
         {
@@ -644,42 +644,20 @@
           "published_at": "2026-11-25T10:32:19.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3142,
-            "page_view_count": 62,
-            "like_count": 34,
+            "impression_count": 2785,
+            "page_view_count": 51,
+            "like_count": 27,
             "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 7994,
+            "impression_count": 8185,
             "page_view_count": 319,
             "like_count": 213,
             "comment_count": 54
-          }
-        },
-        {
-          "note_key": "n8e6202081799",
-          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
-          "published_at": "2026-11-23T10:39:37.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 2296,
-            "page_view_count": 93,
-            "like_count": 25,
-            "comment_count": 6
-          },
-          "latest_totals": {
-            "impression_count": 7660,
-            "page_view_count": 490,
-            "like_count": 253,
-            "comment_count": 83
           }
         },
         {
@@ -688,18 +666,18 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 743,
-            "page_view_count": 96,
-            "like_count": 22,
+            "impression_count": 668,
+            "page_view_count": 82,
+            "like_count": 18,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 22610,
-            "page_view_count": 935,
+            "impression_count": 22667,
+            "page_view_count": 936,
             "like_count": 343,
             "comment_count": 115
           }
@@ -710,44 +688,66 @@
           "published_at": "2026-11-18T10:42:12.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3538,
-            "page_view_count": 40,
-            "like_count": 20,
+            "impression_count": 3046,
+            "page_view_count": 34,
+            "like_count": 18,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 15254,
-            "page_view_count": 470,
-            "like_count": 305,
+            "impression_count": 15469,
+            "page_view_count": 472,
+            "like_count": 307,
             "comment_count": 91
+          }
+        },
+        {
+          "note_key": "n8e6202081799",
+          "title": "✨ 魔法のガラスドーム美術館へようこそ！15人の作家による61作品の世界🪄",
+          "published_at": "2026-11-23T10:39:37.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 1982,
+            "page_view_count": 75,
+            "like_count": 17,
+            "comment_count": 5
+          },
+          "latest_totals": {
+            "impression_count": 7737,
+            "page_view_count": 496,
+            "like_count": 254,
+            "comment_count": 86
           }
         }
       ],
       "comment_count": [
         {
-          "note_key": "n69b2d2844a9d",
-          "title": "🌱 スキのタネ研究所だより Vol.012",
-          "published_at": "2026-12-01T00:04:24.000Z",
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-01",
-            "end": "2026-12-06"
+            "start": "2026-12-05",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 214,
-            "comment_count": 51
+            "impression_count": 4940,
+            "page_view_count": 264,
+            "like_count": 143,
+            "comment_count": 75
           },
           "latest_totals": {
-            "impression_count": 5419,
-            "page_view_count": 292,
-            "like_count": 238,
-            "comment_count": 51
+            "impression_count": 6312,
+            "page_view_count": 342,
+            "like_count": 216,
+            "comment_count": 83
           }
         },
         {
@@ -757,41 +757,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-03",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 4972,
-            "page_view_count": 232,
-            "like_count": 139,
-            "comment_count": 47
+            "impression_count": 5662,
+            "page_view_count": 264,
+            "like_count": 153,
+            "comment_count": 55
           },
           "latest_totals": {
-            "impression_count": 6169,
-            "page_view_count": 282,
-            "like_count": 220,
-            "comment_count": 57
+            "impression_count": 6859,
+            "page_view_count": 314,
+            "like_count": 234,
+            "comment_count": 65
           }
         },
         {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
+          "note_key": "n69b2d2844a9d",
+          "title": "🌱 スキのタネ研究所だより Vol.012",
+          "published_at": "2026-12-01T00:04:24.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-05",
-            "end": "2026-12-06"
+            "start": "2026-12-01",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2293,
-            "page_view_count": 141,
-            "like_count": 90,
-            "comment_count": 38
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 219,
+            "comment_count": 53
           },
           "latest_totals": {
-            "impression_count": 3665,
-            "page_view_count": 219,
-            "like_count": 163,
-            "comment_count": 46
+            "impression_count": 5771,
+            "page_view_count": 301,
+            "like_count": 243,
+            "comment_count": 53
           }
         },
         {
@@ -801,40 +801,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-11-29",
-            "end": "2026-12-06"
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 6988,
-            "page_view_count": 194,
-            "like_count": 127,
+            "impression_count": 7745,
+            "page_view_count": 208,
+            "like_count": 132,
             "comment_count": 37
           },
           "latest_totals": {
-            "impression_count": 8508,
-            "page_view_count": 291,
-            "like_count": 218,
-            "comment_count": 42
-          }
-        },
-        {
-          "note_key": "n855127fa102f",
-          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
-          "published_at": "2026-11-27T11:13:02.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
-          },
-          "growth": {
-            "impression_count": 3663,
-            "page_view_count": 162,
-            "like_count": 103,
-            "comment_count": 33
-          },
-          "latest_totals": {
-            "impression_count": 7362,
-            "page_view_count": 299,
-            "like_count": 246,
+            "impression_count": 9265,
+            "page_view_count": 305,
+            "like_count": 223,
             "comment_count": 42
           }
         },
@@ -844,20 +822,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3070,
-            "page_view_count": 112,
-            "like_count": 79,
-            "comment_count": 16
+            "impression_count": 2878,
+            "page_view_count": 99,
+            "like_count": 73,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 16464,
-            "page_view_count": 583,
-            "like_count": 522,
-            "comment_count": 67
+            "impression_count": 16775,
+            "page_view_count": 594,
+            "like_count": 527,
+            "comment_count": 69
+          }
+        },
+        {
+          "note_key": "n855127fa102f",
+          "title": "ハッピーライティングマラソンお題#74｜あなたがつい、何度も語ってしまうことは？",
+          "published_at": "2026-11-27T11:13:02.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-12-08"
+          },
+          "growth": {
+            "impression_count": 2789,
+            "page_view_count": 95,
+            "like_count": 53,
+            "comment_count": 14
+          },
+          "latest_totals": {
+            "impression_count": 7573,
+            "page_view_count": 304,
+            "like_count": 248,
+            "comment_count": 42
           }
         },
         {
@@ -866,20 +866,20 @@
           "published_at": "2026-11-23T10:39:37.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 2296,
-            "page_view_count": 93,
-            "like_count": 25,
-            "comment_count": 6
+            "impression_count": 1982,
+            "page_view_count": 75,
+            "like_count": 17,
+            "comment_count": 5
           },
           "latest_totals": {
-            "impression_count": 7660,
-            "page_view_count": 490,
-            "like_count": 253,
-            "comment_count": 83
+            "impression_count": 7737,
+            "page_view_count": 496,
+            "like_count": 254,
+            "comment_count": 86
           }
         },
         {
@@ -888,17 +888,17 @@
           "published_at": "2026-11-25T10:32:19.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 3142,
-            "page_view_count": 62,
-            "like_count": 34,
+            "impression_count": 2785,
+            "page_view_count": 51,
+            "like_count": 27,
             "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 7994,
+            "impression_count": 8185,
             "page_view_count": 319,
             "like_count": 213,
             "comment_count": 54
@@ -910,17 +910,17 @@
           "published_at": "2026-09-20T11:14:41.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 29,
+            "impression_count": 32,
             "page_view_count": 10,
             "like_count": 1,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 6153,
+            "impression_count": 6157,
             "page_view_count": 363,
             "like_count": 216,
             "comment_count": 69
@@ -932,18 +932,18 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-11-28",
-            "end": "2026-12-06"
+            "start": "2026-11-29",
+            "end": "2026-12-08"
           },
           "growth": {
-            "impression_count": 743,
-            "page_view_count": 96,
-            "like_count": 22,
+            "impression_count": 668,
+            "page_view_count": 82,
+            "like_count": 18,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 22610,
-            "page_view_count": 935,
+            "impression_count": 22667,
+            "page_view_count": 936,
             "like_count": 343,
             "comment_count": 115
           }
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +54,376、PV +2,024、スキ +1,252、コメント +264。"
+      "text": "期間中にインプレッション +55,435、PV +2,049、スキ +1,259、コメント +303。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて22.9%増加。"
+      "text": "PVの増加量は前の7日間と比べて16.7%増加。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて7.1%増加。"
+      "text": "インプレッションの増加量は前の7日間と比べて10.8%増加。"
     },
     {
       "type": "top_article",
       "note_key": "n69b2d2844a9d",
-      "text": "期間中もっともPVが伸びた記事は「🌱 スキのタネ研究所だより Vol.012」で +292PV。"
+      "text": "期間中もっともPVが伸びた記事は「🌱 スキのタネ研究所だより Vol.012」で +301PV。"
     }
   ]
 }
