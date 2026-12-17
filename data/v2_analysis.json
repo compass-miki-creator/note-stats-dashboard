@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:02:36Z",
+  "generated_at": "2026-12-16T21:18:05Z",
   "version": 1,
   "summary": {
     "available_snapshot_days": 78,
@@ -9,21 +9,21 @@
       "end": "2026-12-16"
     },
     "latest_totals": {
-      "impression_count": 1534050,
-      "page_view_count": 62394,
-      "like_count": 42619,
-      "comment_count": 7423
+      "impression_count": 1540330,
+      "page_view_count": 62604,
+      "like_count": 42778,
+      "comment_count": 7446
     },
     "current_period_growth": {
-      "impression_count": 66502,
-      "page_view_count": 2657,
-      "like_count": 1386,
-      "comment_count": 363
+      "impression_count": 72782,
+      "page_view_count": 2867,
+      "like_count": 1545,
+      "comment_count": 386
     },
     "rates": {
-      "pv_per_impression_percent": 4.0,
-      "like_per_pv_percent": 52.16,
-      "comment_per_pv_percent": 13.66
+      "pv_per_impression_percent": 3.94,
+      "like_per_pv_percent": 53.89,
+      "comment_per_pv_percent": 13.46
     },
     "previous_period_growth": {
       "impression_count": 63172,
@@ -33,28 +33,28 @@
     },
     "period_comparison": {
       "impression_count": {
-        "current": 66502,
+        "current": 72782,
         "previous": 63172,
-        "difference": 3330,
-        "change_percent": 5.3
+        "difference": 9610,
+        "change_percent": 15.2
       },
       "page_view_count": {
-        "current": 2657,
+        "current": 2867,
         "previous": 2391,
-        "difference": 266,
-        "change_percent": 11.1
+        "difference": 476,
+        "change_percent": 19.9
       },
       "like_count": {
-        "current": 1386,
+        "current": 1545,
         "previous": 1441,
-        "difference": -55,
-        "change_percent": -3.8
+        "difference": 104,
+        "change_percent": 7.2
       },
       "comment_count": {
-        "current": 363,
+        "current": 386,
         "previous": 345,
-        "difference": 18,
-        "change_percent": 5.2
+        "difference": 41,
+        "change_percent": 11.9
       }
     }
   },
@@ -72,16 +72,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 11449,
-            "page_view_count": 135,
-            "like_count": 60,
-            "comment_count": 16
+            "impression_count": 11589,
+            "page_view_count": 139,
+            "like_count": 62,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 19256,
-            "page_view_count": 524,
-            "like_count": 288,
-            "comment_count": 104
+            "impression_count": 19396,
+            "page_view_count": 528,
+            "like_count": 290,
+            "comment_count": 105
           }
         },
         {
@@ -94,16 +94,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 9732,
-            "page_view_count": 205,
-            "like_count": 107,
-            "comment_count": 48
+            "impression_count": 10823,
+            "page_view_count": 224,
+            "like_count": 114,
+            "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 12428,
-            "page_view_count": 361,
-            "like_count": 254,
-            "comment_count": 69
+            "impression_count": 13519,
+            "page_view_count": 380,
+            "like_count": 261,
+            "comment_count": 71
           }
         },
         {
@@ -116,15 +116,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3690,
-            "page_view_count": 190,
-            "like_count": 119,
+            "impression_count": 3794,
+            "page_view_count": 193,
+            "like_count": 122,
             "comment_count": 38
           },
           "latest_totals": {
-            "impression_count": 5090,
-            "page_view_count": 281,
-            "like_count": 213,
+            "impression_count": 5194,
+            "page_view_count": 284,
+            "like_count": 216,
             "comment_count": 46
           }
         },
@@ -138,15 +138,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3457,
-            "page_view_count": 206,
-            "like_count": 105,
+            "impression_count": 3647,
+            "page_view_count": 211,
+            "like_count": 107,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5371,
-            "page_view_count": 335,
-            "like_count": 204,
+            "impression_count": 5561,
+            "page_view_count": 340,
+            "like_count": 206,
             "comment_count": 45
           }
         },
@@ -160,14 +160,14 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3375,
-            "page_view_count": 39,
+            "impression_count": 3456,
+            "page_view_count": 41,
             "like_count": 22,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 10730,
-            "page_view_count": 359,
+            "impression_count": 10811,
+            "page_view_count": 361,
             "like_count": 260,
             "comment_count": 67
           }
@@ -182,38 +182,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2664,
-            "page_view_count": 90,
-            "like_count": 69,
+            "impression_count": 3010,
+            "page_view_count": 100,
+            "like_count": 86,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 19736,
-            "page_view_count": 694,
-            "like_count": 605,
+            "impression_count": 20082,
+            "page_view_count": 704,
+            "like_count": 622,
             "comment_count": 79
-          }
-        },
-        {
-          "note_key": "nbc5f90f1b2e1",
-          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
-          "published_at": "2026-11-29T10:31:41.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 2557,
-            "page_view_count": 28,
-            "like_count": 7,
-            "comment_count": 2
-          },
-          "latest_totals": {
-            "impression_count": 12442,
-            "page_view_count": 336,
-            "like_count": 230,
-            "comment_count": 44
           }
         },
         {
@@ -226,16 +204,38 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2462,
-            "page_view_count": 163,
-            "like_count": 90,
+            "impression_count": 2706,
+            "page_view_count": 174,
+            "like_count": 94,
             "comment_count": 33
           },
           "latest_totals": {
-            "impression_count": 4511,
-            "page_view_count": 273,
-            "like_count": 190,
+            "impression_count": 4755,
+            "page_view_count": 284,
+            "like_count": 194,
             "comment_count": 38
+          }
+        },
+        {
+          "note_key": "nbc5f90f1b2e1",
+          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
+          "published_at": "2026-11-29T10:31:41.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-08",
+            "end": "2026-12-16"
+          },
+          "growth": {
+            "impression_count": 2632,
+            "page_view_count": 29,
+            "like_count": 7,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 12517,
+            "page_view_count": 337,
+            "like_count": 230,
+            "comment_count": 44
           }
         },
         {
@@ -248,64 +248,42 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2302,
+            "impression_count": 2391,
             "page_view_count": 52,
-            "like_count": 25,
+            "like_count": 26,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5794,
+            "impression_count": 5883,
             "page_view_count": 252,
-            "like_count": 175,
+            "like_count": 176,
             "comment_count": 45
           }
         },
         {
-          "note_key": "n69b2d2844a9d",
-          "title": "🌱 スキのタネ研究所だより Vol.012",
-          "published_at": "2026-12-01T00:04:24.000Z",
+          "note_key": "n8782341aff8e",
+          "title": "🌱 スキのタネ研究所だより Vol.013",
+          "published_at": "2026-12-14T10:42:25.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
+            "start": "2026-12-15",
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 1368,
-            "page_view_count": 16,
-            "like_count": 2,
-            "comment_count": 0
+            "impression_count": 1851,
+            "page_view_count": 87,
+            "like_count": 45,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 7371,
-            "page_view_count": 319,
-            "like_count": 246,
-            "comment_count": 53
+            "impression_count": 5655,
+            "page_view_count": 376,
+            "like_count": 233,
+            "comment_count": 79
           }
         }
       ],
       "page_view_count": [
-        {
-          "note_key": "ne856ad4f7e7e",
-          "title": " 【MF Lab.】 ✨男女の友情は、同じ気持ちでなければ成立しないの？｜「片方だけの友情」",
-          "published_at": "2026-12-09T10:27:29.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-10",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3457,
-            "page_view_count": 206,
-            "like_count": 105,
-            "comment_count": 27
-          },
-          "latest_totals": {
-            "impression_count": 5371,
-            "page_view_count": 335,
-            "like_count": 204,
-            "comment_count": 45
-          }
-        },
         {
           "note_key": "n699f7a957c6f",
           "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
@@ -316,16 +294,38 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 9732,
-            "page_view_count": 205,
-            "like_count": 107,
-            "comment_count": 48
+            "impression_count": 10823,
+            "page_view_count": 224,
+            "like_count": 114,
+            "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 12428,
-            "page_view_count": 361,
-            "like_count": 254,
-            "comment_count": 69
+            "impression_count": 13519,
+            "page_view_count": 380,
+            "like_count": 261,
+            "comment_count": 71
+          }
+        },
+        {
+          "note_key": "ne856ad4f7e7e",
+          "title": " 【MF Lab.】 ✨男女の友情は、同じ気持ちでなければ成立しないの？｜「片方だけの友情」",
+          "published_at": "2026-12-09T10:27:29.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-16"
+          },
+          "growth": {
+            "impression_count": 3647,
+            "page_view_count": 211,
+            "like_count": 107,
+            "comment_count": 27
+          },
+          "latest_totals": {
+            "impression_count": 5561,
+            "page_view_count": 340,
+            "like_count": 206,
+            "comment_count": 45
           }
         },
         {
@@ -338,15 +338,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 366,
-            "page_view_count": 195,
-            "like_count": 23,
+            "impression_count": 407,
+            "page_view_count": 198,
+            "like_count": 24,
             "comment_count": 24
           },
           "latest_totals": {
-            "impression_count": 23066,
-            "page_view_count": 1139,
-            "like_count": 366,
+            "impression_count": 23107,
+            "page_view_count": 1142,
+            "like_count": 367,
             "comment_count": 139
           }
         },
@@ -360,15 +360,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3690,
-            "page_view_count": 190,
-            "like_count": 119,
+            "impression_count": 3794,
+            "page_view_count": 193,
+            "like_count": 122,
             "comment_count": 38
           },
           "latest_totals": {
-            "impression_count": 5090,
-            "page_view_count": 281,
-            "like_count": 213,
+            "impression_count": 5194,
+            "page_view_count": 284,
+            "like_count": 216,
             "comment_count": 46
           }
         },
@@ -382,15 +382,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2462,
-            "page_view_count": 163,
-            "like_count": 90,
+            "impression_count": 2706,
+            "page_view_count": 174,
+            "like_count": 94,
             "comment_count": 33
           },
           "latest_totals": {
-            "impression_count": 4511,
-            "page_view_count": 273,
-            "like_count": 190,
+            "impression_count": 4755,
+            "page_view_count": 284,
+            "like_count": 194,
             "comment_count": 38
           }
         },
@@ -404,16 +404,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 11449,
-            "page_view_count": 135,
-            "like_count": 60,
-            "comment_count": 16
+            "impression_count": 11589,
+            "page_view_count": 139,
+            "like_count": 62,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 19256,
-            "page_view_count": 524,
-            "like_count": 288,
-            "comment_count": 104
+            "impression_count": 19396,
+            "page_view_count": 528,
+            "like_count": 290,
+            "comment_count": 105
           }
         },
         {
@@ -426,15 +426,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2664,
-            "page_view_count": 90,
-            "like_count": 69,
+            "impression_count": 3010,
+            "page_view_count": 100,
+            "like_count": 86,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 19736,
-            "page_view_count": 694,
-            "like_count": 605,
+            "impression_count": 20082,
+            "page_view_count": 704,
+            "like_count": 622,
             "comment_count": 79
           }
         },
@@ -448,16 +448,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 1303,
-            "page_view_count": 76,
-            "like_count": 39,
-            "comment_count": 13
+            "impression_count": 1851,
+            "page_view_count": 87,
+            "like_count": 45,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 5107,
-            "page_view_count": 365,
-            "like_count": 227,
-            "comment_count": 78
+            "impression_count": 5655,
+            "page_view_count": 376,
+            "like_count": 233,
+            "comment_count": 79
           }
         },
         {
@@ -470,15 +470,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 689,
-            "page_view_count": 65,
-            "like_count": 10,
+            "impression_count": 745,
+            "page_view_count": 70,
+            "like_count": 11,
             "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 8507,
-            "page_view_count": 590,
-            "like_count": 265,
+            "impression_count": 8563,
+            "page_view_count": 595,
+            "like_count": 266,
             "comment_count": 105
           }
         },
@@ -492,15 +492,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2302,
+            "impression_count": 2391,
             "page_view_count": 52,
-            "like_count": 25,
+            "like_count": 26,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5794,
+            "impression_count": 5883,
             "page_view_count": 252,
-            "like_count": 175,
+            "like_count": 176,
             "comment_count": 45
           }
         }
@@ -516,15 +516,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3690,
-            "page_view_count": 190,
-            "like_count": 119,
+            "impression_count": 3794,
+            "page_view_count": 193,
+            "like_count": 122,
             "comment_count": 38
           },
           "latest_totals": {
-            "impression_count": 5090,
-            "page_view_count": 281,
-            "like_count": 213,
+            "impression_count": 5194,
+            "page_view_count": 284,
+            "like_count": 216,
             "comment_count": 46
           }
         },
@@ -538,16 +538,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 9732,
-            "page_view_count": 205,
-            "like_count": 107,
-            "comment_count": 48
+            "impression_count": 10823,
+            "page_view_count": 224,
+            "like_count": 114,
+            "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 12428,
-            "page_view_count": 361,
-            "like_count": 254,
-            "comment_count": 69
+            "impression_count": 13519,
+            "page_view_count": 380,
+            "like_count": 261,
+            "comment_count": 71
           }
         },
         {
@@ -560,15 +560,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3457,
-            "page_view_count": 206,
-            "like_count": 105,
+            "impression_count": 3647,
+            "page_view_count": 211,
+            "like_count": 107,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5371,
-            "page_view_count": 335,
-            "like_count": 204,
+            "impression_count": 5561,
+            "page_view_count": 340,
+            "like_count": 206,
             "comment_count": 45
           }
         },
@@ -582,15 +582,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2462,
-            "page_view_count": 163,
-            "like_count": 90,
+            "impression_count": 2706,
+            "page_view_count": 174,
+            "like_count": 94,
             "comment_count": 33
           },
           "latest_totals": {
-            "impression_count": 4511,
-            "page_view_count": 273,
-            "like_count": 190,
+            "impression_count": 4755,
+            "page_view_count": 284,
+            "like_count": 194,
             "comment_count": 38
           }
         },
@@ -604,15 +604,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2664,
-            "page_view_count": 90,
-            "like_count": 69,
+            "impression_count": 3010,
+            "page_view_count": 100,
+            "like_count": 86,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 19736,
-            "page_view_count": 694,
-            "like_count": 605,
+            "impression_count": 20082,
+            "page_view_count": 704,
+            "like_count": 622,
             "comment_count": 79
           }
         },
@@ -626,16 +626,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 11449,
-            "page_view_count": 135,
-            "like_count": 60,
-            "comment_count": 16
+            "impression_count": 11589,
+            "page_view_count": 139,
+            "like_count": 62,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 19256,
-            "page_view_count": 524,
-            "like_count": 288,
-            "comment_count": 104
+            "impression_count": 19396,
+            "page_view_count": 528,
+            "like_count": 290,
+            "comment_count": 105
           }
         },
         {
@@ -648,16 +648,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 1303,
-            "page_view_count": 76,
-            "like_count": 39,
-            "comment_count": 13
+            "impression_count": 1851,
+            "page_view_count": 87,
+            "like_count": 45,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 5107,
-            "page_view_count": 365,
-            "like_count": 227,
-            "comment_count": 78
+            "impression_count": 5655,
+            "page_view_count": 376,
+            "like_count": 233,
+            "comment_count": 79
           }
         },
         {
@@ -670,15 +670,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2302,
+            "impression_count": 2391,
             "page_view_count": 52,
-            "like_count": 25,
+            "like_count": 26,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5794,
+            "impression_count": 5883,
             "page_view_count": 252,
-            "like_count": 175,
+            "like_count": 176,
             "comment_count": 45
           }
         },
@@ -692,15 +692,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 366,
-            "page_view_count": 195,
-            "like_count": 23,
+            "impression_count": 407,
+            "page_view_count": 198,
+            "like_count": 24,
             "comment_count": 24
           },
           "latest_totals": {
-            "impression_count": 23066,
-            "page_view_count": 1139,
-            "like_count": 366,
+            "impression_count": 23107,
+            "page_view_count": 1142,
+            "like_count": 367,
             "comment_count": 139
           }
         },
@@ -714,14 +714,14 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3375,
-            "page_view_count": 39,
+            "impression_count": 3456,
+            "page_view_count": 41,
             "like_count": 22,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 10730,
-            "page_view_count": 359,
+            "impression_count": 10811,
+            "page_view_count": 361,
             "like_count": 260,
             "comment_count": 67
           }
@@ -738,16 +738,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 9732,
-            "page_view_count": 205,
-            "like_count": 107,
-            "comment_count": 48
+            "impression_count": 10823,
+            "page_view_count": 224,
+            "like_count": 114,
+            "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 12428,
-            "page_view_count": 361,
-            "like_count": 254,
-            "comment_count": 69
+            "impression_count": 13519,
+            "page_view_count": 380,
+            "like_count": 261,
+            "comment_count": 71
           }
         },
         {
@@ -760,15 +760,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3690,
-            "page_view_count": 190,
-            "like_count": 119,
+            "impression_count": 3794,
+            "page_view_count": 193,
+            "like_count": 122,
             "comment_count": 38
           },
           "latest_totals": {
-            "impression_count": 5090,
-            "page_view_count": 281,
-            "like_count": 213,
+            "impression_count": 5194,
+            "page_view_count": 284,
+            "like_count": 216,
             "comment_count": 46
           }
         },
@@ -782,15 +782,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2462,
-            "page_view_count": 163,
-            "like_count": 90,
+            "impression_count": 2706,
+            "page_view_count": 174,
+            "like_count": 94,
             "comment_count": 33
           },
           "latest_totals": {
-            "impression_count": 4511,
-            "page_view_count": 273,
-            "like_count": 190,
+            "impression_count": 4755,
+            "page_view_count": 284,
+            "like_count": 194,
             "comment_count": 38
           }
         },
@@ -804,15 +804,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 3457,
-            "page_view_count": 206,
-            "like_count": 105,
+            "impression_count": 3647,
+            "page_view_count": 211,
+            "like_count": 107,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5371,
-            "page_view_count": 335,
-            "like_count": 204,
+            "impression_count": 5561,
+            "page_view_count": 340,
+            "like_count": 206,
             "comment_count": 45
           }
         },
@@ -826,15 +826,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 366,
-            "page_view_count": 195,
-            "like_count": 23,
+            "impression_count": 407,
+            "page_view_count": 198,
+            "like_count": 24,
             "comment_count": 24
           },
           "latest_totals": {
-            "impression_count": 23066,
-            "page_view_count": 1139,
-            "like_count": 366,
+            "impression_count": 23107,
+            "page_view_count": 1142,
+            "like_count": 367,
             "comment_count": 139
           }
         },
@@ -848,16 +848,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 11449,
-            "page_view_count": 135,
-            "like_count": 60,
-            "comment_count": 16
+            "impression_count": 11589,
+            "page_view_count": 139,
+            "like_count": 62,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 19256,
-            "page_view_count": 524,
-            "like_count": 288,
-            "comment_count": 104
+            "impression_count": 19396,
+            "page_view_count": 528,
+            "like_count": 290,
+            "comment_count": 105
           }
         },
         {
@@ -870,15 +870,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 689,
-            "page_view_count": 65,
-            "like_count": 10,
+            "impression_count": 745,
+            "page_view_count": 70,
+            "like_count": 11,
             "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 8507,
-            "page_view_count": 590,
-            "like_count": 265,
+            "impression_count": 8563,
+            "page_view_count": 595,
+            "like_count": 266,
             "comment_count": 105
           }
         },
@@ -892,16 +892,16 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 1303,
-            "page_view_count": 76,
-            "like_count": 39,
-            "comment_count": 13
+            "impression_count": 1851,
+            "page_view_count": 87,
+            "like_count": 45,
+            "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 5107,
-            "page_view_count": 365,
-            "like_count": 227,
-            "comment_count": 78
+            "impression_count": 5655,
+            "page_view_count": 376,
+            "like_count": 233,
+            "comment_count": 79
           }
         },
         {
@@ -914,15 +914,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2664,
-            "page_view_count": 90,
-            "like_count": 69,
+            "impression_count": 3010,
+            "page_view_count": 100,
+            "like_count": 86,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 19736,
-            "page_view_count": 694,
-            "like_count": 605,
+            "impression_count": 20082,
+            "page_view_count": 704,
+            "like_count": 622,
             "comment_count": 79
           }
         },
@@ -936,15 +936,15 @@
             "end": "2026-12-16"
           },
           "growth": {
-            "impression_count": 2302,
+            "impression_count": 2391,
             "page_view_count": 52,
-            "like_count": 25,
+            "like_count": 26,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5794,
+            "impression_count": 5883,
             "page_view_count": 252,
-            "like_count": 175,
+            "like_count": 176,
             "comment_count": 45
           }
         }
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +66,502、PV +2,657、スキ +1,386、コメント +363。"
+      "text": "期間中にインプレッション +72,782、PV +2,867、スキ +1,545、コメント +386。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて11.1%増加。"
+      "text": "PVの増加量は前の7日間と比べて19.9%増加。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて5.3%増加。"
+      "text": "インプレッションの増加量は前の7日間と比べて15.2%増加。"
     },
     {
       "type": "top_article",
-      "note_key": "ne856ad4f7e7e",
-      "text": "期間中もっともPVが伸びた記事は「 【MF Lab.】 ✨男女の友情は、同じ気持ちでなければ成立しないの？｜「片方だけの友情」」で +206PV。"
+      "note_key": "n699f7a957c6f",
+      "text": "期間中もっともPVが伸びた記事は「【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄」で +224PV。"
     }
   ]
 }
