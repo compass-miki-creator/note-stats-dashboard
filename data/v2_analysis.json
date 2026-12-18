@@ -1,89 +1,67 @@
 {
-  "generated_at": "2026-12-16T21:18:05Z",
+  "generated_at": "2026-12-17T17:59:52Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 78,
+    "available_snapshot_days": 79,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-12-08",
-      "end": "2026-12-16"
+      "start": "2026-12-10",
+      "end": "2026-12-17"
     },
     "latest_totals": {
-      "impression_count": 1540330,
-      "page_view_count": 62604,
-      "like_count": 42778,
-      "comment_count": 7446
+      "impression_count": 1546908,
+      "page_view_count": 62815,
+      "like_count": 42929,
+      "comment_count": 7476
     },
     "current_period_growth": {
-      "impression_count": 72782,
-      "page_view_count": 2867,
-      "like_count": 1545,
-      "comment_count": 386
+      "impression_count": 68524,
+      "page_view_count": 2636,
+      "like_count": 1426,
+      "comment_count": 349
     },
     "rates": {
-      "pv_per_impression_percent": 3.94,
-      "like_per_pv_percent": 53.89,
-      "comment_per_pv_percent": 13.46
+      "pv_per_impression_percent": 3.85,
+      "like_per_pv_percent": 54.1,
+      "comment_per_pv_percent": 13.24
     },
     "previous_period_growth": {
-      "impression_count": 63172,
-      "page_view_count": 2391,
-      "like_count": 1441,
-      "comment_count": 345
+      "impression_count": 66087,
+      "page_view_count": 2578,
+      "like_count": 1521,
+      "comment_count": 371
     },
     "period_comparison": {
       "impression_count": {
-        "current": 72782,
-        "previous": 63172,
-        "difference": 9610,
-        "change_percent": 15.2
+        "current": 68524,
+        "previous": 66087,
+        "difference": 2437,
+        "change_percent": 3.7
       },
       "page_view_count": {
-        "current": 2867,
-        "previous": 2391,
-        "difference": 476,
-        "change_percent": 19.9
+        "current": 2636,
+        "previous": 2578,
+        "difference": 58,
+        "change_percent": 2.2
       },
       "like_count": {
-        "current": 1545,
-        "previous": 1441,
-        "difference": 104,
-        "change_percent": 7.2
+        "current": 1426,
+        "previous": 1521,
+        "difference": -95,
+        "change_percent": -6.2
       },
       "comment_count": {
-        "current": 386,
-        "previous": 345,
-        "difference": 41,
-        "change_percent": 11.9
+        "current": 349,
+        "previous": 371,
+        "difference": -22,
+        "change_percent": -5.9
       }
     }
   },
   "articles": {
-    "article_count": 257,
+    "article_count": 259,
     "rankings": {
       "impression_count": [
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 11589,
-            "page_view_count": 139,
-            "like_count": 62,
-            "comment_count": 17
-          },
-          "latest_totals": {
-            "impression_count": 19396,
-            "page_view_count": 528,
-            "like_count": 290,
-            "comment_count": 105
-          }
-        },
         {
           "note_key": "n699f7a957c6f",
           "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
@@ -91,41 +69,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-12",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 10823,
-            "page_view_count": 224,
-            "like_count": 114,
-            "comment_count": 50
+            "impression_count": 11614,
+            "page_view_count": 235,
+            "like_count": 119,
+            "comment_count": 51
           },
           "latest_totals": {
-            "impression_count": 13519,
-            "page_view_count": 380,
-            "like_count": 261,
-            "comment_count": 71
+            "impression_count": 14310,
+            "page_view_count": 391,
+            "like_count": 266,
+            "comment_count": 72
           }
         },
         {
-          "note_key": "n53eb1eca7fb1",
-          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
-          "published_at": "2026-12-08T10:50:12.000Z",
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3794,
-            "page_view_count": 193,
-            "like_count": 122,
-            "comment_count": 38
+            "impression_count": 9515,
+            "page_view_count": 94,
+            "like_count": 45,
+            "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5194,
-            "page_view_count": 284,
-            "like_count": 216,
-            "comment_count": 46
+            "impression_count": 19546,
+            "page_view_count": 536,
+            "like_count": 291,
+            "comment_count": 106
           }
         },
         {
@@ -135,63 +113,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-10",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3647,
-            "page_view_count": 211,
-            "like_count": 107,
+            "impression_count": 3814,
+            "page_view_count": 212,
+            "like_count": 109,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5561,
-            "page_view_count": 340,
-            "like_count": 206,
+            "impression_count": 5728,
+            "page_view_count": 341,
+            "like_count": 208,
             "comment_count": 45
-          }
-        },
-        {
-          "note_key": "nfb3b3f9ac17f",
-          "title": "【音のタネ】66歳の少年へ贈る歌🎵『夢の続きへ』✈️",
-          "published_at": "2026-12-03T10:19:18.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3456,
-            "page_view_count": 41,
-            "like_count": 22,
-            "comment_count": 2
-          },
-          "latest_totals": {
-            "impression_count": 10811,
-            "page_view_count": 361,
-            "like_count": 260,
-            "comment_count": 67
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3010,
-            "page_view_count": 100,
-            "like_count": 86,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 20082,
-            "page_view_count": 704,
-            "like_count": 622,
-            "comment_count": 79
           }
         },
         {
@@ -201,63 +135,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-13",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2706,
-            "page_view_count": 174,
-            "like_count": 94,
-            "comment_count": 33
+            "impression_count": 2926,
+            "page_view_count": 183,
+            "like_count": 99,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4755,
-            "page_view_count": 284,
-            "like_count": 194,
-            "comment_count": 38
+            "impression_count": 4975,
+            "page_view_count": 293,
+            "like_count": 199,
+            "comment_count": 39
           }
         },
         {
-          "note_key": "nbc5f90f1b2e1",
-          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
-          "published_at": "2026-11-29T10:31:41.000Z",
+          "note_key": "na73a32abd491",
+          "title": "【自己紹介】🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2632,
-            "page_view_count": 29,
-            "like_count": 7,
+            "impression_count": 2825,
+            "page_view_count": 94,
+            "like_count": 80,
+            "comment_count": 8
+          },
+          "latest_totals": {
+            "impression_count": 20427,
+            "page_view_count": 711,
+            "like_count": 636,
+            "comment_count": 79
+          }
+        },
+        {
+          "note_key": "nfb3b3f9ac17f",
+          "title": "【音のタネ】66歳の少年へ贈る歌🎵『夢の続きへ』✈️",
+          "published_at": "2026-12-03T10:19:18.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2761,
+            "page_view_count": 31,
+            "like_count": 13,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 12517,
-            "page_view_count": 337,
-            "like_count": 230,
-            "comment_count": 44
-          }
-        },
-        {
-          "note_key": "n5872b1de835d",
-          "title": " 【MF Lab.】 ✨MF 男女LAB. 男女のあいだ研究所🔍始動！｜カケルン×ミキティの共同企画",
-          "published_at": "2026-12-07T11:00:24.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 2391,
-            "page_view_count": 52,
-            "like_count": 26,
-            "comment_count": 6
-          },
-          "latest_totals": {
-            "impression_count": 5883,
-            "page_view_count": 252,
-            "like_count": 176,
-            "comment_count": 45
+            "impression_count": 10915,
+            "page_view_count": 363,
+            "like_count": 260,
+            "comment_count": 67
           }
         },
         {
@@ -267,19 +201,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 1851,
-            "page_view_count": 87,
-            "like_count": 45,
-            "comment_count": 14
+            "impression_count": 2342,
+            "page_view_count": 96,
+            "like_count": 53,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 5655,
-            "page_view_count": 376,
-            "like_count": 233,
-            "comment_count": 79
+            "impression_count": 6146,
+            "page_view_count": 385,
+            "like_count": 241,
+            "comment_count": 82
+          }
+        },
+        {
+          "note_key": "n53eb1eca7fb1",
+          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
+          "published_at": "2026-12-08T10:50:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2141,
+            "page_view_count": 81,
+            "like_count": 37,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5305,
+            "page_view_count": 284,
+            "like_count": 218,
+            "comment_count": 46
+          }
+        },
+        {
+          "note_key": "nbc5f90f1b2e1",
+          "title": "✨LEDマスク4週間レビュー！シートパックすら続かなかった私が続けられる理由〜コスパ・タイパ・カスタマイズ🌸",
+          "published_at": "2026-11-29T10:31:41.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2022,
+            "page_view_count": 20,
+            "like_count": 4,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 12583,
+            "page_view_count": 338,
+            "like_count": 230,
+            "comment_count": 44
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 1914,
+            "page_view_count": 82,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 3135,
+            "page_view_count": 142,
+            "like_count": 149,
+            "comment_count": 18
           }
         }
       ],
@@ -291,19 +291,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-12",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 10823,
-            "page_view_count": 224,
-            "like_count": 114,
-            "comment_count": 50
+            "impression_count": 11614,
+            "page_view_count": 235,
+            "like_count": 119,
+            "comment_count": 51
           },
           "latest_totals": {
-            "impression_count": 13519,
-            "page_view_count": 380,
-            "like_count": 261,
-            "comment_count": 71
+            "impression_count": 14310,
+            "page_view_count": 391,
+            "like_count": 266,
+            "comment_count": 72
           }
         },
         {
@@ -313,63 +313,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-10",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3647,
-            "page_view_count": 211,
-            "like_count": 107,
+            "impression_count": 3814,
+            "page_view_count": 212,
+            "like_count": 109,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5561,
-            "page_view_count": 340,
-            "like_count": 206,
+            "impression_count": 5728,
+            "page_view_count": 341,
+            "like_count": 208,
             "comment_count": 45
           }
         },
         {
           "note_key": "n4a5a519ed19f",
-          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "title": "【AI実験室】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 407,
+            "impression_count": 426,
             "page_view_count": 198,
-            "like_count": 24,
-            "comment_count": 24
+            "like_count": 23,
+            "comment_count": 19
           },
           "latest_totals": {
-            "impression_count": 23107,
-            "page_view_count": 1142,
-            "like_count": 367,
-            "comment_count": 139
-          }
-        },
-        {
-          "note_key": "n53eb1eca7fb1",
-          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
-          "published_at": "2026-12-08T10:50:12.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3794,
-            "page_view_count": 193,
-            "like_count": 122,
-            "comment_count": 38
-          },
-          "latest_totals": {
-            "impression_count": 5194,
-            "page_view_count": 284,
-            "like_count": 216,
-            "comment_count": 46
+            "impression_count": 23179,
+            "page_view_count": 1163,
+            "like_count": 369,
+            "comment_count": 141
           }
         },
         {
@@ -379,63 +357,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-13",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2706,
-            "page_view_count": 174,
-            "like_count": 94,
-            "comment_count": 33
+            "impression_count": 2926,
+            "page_view_count": 183,
+            "like_count": 99,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4755,
-            "page_view_count": 284,
-            "like_count": 194,
-            "comment_count": 38
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 11589,
-            "page_view_count": 139,
-            "like_count": 62,
-            "comment_count": 17
-          },
-          "latest_totals": {
-            "impression_count": 19396,
-            "page_view_count": 528,
-            "like_count": 290,
-            "comment_count": 105
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3010,
-            "page_view_count": 100,
-            "like_count": 86,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 20082,
-            "page_view_count": 704,
-            "like_count": 622,
-            "comment_count": 79
+            "impression_count": 4975,
+            "page_view_count": 293,
+            "like_count": 199,
+            "comment_count": 39
           }
         },
         {
@@ -445,19 +379,107 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 1851,
-            "page_view_count": 87,
-            "like_count": 45,
-            "comment_count": 14
+            "impression_count": 2342,
+            "page_view_count": 96,
+            "like_count": 53,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 5655,
-            "page_view_count": 376,
-            "like_count": 233,
+            "impression_count": 6146,
+            "page_view_count": 385,
+            "like_count": 241,
+            "comment_count": 82
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "【自己紹介】🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2825,
+            "page_view_count": 94,
+            "like_count": 80,
+            "comment_count": 8
+          },
+          "latest_totals": {
+            "impression_count": 20427,
+            "page_view_count": 711,
+            "like_count": 636,
             "comment_count": 79
+          }
+        },
+        {
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 9515,
+            "page_view_count": 94,
+            "like_count": 45,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 19546,
+            "page_view_count": 536,
+            "like_count": 291,
+            "comment_count": 106
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 1914,
+            "page_view_count": 82,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 3135,
+            "page_view_count": 142,
+            "like_count": 149,
+            "comment_count": 18
+          }
+        },
+        {
+          "note_key": "n53eb1eca7fb1",
+          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
+          "published_at": "2026-12-08T10:50:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2141,
+            "page_view_count": 81,
+            "like_count": 37,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5305,
+            "page_view_count": 284,
+            "like_count": 218,
+            "comment_count": 46
           }
         },
         {
@@ -466,68 +488,24 @@
           "published_at": "2026-11-23T10:39:37.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 745,
-            "page_view_count": 70,
-            "like_count": 11,
+            "impression_count": 660,
+            "page_view_count": 61,
+            "like_count": 8,
             "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 8563,
-            "page_view_count": 595,
+            "impression_count": 8627,
+            "page_view_count": 597,
             "like_count": 266,
             "comment_count": 105
-          }
-        },
-        {
-          "note_key": "n5872b1de835d",
-          "title": " 【MF Lab.】 ✨MF 男女LAB. 男女のあいだ研究所🔍始動！｜カケルン×ミキティの共同企画",
-          "published_at": "2026-12-07T11:00:24.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 2391,
-            "page_view_count": 52,
-            "like_count": 26,
-            "comment_count": 6
-          },
-          "latest_totals": {
-            "impression_count": 5883,
-            "page_view_count": 252,
-            "like_count": 176,
-            "comment_count": 45
           }
         }
       ],
       "like_count": [
-        {
-          "note_key": "n53eb1eca7fb1",
-          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
-          "published_at": "2026-12-08T10:50:12.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3794,
-            "page_view_count": 193,
-            "like_count": 122,
-            "comment_count": 38
-          },
-          "latest_totals": {
-            "impression_count": 5194,
-            "page_view_count": 284,
-            "like_count": 216,
-            "comment_count": 46
-          }
-        },
         {
           "note_key": "n699f7a957c6f",
           "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
@@ -535,19 +513,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-12",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 10823,
-            "page_view_count": 224,
-            "like_count": 114,
-            "comment_count": 50
+            "impression_count": 11614,
+            "page_view_count": 235,
+            "like_count": 119,
+            "comment_count": 51
           },
           "latest_totals": {
-            "impression_count": 13519,
-            "page_view_count": 380,
-            "like_count": 261,
-            "comment_count": 71
+            "impression_count": 14310,
+            "page_view_count": 391,
+            "like_count": 266,
+            "comment_count": 72
           }
         },
         {
@@ -557,18 +535,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-10",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3647,
-            "page_view_count": 211,
-            "like_count": 107,
+            "impression_count": 3814,
+            "page_view_count": 212,
+            "like_count": 109,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5561,
-            "page_view_count": 340,
-            "like_count": 206,
+            "impression_count": 5728,
+            "page_view_count": 341,
+            "like_count": 208,
             "comment_count": 45
           }
         },
@@ -579,63 +557,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-13",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2706,
-            "page_view_count": 174,
-            "like_count": 94,
-            "comment_count": 33
+            "impression_count": 2926,
+            "page_view_count": 183,
+            "like_count": 99,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4755,
-            "page_view_count": 284,
-            "like_count": 194,
-            "comment_count": 38
+            "impression_count": 4975,
+            "page_view_count": 293,
+            "like_count": 199,
+            "comment_count": 39
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 1914,
+            "page_view_count": 82,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 3135,
+            "page_view_count": 142,
+            "like_count": 149,
+            "comment_count": 18
           }
         },
         {
           "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "title": "【自己紹介】🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3010,
-            "page_view_count": 100,
-            "like_count": 86,
+            "impression_count": 2825,
+            "page_view_count": 94,
+            "like_count": 80,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 20082,
-            "page_view_count": 704,
-            "like_count": 622,
+            "impression_count": 20427,
+            "page_view_count": 711,
+            "like_count": 636,
             "comment_count": 79
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 11589,
-            "page_view_count": 139,
-            "like_count": 62,
-            "comment_count": 17
-          },
-          "latest_totals": {
-            "impression_count": 19396,
-            "page_view_count": 528,
-            "like_count": 290,
-            "comment_count": 105
           }
         },
         {
@@ -645,85 +623,107 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 1851,
-            "page_view_count": 87,
-            "like_count": 45,
-            "comment_count": 14
+            "impression_count": 2342,
+            "page_view_count": 96,
+            "like_count": 53,
+            "comment_count": 17
           },
           "latest_totals": {
-            "impression_count": 5655,
-            "page_view_count": 376,
-            "like_count": 233,
-            "comment_count": 79
+            "impression_count": 6146,
+            "page_view_count": 385,
+            "like_count": 241,
+            "comment_count": 82
           }
         },
         {
-          "note_key": "n5872b1de835d",
-          "title": " 【MF Lab.】 ✨MF 男女LAB. 男女のあいだ研究所🔍始動！｜カケルン×ミキティの共同企画",
-          "published_at": "2026-12-07T11:00:24.000Z",
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2391,
-            "page_view_count": 52,
-            "like_count": 26,
+            "impression_count": 9515,
+            "page_view_count": 94,
+            "like_count": 45,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5883,
-            "page_view_count": 252,
-            "like_count": 176,
-            "comment_count": 45
+            "impression_count": 19546,
+            "page_view_count": 536,
+            "like_count": 291,
+            "comment_count": 106
+          }
+        },
+        {
+          "note_key": "n53eb1eca7fb1",
+          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
+          "published_at": "2026-12-08T10:50:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2141,
+            "page_view_count": 81,
+            "like_count": 37,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5305,
+            "page_view_count": 284,
+            "like_count": 218,
+            "comment_count": 46
           }
         },
         {
           "note_key": "n4a5a519ed19f",
-          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "title": "【AI実験室】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 407,
+            "impression_count": 426,
             "page_view_count": 198,
-            "like_count": 24,
-            "comment_count": 24
+            "like_count": 23,
+            "comment_count": 19
           },
           "latest_totals": {
-            "impression_count": 23107,
-            "page_view_count": 1142,
-            "like_count": 367,
-            "comment_count": 139
+            "impression_count": 23179,
+            "page_view_count": 1163,
+            "like_count": 369,
+            "comment_count": 141
           }
         },
         {
-          "note_key": "nfb3b3f9ac17f",
-          "title": "【音のタネ】66歳の少年へ贈る歌🎵『夢の続きへ』✈️",
-          "published_at": "2026-12-03T10:19:18.000Z",
+          "note_key": "n0f37547f235a",
+          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
+          "published_at": "2026-12-15T11:39:24.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-16",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3456,
-            "page_view_count": 41,
-            "like_count": 22,
-            "comment_count": 2
+            "impression_count": 896,
+            "page_view_count": 38,
+            "like_count": 19,
+            "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 10811,
-            "page_view_count": 361,
-            "like_count": 260,
-            "comment_count": 67
+            "impression_count": 4273,
+            "page_view_count": 191,
+            "like_count": 162,
+            "comment_count": 44
           }
         }
       ],
@@ -735,41 +735,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-12",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 10823,
-            "page_view_count": 224,
-            "like_count": 114,
-            "comment_count": 50
+            "impression_count": 11614,
+            "page_view_count": 235,
+            "like_count": 119,
+            "comment_count": 51
           },
           "latest_totals": {
-            "impression_count": 13519,
-            "page_view_count": 380,
-            "like_count": 261,
-            "comment_count": 71
-          }
-        },
-        {
-          "note_key": "n53eb1eca7fb1",
-          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
-          "published_at": "2026-12-08T10:50:12.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 3794,
-            "page_view_count": 193,
-            "like_count": 122,
-            "comment_count": 38
-          },
-          "latest_totals": {
-            "impression_count": 5194,
-            "page_view_count": 284,
-            "like_count": 216,
-            "comment_count": 46
+            "impression_count": 14310,
+            "page_view_count": 391,
+            "like_count": 266,
+            "comment_count": 72
           }
         },
         {
@@ -779,19 +757,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-13",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2706,
-            "page_view_count": 174,
-            "like_count": 94,
-            "comment_count": 33
+            "impression_count": 2926,
+            "page_view_count": 183,
+            "like_count": 99,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4755,
-            "page_view_count": 284,
-            "like_count": 194,
-            "comment_count": 38
+            "impression_count": 4975,
+            "page_view_count": 293,
+            "like_count": 199,
+            "comment_count": 39
           }
         },
         {
@@ -801,85 +779,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-10",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3647,
-            "page_view_count": 211,
-            "like_count": 107,
+            "impression_count": 3814,
+            "page_view_count": 212,
+            "like_count": 109,
             "comment_count": 27
           },
           "latest_totals": {
-            "impression_count": 5561,
-            "page_view_count": 340,
-            "like_count": 206,
+            "impression_count": 5728,
+            "page_view_count": 341,
+            "like_count": 208,
             "comment_count": 45
           }
         },
         {
           "note_key": "n4a5a519ed19f",
-          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "title": "【AI実験室】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 407,
+            "impression_count": 426,
             "page_view_count": 198,
-            "like_count": 24,
-            "comment_count": 24
+            "like_count": 23,
+            "comment_count": 19
           },
           "latest_totals": {
-            "impression_count": 23107,
-            "page_view_count": 1142,
-            "like_count": 367,
-            "comment_count": 139
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 11589,
-            "page_view_count": 139,
-            "like_count": 62,
-            "comment_count": 17
-          },
-          "latest_totals": {
-            "impression_count": 19396,
-            "page_view_count": 528,
-            "like_count": 290,
-            "comment_count": 105
-          }
-        },
-        {
-          "note_key": "n8e6202081799",
-          "title": "✨２６人のガラスドームを見に行こう！１０６作品の小さな美術館🌸【12/8追記・11名追加】",
-          "published_at": "2026-11-23T10:39:37.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
-          },
-          "growth": {
-            "impression_count": 745,
-            "page_view_count": 70,
-            "like_count": 11,
-            "comment_count": 14
-          },
-          "latest_totals": {
-            "impression_count": 8563,
-            "page_view_count": 595,
-            "like_count": 266,
-            "comment_count": 105
+            "impression_count": 23179,
+            "page_view_count": 1163,
+            "like_count": 369,
+            "comment_count": 141
           }
         },
         {
@@ -889,63 +823,129 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 1851,
-            "page_view_count": 87,
-            "like_count": 45,
+            "impression_count": 2342,
+            "page_view_count": 96,
+            "like_count": 53,
+            "comment_count": 17
+          },
+          "latest_totals": {
+            "impression_count": 6146,
+            "page_view_count": 385,
+            "like_count": 241,
+            "comment_count": 82
+          }
+        },
+        {
+          "note_key": "n53eb1eca7fb1",
+          "title": "【ご縁】いつもありがとう💕 9人への小さな贈りもの｜冬とクリスマスのガラスドーム",
+          "published_at": "2026-12-08T10:50:12.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 2141,
+            "page_view_count": 81,
+            "like_count": 37,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5305,
+            "page_view_count": 284,
+            "like_count": 218,
+            "comment_count": 46
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 1914,
+            "page_view_count": 82,
+            "like_count": 81,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 3135,
+            "page_view_count": 142,
+            "like_count": 149,
+            "comment_count": 18
+          }
+        },
+        {
+          "note_key": "n8e6202081799",
+          "title": "✨２６人のガラスドームを見に行こう！１０６作品の小さな美術館🌸【12/8追記・11名追加】",
+          "published_at": "2026-11-23T10:39:37.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-17"
+          },
+          "growth": {
+            "impression_count": 660,
+            "page_view_count": 61,
+            "like_count": 8,
             "comment_count": 14
           },
           "latest_totals": {
-            "impression_count": 5655,
-            "page_view_count": 376,
-            "like_count": 233,
-            "comment_count": 79
+            "impression_count": 8627,
+            "page_view_count": 597,
+            "like_count": 266,
+            "comment_count": 105
           }
         },
         {
           "note_key": "na73a32abd491",
-          "title": "🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
+          "title": "【自己紹介】🌱はじめての方へ🌱｜このnoteの歩き方✨｜2026年11月",
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 3010,
-            "page_view_count": 100,
-            "like_count": 86,
+            "impression_count": 2825,
+            "page_view_count": 94,
+            "like_count": 80,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 20082,
-            "page_view_count": 704,
-            "like_count": 622,
+            "impression_count": 20427,
+            "page_view_count": 711,
+            "like_count": 636,
             "comment_count": 79
           }
         },
         {
-          "note_key": "n5872b1de835d",
-          "title": " 【MF Lab.】 ✨MF 男女LAB. 男女のあいだ研究所🔍始動！｜カケルン×ミキティの共同企画",
-          "published_at": "2026-12-07T11:00:24.000Z",
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-08",
-            "end": "2026-12-16"
+            "start": "2026-12-10",
+            "end": "2026-12-17"
           },
           "growth": {
-            "impression_count": 2391,
-            "page_view_count": 52,
-            "like_count": 26,
+            "impression_count": 9515,
+            "page_view_count": 94,
+            "like_count": 45,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5883,
-            "page_view_count": 252,
-            "like_count": 176,
-            "comment_count": 45
+            "impression_count": 19546,
+            "page_view_count": 536,
+            "like_count": 291,
+            "comment_count": 106
           }
         }
       ]
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +72,782、PV +2,867、スキ +1,545、コメント +386。"
+      "text": "期間中にインプレッション +68,524、PV +2,636、スキ +1,426、コメント +349。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて19.9%増加。"
+      "text": "PVの増加量は前の7日間と比べて2.2%増加。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて15.2%増加。"
+      "text": "インプレッションの増加量は前の7日間と比べて3.7%増加。"
     },
     {
       "type": "top_article",
       "note_key": "n699f7a957c6f",
-      "text": "期間中もっともPVが伸びた記事は「【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄」で +224PV。"
+      "text": "期間中もっともPVが伸びた記事は「【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄」で +235PV。"
     }
   ]
 }
