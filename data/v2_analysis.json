@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-20T17:27:01Z",
+  "generated_at": "2026-12-21T21:13:45Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 82,
+    "available_snapshot_days": 83,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-12-13",
-      "end": "2026-12-20"
+      "start": "2026-12-14",
+      "end": "2026-12-21"
     },
     "latest_totals": {
-      "impression_count": 1566301,
-      "page_view_count": 63692,
-      "like_count": 43432,
-      "comment_count": 7544
+      "impression_count": 1570565,
+      "page_view_count": 63953,
+      "like_count": 43534,
+      "comment_count": 7596
     },
     "current_period_growth": {
-      "impression_count": 61452,
-      "page_view_count": 2360,
-      "like_count": 1384,
-      "comment_count": 308
+      "impression_count": 57260,
+      "page_view_count": 2393,
+      "like_count": 1368,
+      "comment_count": 328
     },
     "rates": {
-      "pv_per_impression_percent": 3.84,
-      "like_per_pv_percent": 58.64,
-      "comment_per_pv_percent": 13.05
+      "pv_per_impression_percent": 4.18,
+      "like_per_pv_percent": 57.17,
+      "comment_per_pv_percent": 13.71
     },
     "previous_period_growth": {
-      "impression_count": 67381,
-      "page_view_count": 2769,
-      "like_count": 1509,
-      "comment_count": 365
+      "impression_count": 68912,
+      "page_view_count": 2746,
+      "like_count": 1463,
+      "comment_count": 372
     },
     "period_comparison": {
       "impression_count": {
-        "current": 61452,
-        "previous": 67381,
-        "difference": -5929,
-        "change_percent": -8.8
+        "current": 57260,
+        "previous": 68912,
+        "difference": -11652,
+        "change_percent": -16.9
       },
       "page_view_count": {
-        "current": 2360,
-        "previous": 2769,
-        "difference": -409,
-        "change_percent": -14.8
+        "current": 2393,
+        "previous": 2746,
+        "difference": -353,
+        "change_percent": -12.9
       },
       "like_count": {
-        "current": 1384,
-        "previous": 1509,
-        "difference": -125,
-        "change_percent": -8.3
+        "current": 1368,
+        "previous": 1463,
+        "difference": -95,
+        "change_percent": -6.5
       },
       "comment_count": {
-        "current": 308,
-        "previous": 365,
-        "difference": -57,
-        "change_percent": -15.6
+        "current": 328,
+        "previous": 372,
+        "difference": -44,
+        "change_percent": -11.8
       }
     }
   },
   "articles": {
-    "article_count": 261,
+    "article_count": 262,
     "rankings": {
       "impression_count": [
         {
@@ -68,42 +68,20 @@
           "published_at": "2026-12-11T10:19:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 10052,
-            "page_view_count": 166,
-            "like_count": 72,
-            "comment_count": 35
+            "impression_count": 8272,
+            "page_view_count": 134,
+            "like_count": 46,
+            "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 15825,
-            "page_view_count": 407,
-            "like_count": 273,
-            "comment_count": 72
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 4841,
-            "page_view_count": 52,
-            "like_count": 18,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 20019,
-            "page_view_count": 540,
-            "like_count": 292,
-            "comment_count": 106
+            "impression_count": 16291,
+            "page_view_count": 414,
+            "like_count": 274,
+            "comment_count": 74
           }
         },
         {
@@ -113,19 +91,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3661,
-            "page_view_count": 135,
-            "like_count": 68,
-            "comment_count": 19
+            "impression_count": 3902,
+            "page_view_count": 139,
+            "like_count": 70,
+            "comment_count": 21
           },
           "latest_totals": {
-            "impression_count": 7465,
-            "page_view_count": 424,
-            "like_count": 256,
-            "comment_count": 84
+            "impression_count": 7706,
+            "page_view_count": 428,
+            "like_count": 258,
+            "comment_count": 86
           }
         },
         {
@@ -135,41 +113,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3488,
-            "page_view_count": 169,
-            "like_count": 122,
+            "impression_count": 3680,
+            "page_view_count": 174,
+            "like_count": 125,
             "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 4709,
-            "page_view_count": 229,
-            "like_count": 190,
+            "impression_count": 4901,
+            "page_view_count": 234,
+            "like_count": 193,
             "comment_count": 34
           }
         },
         {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3423,
-            "page_view_count": 218,
-            "like_count": 106,
-            "comment_count": 39
+            "impression_count": 3212,
+            "page_view_count": 49,
+            "like_count": 15,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 5472,
-            "page_view_count": 328,
-            "like_count": 206,
-            "comment_count": 44
+            "impression_count": 20191,
+            "page_view_count": 552,
+            "like_count": 293,
+            "comment_count": 106
           }
         },
         {
@@ -179,19 +157,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2729,
-            "page_view_count": 148,
-            "like_count": 100,
-            "comment_count": 21
+            "impression_count": 3153,
+            "page_view_count": 177,
+            "like_count": 114,
+            "comment_count": 26
           },
           "latest_totals": {
-            "impression_count": 3875,
-            "page_view_count": 189,
-            "like_count": 163,
-            "comment_count": 24
+            "impression_count": 4299,
+            "page_view_count": 218,
+            "like_count": 177,
+            "comment_count": 29
           }
         },
         {
@@ -200,42 +178,20 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2459,
-            "page_view_count": 71,
-            "like_count": 57,
+            "impression_count": 2378,
+            "page_view_count": 65,
+            "like_count": 60,
             "comment_count": 3
           },
           "latest_totals": {
-            "impression_count": 21212,
-            "page_view_count": 738,
-            "like_count": 648,
+            "impression_count": 21441,
+            "page_view_count": 744,
+            "like_count": 657,
             "comment_count": 81
-          }
-        },
-        {
-          "note_key": "n0f37547f235a",
-          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
-          "published_at": "2026-12-15T11:39:24.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 1938,
-            "page_view_count": 62,
-            "like_count": 36,
-            "comment_count": 6
-          },
-          "latest_totals": {
-            "impression_count": 5315,
-            "page_view_count": 215,
-            "like_count": 179,
-            "comment_count": 44
           }
         },
         {
@@ -245,19 +201,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1691,
-            "page_view_count": 105,
-            "like_count": 60,
-            "comment_count": 7
+            "impression_count": 2345,
+            "page_view_count": 186,
+            "like_count": 81,
+            "comment_count": 40
           },
           "latest_totals": {
-            "impression_count": 2843,
-            "page_view_count": 177,
-            "like_count": 144,
-            "comment_count": 14
+            "impression_count": 3497,
+            "page_view_count": 258,
+            "like_count": 165,
+            "comment_count": 47
+          }
+        },
+        {
+          "note_key": "nd0ed59d6dc32",
+          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
+          "published_at": "2026-12-12T11:03:07.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 2273,
+            "page_view_count": 132,
+            "like_count": 52,
+            "comment_count": 17
+          },
+          "latest_totals": {
+            "impression_count": 5564,
+            "page_view_count": 330,
+            "like_count": 207,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n0f37547f235a",
+          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
+          "published_at": "2026-12-15T11:39:24.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 2090,
+            "page_view_count": 63,
+            "like_count": 37,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 5467,
+            "page_view_count": 216,
+            "like_count": 180,
+            "comment_count": 44
           }
         },
         {
@@ -266,18 +266,18 @@
           "published_at": "2026-12-09T10:27:29.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1524,
-            "page_view_count": 51,
-            "like_count": 18,
-            "comment_count": 2
+            "impression_count": 1290,
+            "page_view_count": 43,
+            "like_count": 13,
+            "comment_count": 1
           },
           "latest_totals": {
-            "impression_count": 5948,
-            "page_view_count": 348,
+            "impression_count": 5999,
+            "page_view_count": 351,
             "like_count": 209,
             "comment_count": 45
           }
@@ -285,91 +285,25 @@
       ],
       "page_view_count": [
         {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
+          "note_key": "n699c2df2ab36",
+          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
+          "published_at": "2026-12-19T10:26:30.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-19",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3423,
-            "page_view_count": 218,
-            "like_count": 106,
-            "comment_count": 39
+            "impression_count": 2345,
+            "page_view_count": 186,
+            "like_count": 81,
+            "comment_count": 40
           },
           "latest_totals": {
-            "impression_count": 5472,
-            "page_view_count": 328,
-            "like_count": 206,
-            "comment_count": 44
-          }
-        },
-        {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 3488,
-            "page_view_count": 169,
-            "like_count": 122,
-            "comment_count": 32
-          },
-          "latest_totals": {
-            "impression_count": 4709,
-            "page_view_count": 229,
-            "like_count": 190,
-            "comment_count": 34
-          }
-        },
-        {
-          "note_key": "n699f7a957c6f",
-          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
-          "published_at": "2026-12-11T10:19:47.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 10052,
-            "page_view_count": 166,
-            "like_count": 72,
-            "comment_count": 35
-          },
-          "latest_totals": {
-            "impression_count": 15825,
-            "page_view_count": 407,
-            "like_count": 273,
-            "comment_count": 72
-          }
-        },
-        {
-          "note_key": "n4a5a519ed19f",
-          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
-          "published_at": "2026-11-06T10:10:00.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 410,
-            "page_view_count": 151,
-            "like_count": 21,
-            "comment_count": 15
-          },
-          "latest_totals": {
-            "impression_count": 23334,
-            "page_view_count": 1209,
-            "like_count": 377,
-            "comment_count": 144
+            "impression_count": 3497,
+            "page_view_count": 258,
+            "like_count": 165,
+            "comment_count": 47
           }
         },
         {
@@ -379,19 +313,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2729,
-            "page_view_count": 148,
-            "like_count": 100,
-            "comment_count": 21
+            "impression_count": 3153,
+            "page_view_count": 177,
+            "like_count": 114,
+            "comment_count": 26
           },
           "latest_totals": {
-            "impression_count": 3875,
-            "page_view_count": 189,
-            "like_count": 163,
-            "comment_count": 24
+            "impression_count": 4299,
+            "page_view_count": 218,
+            "like_count": 177,
+            "comment_count": 29
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-16",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 3680,
+            "page_view_count": 174,
+            "like_count": 125,
+            "comment_count": 32
+          },
+          "latest_totals": {
+            "impression_count": 4901,
+            "page_view_count": 234,
+            "like_count": 193,
+            "comment_count": 34
+          }
+        },
+        {
+          "note_key": "n4a5a519ed19f",
+          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "published_at": "2026-11-06T10:10:00.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 394,
+            "page_view_count": 142,
+            "like_count": 20,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 23365,
+            "page_view_count": 1230,
+            "like_count": 379,
+            "comment_count": 147
           }
         },
         {
@@ -401,41 +379,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3661,
-            "page_view_count": 135,
-            "like_count": 68,
-            "comment_count": 19
+            "impression_count": 3902,
+            "page_view_count": 139,
+            "like_count": 70,
+            "comment_count": 21
           },
           "latest_totals": {
-            "impression_count": 7465,
-            "page_view_count": 424,
-            "like_count": 256,
-            "comment_count": 84
+            "impression_count": 7706,
+            "page_view_count": 428,
+            "like_count": 258,
+            "comment_count": 86
           }
         },
         {
-          "note_key": "n699c2df2ab36",
-          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
-          "published_at": "2026-12-19T10:26:30.000Z",
+          "note_key": "n699f7a957c6f",
+          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
+          "published_at": "2026-12-11T10:19:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1691,
-            "page_view_count": 105,
-            "like_count": 60,
-            "comment_count": 7
+            "impression_count": 8272,
+            "page_view_count": 134,
+            "like_count": 46,
+            "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 2843,
-            "page_view_count": 177,
-            "like_count": 144,
-            "comment_count": 14
+            "impression_count": 16291,
+            "page_view_count": 414,
+            "like_count": 274,
+            "comment_count": 74
+          }
+        },
+        {
+          "note_key": "nd0ed59d6dc32",
+          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
+          "published_at": "2026-12-12T11:03:07.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 2273,
+            "page_view_count": 132,
+            "like_count": 52,
+            "comment_count": 17
+          },
+          "latest_totals": {
+            "impression_count": 5564,
+            "page_view_count": 330,
+            "like_count": 207,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 649,
+            "page_view_count": 67,
+            "like_count": 40,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 2279,
+            "page_view_count": 167,
+            "like_count": 106,
+            "comment_count": 8
           }
         },
         {
@@ -444,19 +466,19 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2459,
-            "page_view_count": 71,
-            "like_count": 57,
+            "impression_count": 2378,
+            "page_view_count": 65,
+            "like_count": 60,
             "comment_count": 3
           },
           "latest_totals": {
-            "impression_count": 21212,
-            "page_view_count": 738,
-            "like_count": 648,
+            "impression_count": 21441,
+            "page_view_count": 744,
+            "like_count": 657,
             "comment_count": 81
           }
         },
@@ -467,41 +489,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1938,
-            "page_view_count": 62,
-            "like_count": 36,
+            "impression_count": 2090,
+            "page_view_count": 63,
+            "like_count": 37,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5315,
-            "page_view_count": 215,
-            "like_count": 179,
+            "impression_count": 5467,
+            "page_view_count": 216,
+            "like_count": 180,
             "comment_count": 44
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 4841,
-            "page_view_count": 52,
-            "like_count": 18,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 20019,
-            "page_view_count": 540,
-            "like_count": 292,
-            "comment_count": 106
           }
         }
       ],
@@ -513,41 +513,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3488,
-            "page_view_count": 169,
-            "like_count": 122,
+            "impression_count": 3680,
+            "page_view_count": 174,
+            "like_count": 125,
             "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 4709,
-            "page_view_count": 229,
-            "like_count": 190,
+            "impression_count": 4901,
+            "page_view_count": 234,
+            "like_count": 193,
             "comment_count": 34
-          }
-        },
-        {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 3423,
-            "page_view_count": 218,
-            "like_count": 106,
-            "comment_count": 39
-          },
-          "latest_totals": {
-            "impression_count": 5472,
-            "page_view_count": 328,
-            "like_count": 206,
-            "comment_count": 44
           }
         },
         {
@@ -557,63 +535,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2729,
-            "page_view_count": 148,
-            "like_count": 100,
-            "comment_count": 21
+            "impression_count": 3153,
+            "page_view_count": 177,
+            "like_count": 114,
+            "comment_count": 26
           },
           "latest_totals": {
-            "impression_count": 3875,
-            "page_view_count": 189,
-            "like_count": 163,
-            "comment_count": 24
-          }
-        },
-        {
-          "note_key": "n699f7a957c6f",
-          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
-          "published_at": "2026-12-11T10:19:47.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 10052,
-            "page_view_count": 166,
-            "like_count": 72,
-            "comment_count": 35
-          },
-          "latest_totals": {
-            "impression_count": 15825,
-            "page_view_count": 407,
-            "like_count": 273,
-            "comment_count": 72
-          }
-        },
-        {
-          "note_key": "n8782341aff8e",
-          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
-          "published_at": "2026-12-14T10:42:25.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-15",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 3661,
-            "page_view_count": 135,
-            "like_count": 68,
-            "comment_count": 19
-          },
-          "latest_totals": {
-            "impression_count": 7465,
-            "page_view_count": 424,
-            "like_count": 256,
-            "comment_count": 84
+            "impression_count": 4299,
+            "page_view_count": 218,
+            "like_count": 177,
+            "comment_count": 29
           }
         },
         {
@@ -623,19 +557,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1691,
-            "page_view_count": 105,
-            "like_count": 60,
-            "comment_count": 7
+            "impression_count": 2345,
+            "page_view_count": 186,
+            "like_count": 81,
+            "comment_count": 40
           },
           "latest_totals": {
-            "impression_count": 2843,
-            "page_view_count": 177,
-            "like_count": 144,
-            "comment_count": 14
+            "impression_count": 3497,
+            "page_view_count": 258,
+            "like_count": 165,
+            "comment_count": 47
+          }
+        },
+        {
+          "note_key": "n8782341aff8e",
+          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
+          "published_at": "2026-12-14T10:42:25.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-15",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 3902,
+            "page_view_count": 139,
+            "like_count": 70,
+            "comment_count": 21
+          },
+          "latest_totals": {
+            "impression_count": 7706,
+            "page_view_count": 428,
+            "like_count": 258,
+            "comment_count": 86
           }
         },
         {
@@ -644,20 +600,86 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2459,
-            "page_view_count": 71,
-            "like_count": 57,
+            "impression_count": 2378,
+            "page_view_count": 65,
+            "like_count": 60,
             "comment_count": 3
           },
           "latest_totals": {
-            "impression_count": 21212,
-            "page_view_count": 738,
-            "like_count": 648,
+            "impression_count": 21441,
+            "page_view_count": 744,
+            "like_count": 657,
             "comment_count": 81
+          }
+        },
+        {
+          "note_key": "nd0ed59d6dc32",
+          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
+          "published_at": "2026-12-12T11:03:07.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 2273,
+            "page_view_count": 132,
+            "like_count": 52,
+            "comment_count": 17
+          },
+          "latest_totals": {
+            "impression_count": 5564,
+            "page_view_count": 330,
+            "like_count": 207,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n699f7a957c6f",
+          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
+          "published_at": "2026-12-11T10:19:47.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 8272,
+            "page_view_count": 134,
+            "like_count": 46,
+            "comment_count": 32
+          },
+          "latest_totals": {
+            "impression_count": 16291,
+            "page_view_count": 414,
+            "like_count": 274,
+            "comment_count": 74
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 649,
+            "page_view_count": 67,
+            "like_count": 40,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 2279,
+            "page_view_count": 167,
+            "like_count": 106,
+            "comment_count": 8
           }
         },
         {
@@ -667,18 +689,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1938,
-            "page_view_count": 62,
-            "like_count": 36,
+            "impression_count": 2090,
+            "page_view_count": 63,
+            "like_count": 37,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5315,
-            "page_view_count": 215,
-            "like_count": 179,
+            "impression_count": 5467,
+            "page_view_count": 216,
+            "like_count": 180,
             "comment_count": 44
           }
         },
@@ -688,66 +710,44 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 410,
-            "page_view_count": 151,
-            "like_count": 21,
-            "comment_count": 15
+            "impression_count": 394,
+            "page_view_count": 142,
+            "like_count": 20,
+            "comment_count": 16
           },
           "latest_totals": {
-            "impression_count": 23334,
-            "page_view_count": 1209,
-            "like_count": 377,
-            "comment_count": 144
-          }
-        },
-        {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 4841,
-            "page_view_count": 52,
-            "like_count": 18,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 20019,
-            "page_view_count": 540,
-            "like_count": 292,
-            "comment_count": 106
+            "impression_count": 23365,
+            "page_view_count": 1230,
+            "like_count": 379,
+            "comment_count": 147
           }
         }
       ],
       "comment_count": [
         {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
+          "note_key": "n699c2df2ab36",
+          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
+          "published_at": "2026-12-19T10:26:30.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-19",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3423,
-            "page_view_count": 218,
-            "like_count": 106,
-            "comment_count": 39
+            "impression_count": 2345,
+            "page_view_count": 186,
+            "like_count": 81,
+            "comment_count": 40
           },
           "latest_totals": {
-            "impression_count": 5472,
-            "page_view_count": 328,
-            "like_count": 206,
-            "comment_count": 44
+            "impression_count": 3497,
+            "page_view_count": 258,
+            "like_count": 165,
+            "comment_count": 47
           }
         },
         {
@@ -756,20 +756,20 @@
           "published_at": "2026-12-11T10:19:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 10052,
-            "page_view_count": 166,
-            "like_count": 72,
-            "comment_count": 35
+            "impression_count": 8272,
+            "page_view_count": 134,
+            "like_count": 46,
+            "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 15825,
-            "page_view_count": 407,
-            "like_count": 273,
-            "comment_count": 72
+            "impression_count": 16291,
+            "page_view_count": 414,
+            "like_count": 274,
+            "comment_count": 74
           }
         },
         {
@@ -779,18 +779,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3488,
-            "page_view_count": 169,
-            "like_count": 122,
+            "impression_count": 3680,
+            "page_view_count": 174,
+            "like_count": 125,
             "comment_count": 32
           },
           "latest_totals": {
-            "impression_count": 4709,
-            "page_view_count": 229,
-            "like_count": 190,
+            "impression_count": 4901,
+            "page_view_count": 234,
+            "like_count": 193,
             "comment_count": 34
           }
         },
@@ -801,19 +801,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 2729,
-            "page_view_count": 148,
-            "like_count": 100,
-            "comment_count": 21
+            "impression_count": 3153,
+            "page_view_count": 177,
+            "like_count": 114,
+            "comment_count": 26
           },
           "latest_totals": {
-            "impression_count": 3875,
-            "page_view_count": 189,
-            "like_count": 163,
-            "comment_count": 24
+            "impression_count": 4299,
+            "page_view_count": 218,
+            "like_count": 177,
+            "comment_count": 29
           }
         },
         {
@@ -823,19 +823,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-15",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 3661,
-            "page_view_count": 135,
-            "like_count": 68,
-            "comment_count": 19
+            "impression_count": 3902,
+            "page_view_count": 139,
+            "like_count": 70,
+            "comment_count": 21
           },
           "latest_totals": {
-            "impression_count": 7465,
-            "page_view_count": 424,
-            "like_count": 256,
-            "comment_count": 84
+            "impression_count": 7706,
+            "page_view_count": 428,
+            "like_count": 258,
+            "comment_count": 86
+          }
+        },
+        {
+          "note_key": "nd0ed59d6dc32",
+          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
+          "published_at": "2026-12-12T11:03:07.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-14",
+            "end": "2026-12-21"
+          },
+          "growth": {
+            "impression_count": 2273,
+            "page_view_count": 132,
+            "like_count": 52,
+            "comment_count": 17
+          },
+          "latest_totals": {
+            "impression_count": 5564,
+            "page_view_count": 330,
+            "like_count": 207,
+            "comment_count": 45
           }
         },
         {
@@ -844,42 +866,20 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 410,
-            "page_view_count": 151,
-            "like_count": 21,
-            "comment_count": 15
+            "impression_count": 394,
+            "page_view_count": 142,
+            "like_count": 20,
+            "comment_count": 16
           },
           "latest_totals": {
-            "impression_count": 23334,
-            "page_view_count": 1209,
-            "like_count": 377,
-            "comment_count": 144
-          }
-        },
-        {
-          "note_key": "n699c2df2ab36",
-          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
-          "published_at": "2026-12-19T10:26:30.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-20"
-          },
-          "growth": {
-            "impression_count": 1691,
-            "page_view_count": 105,
-            "like_count": 60,
-            "comment_count": 7
-          },
-          "latest_totals": {
-            "impression_count": 2843,
-            "page_view_count": 177,
-            "like_count": 144,
-            "comment_count": 14
+            "impression_count": 23365,
+            "page_view_count": 1230,
+            "like_count": 379,
+            "comment_count": 147
           }
         },
         {
@@ -888,18 +888,18 @@
           "published_at": "2026-11-23T10:39:37.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-14",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 483,
-            "page_view_count": 47,
+            "impression_count": 414,
+            "page_view_count": 43,
             "like_count": 7,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 8757,
-            "page_view_count": 610,
+            "impression_count": 8777,
+            "page_view_count": 612,
             "like_count": 270,
             "comment_count": 105
           }
@@ -911,41 +911,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-16",
-            "end": "2026-12-20"
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 1938,
-            "page_view_count": 62,
-            "like_count": 36,
+            "impression_count": 2090,
+            "page_view_count": 63,
+            "like_count": 37,
             "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5315,
-            "page_view_count": 215,
-            "like_count": 179,
+            "impression_count": 5467,
+            "page_view_count": 216,
+            "like_count": 180,
             "comment_count": 44
           }
         },
         {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-13",
-            "end": "2026-12-20"
+            "start": "2026-12-20",
+            "end": "2026-12-21"
           },
           "growth": {
-            "impression_count": 4841,
-            "page_view_count": 52,
-            "like_count": 18,
-            "comment_count": 4
+            "impression_count": 649,
+            "page_view_count": 67,
+            "like_count": 40,
+            "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 20019,
-            "page_view_count": 540,
-            "like_count": 292,
-            "comment_count": 106
+            "impression_count": 2279,
+            "page_view_count": 167,
+            "like_count": 106,
+            "comment_count": 8
           }
         }
       ]
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +61,452、PV +2,360、スキ +1,384、コメント +308。"
+      "text": "期間中にインプレッション +57,260、PV +2,393、スキ +1,368、コメント +328。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて14.8%減少。"
+      "text": "PVの増加量は前の7日間と比べて12.9%減少。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて8.8%減少。"
+      "text": "インプレッションの増加量は前の7日間と比べて16.9%減少。"
     },
     {
       "type": "top_article",
-      "note_key": "nd0ed59d6dc32",
-      "text": "期間中もっともPVが伸びた記事は「 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」」で +218PV。"
+      "note_key": "n699c2df2ab36",
+      "text": "期間中もっともPVが伸びた記事は「【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨」で +186PV。"
     }
   ]
 }
