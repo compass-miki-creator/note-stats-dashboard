@@ -1,89 +1,67 @@
 {
-  "generated_at": "2026-12-24T19:02:40Z",
+  "generated_at": "2026-12-25T18:54:54Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 85,
+    "available_snapshot_days": 86,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-12-16",
-      "end": "2026-12-24"
+      "start": "2026-12-17",
+      "end": "2026-12-25"
     },
     "latest_totals": {
-      "impression_count": 1588488,
-      "page_view_count": 64645,
-      "like_count": 44078,
-      "comment_count": 7692
+      "impression_count": 1594498,
+      "page_view_count": 64886,
+      "like_count": 44261,
+      "comment_count": 7737
     },
     "current_period_growth": {
-      "impression_count": 48158,
-      "page_view_count": 2041,
-      "like_count": 1300,
-      "comment_count": 246
+      "impression_count": 47590,
+      "page_view_count": 2071,
+      "like_count": 1332,
+      "comment_count": 261
     },
     "rates": {
-      "pv_per_impression_percent": 4.24,
-      "like_per_pv_percent": 63.69,
-      "comment_per_pv_percent": 12.05
+      "pv_per_impression_percent": 4.35,
+      "like_per_pv_percent": 64.32,
+      "comment_per_pv_percent": 12.6
     },
     "previous_period_growth": {
-      "impression_count": 72782,
-      "page_view_count": 2867,
-      "like_count": 1545,
-      "comment_count": 386
+      "impression_count": 68524,
+      "page_view_count": 2636,
+      "like_count": 1426,
+      "comment_count": 349
     },
     "period_comparison": {
       "impression_count": {
-        "current": 48158,
-        "previous": 72782,
-        "difference": -24624,
-        "change_percent": -33.8
+        "current": 47590,
+        "previous": 68524,
+        "difference": -20934,
+        "change_percent": -30.5
       },
       "page_view_count": {
-        "current": 2041,
-        "previous": 2867,
-        "difference": -826,
-        "change_percent": -28.8
+        "current": 2071,
+        "previous": 2636,
+        "difference": -565,
+        "change_percent": -21.4
       },
       "like_count": {
-        "current": 1300,
-        "previous": 1545,
-        "difference": -245,
-        "change_percent": -15.9
+        "current": 1332,
+        "previous": 1426,
+        "difference": -94,
+        "change_percent": -6.6
       },
       "comment_count": {
-        "current": 246,
-        "previous": 386,
-        "difference": -140,
-        "change_percent": -36.3
+        "current": 261,
+        "previous": 349,
+        "difference": -88,
+        "change_percent": -25.2
       }
     }
   },
   "articles": {
-    "article_count": 264,
+    "article_count": 265,
     "rankings": {
       "impression_count": [
-        {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 4237,
-            "page_view_count": 192,
-            "like_count": 130,
-            "comment_count": 32
-          },
-          "latest_totals": {
-            "impression_count": 5458,
-            "page_view_count": 252,
-            "like_count": 198,
-            "comment_count": 34
-          }
-        },
         {
           "note_key": "ndadc90b3ab73",
           "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
@@ -91,41 +69,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 4161,
+            "impression_count": 4284,
             "page_view_count": 202,
-            "like_count": 125,
+            "like_count": 126,
             "comment_count": 28
           },
           "latest_totals": {
-            "impression_count": 5307,
+            "impression_count": 5430,
             "page_view_count": 243,
-            "like_count": 188,
+            "like_count": 189,
             "comment_count": 31
-          }
-        },
-        {
-          "note_key": "n699f7a957c6f",
-          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
-          "published_at": "2026-12-11T10:19:47.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 3529,
-            "page_view_count": 43,
-            "like_count": 18,
-            "comment_count": 3
-          },
-          "latest_totals": {
-            "impression_count": 17048,
-            "page_view_count": 423,
-            "like_count": 279,
-            "comment_count": 74
           }
         },
         {
@@ -135,85 +91,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 3394,
-            "page_view_count": 254,
-            "like_count": 113,
+            "impression_count": 3586,
+            "page_view_count": 257,
+            "like_count": 116,
             "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 4546,
-            "page_view_count": 326,
-            "like_count": 197,
+            "impression_count": 4738,
+            "page_view_count": 329,
+            "like_count": 200,
             "comment_count": 57
           }
         },
         {
-          "note_key": "n8782341aff8e",
-          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
-          "published_at": "2026-12-14T10:42:25.000Z",
+          "note_key": "n699f7a957c6f",
+          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
+          "published_at": "2026-12-11T10:19:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2906,
-            "page_view_count": 65,
-            "like_count": 33,
-            "comment_count": 7
+            "impression_count": 2912,
+            "page_view_count": 33,
+            "like_count": 14,
+            "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 8561,
-            "page_view_count": 441,
-            "like_count": 266,
-            "comment_count": 86
-          }
-        },
-        {
-          "note_key": "n0f37547f235a",
-          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
-          "published_at": "2026-12-15T11:39:24.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 2446,
-            "page_view_count": 69,
-            "like_count": 39,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 5823,
-            "page_view_count": 222,
-            "like_count": 182,
-            "comment_count": 46
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "【自己紹介】🌱はじめての方へ｜このnoteの歩き方✨",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 2181,
-            "page_view_count": 88,
-            "like_count": 63,
-            "comment_count": 11
-          },
-          "latest_totals": {
-            "impression_count": 22263,
-            "page_view_count": 792,
-            "like_count": 685,
-            "comment_count": 90
+            "impression_count": 17222,
+            "page_view_count": 424,
+            "like_count": 280,
+            "comment_count": 74
           }
         },
         {
@@ -223,19 +135,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1796,
-            "page_view_count": 99,
-            "like_count": 77,
-            "comment_count": 28
+            "impression_count": 2830,
+            "page_view_count": 146,
+            "like_count": 100,
+            "comment_count": 42
           },
           "latest_totals": {
-            "impression_count": 2620,
-            "page_view_count": 144,
-            "like_count": 139,
-            "comment_count": 31
+            "impression_count": 3654,
+            "page_view_count": 191,
+            "like_count": 162,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n8782341aff8e",
+          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
+          "published_at": "2026-12-14T10:42:25.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 2553,
+            "page_view_count": 56,
+            "like_count": 26,
+            "comment_count": 4
+          },
+          "latest_totals": {
+            "impression_count": 8699,
+            "page_view_count": 441,
+            "like_count": 267,
+            "comment_count": 86
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 2365,
+            "page_view_count": 110,
+            "like_count": 49,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5500,
+            "page_view_count": 252,
+            "like_count": 198,
+            "comment_count": 34
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "【自己紹介】🌱はじめての方へ｜このnoteの歩き方✨",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 2057,
+            "page_view_count": 92,
+            "like_count": 56,
+            "comment_count": 12
+          },
+          "latest_totals": {
+            "impression_count": 22484,
+            "page_view_count": 803,
+            "like_count": 692,
+            "comment_count": 91
           }
         },
         {
@@ -245,41 +223,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-20",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1760,
-            "page_view_count": 115,
-            "like_count": 80,
+            "impression_count": 1962,
+            "page_view_count": 118,
+            "like_count": 82,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3390,
-            "page_view_count": 215,
-            "like_count": 146,
+            "impression_count": 3592,
+            "page_view_count": 218,
+            "like_count": 148,
             "comment_count": 10
           }
         },
         {
-          "note_key": "ncd92ef8f9d4c",
-          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
-          "published_at": "2026-12-05T10:07:54.000Z",
+          "note_key": "n0e5a1ca30a35",
+          "title": "【音のタネ】出会ってくれてありがとう ～ Thank You for Being You ～",
+          "published_at": "2026-12-24T10:56:10.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-24",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1269,
-            "page_view_count": 32,
-            "like_count": 8,
-            "comment_count": 1
+            "impression_count": 1811,
+            "page_view_count": 99,
+            "like_count": 68,
+            "comment_count": 24
           },
           "latest_totals": {
-            "impression_count": 20665,
-            "page_view_count": 560,
-            "like_count": 298,
-            "comment_count": 106
+            "impression_count": 2792,
+            "page_view_count": 139,
+            "like_count": 134,
+            "comment_count": 28
+          }
+        },
+        {
+          "note_key": "n0f37547f235a",
+          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
+          "published_at": "2026-12-15T11:39:24.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1579,
+            "page_view_count": 31,
+            "like_count": 20,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 5852,
+            "page_view_count": 222,
+            "like_count": 182,
+            "comment_count": 46
           }
         }
       ],
@@ -291,18 +291,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 3394,
-            "page_view_count": 254,
-            "like_count": 113,
+            "impression_count": 3586,
+            "page_view_count": 257,
+            "like_count": 116,
             "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 4546,
-            "page_view_count": 326,
-            "like_count": 197,
+            "impression_count": 4738,
+            "page_view_count": 329,
+            "like_count": 200,
             "comment_count": 57
           }
         },
@@ -313,85 +313,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 4161,
+            "impression_count": 4284,
             "page_view_count": 202,
-            "like_count": 125,
+            "like_count": 126,
             "comment_count": 28
           },
           "latest_totals": {
-            "impression_count": 5307,
+            "impression_count": 5430,
             "page_view_count": 243,
-            "like_count": 188,
+            "like_count": 189,
             "comment_count": 31
-          }
-        },
-        {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 4237,
-            "page_view_count": 192,
-            "like_count": 130,
-            "comment_count": 32
-          },
-          "latest_totals": {
-            "impression_count": 5458,
-            "page_view_count": 252,
-            "like_count": 198,
-            "comment_count": 34
-          }
-        },
-        {
-          "note_key": "n1fccf6f22fe5",
-          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
-          "published_at": "2026-12-20T05:52:36.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-20",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 1760,
-            "page_view_count": 115,
-            "like_count": 80,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 3390,
-            "page_view_count": 215,
-            "like_count": 146,
-            "comment_count": 10
-          }
-        },
-        {
-          "note_key": "n4a5a519ed19f",
-          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
-          "published_at": "2026-11-06T10:10:00.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 338,
-            "page_view_count": 100,
-            "like_count": 12,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 23445,
-            "page_view_count": 1242,
-            "like_count": 379,
-            "comment_count": 147
           }
         },
         {
@@ -401,19 +335,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1796,
-            "page_view_count": 99,
-            "like_count": 77,
-            "comment_count": 28
+            "impression_count": 2830,
+            "page_view_count": 146,
+            "like_count": 100,
+            "comment_count": 42
           },
           "latest_totals": {
-            "impression_count": 2620,
-            "page_view_count": 144,
-            "like_count": 139,
-            "comment_count": 31
+            "impression_count": 3654,
+            "page_view_count": 191,
+            "like_count": 162,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1962,
+            "page_view_count": 118,
+            "like_count": 82,
+            "comment_count": 8
+          },
+          "latest_totals": {
+            "impression_count": 3592,
+            "page_view_count": 218,
+            "like_count": 148,
+            "comment_count": 10
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 2365,
+            "page_view_count": 110,
+            "like_count": 49,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5500,
+            "page_view_count": 252,
+            "like_count": 198,
+            "comment_count": 34
+          }
+        },
+        {
+          "note_key": "n0e5a1ca30a35",
+          "title": "【音のタネ】出会ってくれてありがとう ～ Thank You for Being You ～",
+          "published_at": "2026-12-24T10:56:10.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-24",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1811,
+            "page_view_count": 99,
+            "like_count": 68,
+            "comment_count": 24
+          },
+          "latest_totals": {
+            "impression_count": 2792,
+            "page_view_count": 139,
+            "like_count": 134,
+            "comment_count": 28
           }
         },
         {
@@ -422,42 +422,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2181,
-            "page_view_count": 88,
-            "like_count": 63,
-            "comment_count": 11
+            "impression_count": 2057,
+            "page_view_count": 92,
+            "like_count": 56,
+            "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 22263,
-            "page_view_count": 792,
-            "like_count": 685,
-            "comment_count": 90
+            "impression_count": 22484,
+            "page_view_count": 803,
+            "like_count": 692,
+            "comment_count": 91
           }
         },
         {
-          "note_key": "n0f37547f235a",
-          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
-          "published_at": "2026-12-15T11:39:24.000Z",
+          "note_key": "n4a5a519ed19f",
+          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2446,
-            "page_view_count": 69,
-            "like_count": 39,
-            "comment_count": 8
+            "impression_count": 295,
+            "page_view_count": 80,
+            "like_count": 11,
+            "comment_count": 6
           },
           "latest_totals": {
-            "impression_count": 5823,
-            "page_view_count": 222,
-            "like_count": 182,
-            "comment_count": 46
+            "impression_count": 23474,
+            "page_view_count": 1243,
+            "like_count": 380,
+            "comment_count": 147
           }
         },
         {
@@ -466,19 +466,19 @@
           "published_at": "2026-12-14T10:42:25.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2906,
-            "page_view_count": 65,
-            "like_count": 33,
-            "comment_count": 7
+            "impression_count": 2553,
+            "page_view_count": 56,
+            "like_count": 26,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 8561,
+            "impression_count": 8699,
             "page_view_count": 441,
-            "like_count": 266,
+            "like_count": 267,
             "comment_count": 86
           }
         },
@@ -488,46 +488,24 @@
           "published_at": "2026-12-12T11:03:07.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1051,
-            "page_view_count": 58,
-            "like_count": 14,
-            "comment_count": 8
+            "impression_count": 854,
+            "page_view_count": 50,
+            "like_count": 10,
+            "comment_count": 7
           },
           "latest_totals": {
-            "impression_count": 5806,
-            "page_view_count": 342,
-            "like_count": 208,
+            "impression_count": 5829,
+            "page_view_count": 343,
+            "like_count": 209,
             "comment_count": 46
           }
         }
       ],
       "like_count": [
-        {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 4237,
-            "page_view_count": 192,
-            "like_count": 130,
-            "comment_count": 32
-          },
-          "latest_totals": {
-            "impression_count": 5458,
-            "page_view_count": 252,
-            "like_count": 198,
-            "comment_count": 34
-          }
-        },
         {
           "note_key": "ndadc90b3ab73",
           "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
@@ -535,18 +513,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-18",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 4161,
+            "impression_count": 4284,
             "page_view_count": 202,
-            "like_count": 125,
+            "like_count": 126,
             "comment_count": 28
           },
           "latest_totals": {
-            "impression_count": 5307,
+            "impression_count": 5430,
             "page_view_count": 243,
-            "like_count": 188,
+            "like_count": 189,
             "comment_count": 31
           }
         },
@@ -557,41 +535,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 3394,
-            "page_view_count": 254,
-            "like_count": 113,
+            "impression_count": 3586,
+            "page_view_count": 257,
+            "like_count": 116,
             "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 4546,
-            "page_view_count": 326,
-            "like_count": 197,
+            "impression_count": 4738,
+            "page_view_count": 329,
+            "like_count": 200,
             "comment_count": 57
-          }
-        },
-        {
-          "note_key": "n1fccf6f22fe5",
-          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
-          "published_at": "2026-12-20T05:52:36.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-20",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 1760,
-            "page_view_count": 115,
-            "like_count": 80,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 3390,
-            "page_view_count": 215,
-            "like_count": 146,
-            "comment_count": 10
           }
         },
         {
@@ -601,19 +557,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1796,
-            "page_view_count": 99,
-            "like_count": 77,
-            "comment_count": 28
+            "impression_count": 2830,
+            "page_view_count": 146,
+            "like_count": 100,
+            "comment_count": 42
           },
           "latest_totals": {
-            "impression_count": 2620,
-            "page_view_count": 144,
-            "like_count": 139,
-            "comment_count": 31
+            "impression_count": 3654,
+            "page_view_count": 191,
+            "like_count": 162,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1962,
+            "page_view_count": 118,
+            "like_count": 82,
+            "comment_count": 8
+          },
+          "latest_totals": {
+            "impression_count": 3592,
+            "page_view_count": 218,
+            "like_count": 148,
+            "comment_count": 10
+          }
+        },
+        {
+          "note_key": "n0e5a1ca30a35",
+          "title": "【音のタネ】出会ってくれてありがとう ～ Thank You for Being You ～",
+          "published_at": "2026-12-24T10:56:10.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-24",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1811,
+            "page_view_count": 99,
+            "like_count": 68,
+            "comment_count": 24
+          },
+          "latest_totals": {
+            "impression_count": 2792,
+            "page_view_count": 139,
+            "like_count": 134,
+            "comment_count": 28
           }
         },
         {
@@ -622,64 +622,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2181,
-            "page_view_count": 88,
-            "like_count": 63,
-            "comment_count": 11
+            "impression_count": 2057,
+            "page_view_count": 92,
+            "like_count": 56,
+            "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 22263,
-            "page_view_count": 792,
-            "like_count": 685,
-            "comment_count": 90
+            "impression_count": 22484,
+            "page_view_count": 803,
+            "like_count": 692,
+            "comment_count": 91
           }
         },
         {
-          "note_key": "n0f37547f235a",
-          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
-          "published_at": "2026-12-15T11:39:24.000Z",
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2446,
-            "page_view_count": 69,
-            "like_count": 39,
-            "comment_count": 8
+            "impression_count": 2365,
+            "page_view_count": 110,
+            "like_count": 49,
+            "comment_count": 16
           },
           "latest_totals": {
-            "impression_count": 5823,
-            "page_view_count": 222,
-            "like_count": 182,
-            "comment_count": 46
-          }
-        },
-        {
-          "note_key": "n8782341aff8e",
-          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
-          "published_at": "2026-12-14T10:42:25.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 2906,
-            "page_view_count": 65,
-            "like_count": 33,
-            "comment_count": 7
-          },
-          "latest_totals": {
-            "impression_count": 8561,
-            "page_view_count": 441,
-            "like_count": 266,
-            "comment_count": 86
+            "impression_count": 5500,
+            "page_view_count": 252,
+            "like_count": 198,
+            "comment_count": 34
           }
         },
         {
@@ -689,41 +667,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 891,
-            "page_view_count": 23,
-            "like_count": 19,
-            "comment_count": 8
+            "impression_count": 1482,
+            "page_view_count": 41,
+            "like_count": 30,
+            "comment_count": 11
           },
           "latest_totals": {
-            "impression_count": 3815,
-            "page_view_count": 176,
-            "like_count": 176,
-            "comment_count": 35
+            "impression_count": 4406,
+            "page_view_count": 194,
+            "like_count": 187,
+            "comment_count": 38
           }
         },
         {
-          "note_key": "n699f7a957c6f",
-          "title": "【文字アート】今年のクリスマスは、家族でオーナメントを作ってみませんか？🎄",
-          "published_at": "2026-12-11T10:19:47.000Z",
+          "note_key": "n8782341aff8e",
+          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
+          "published_at": "2026-12-14T10:42:25.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 3529,
-            "page_view_count": 43,
-            "like_count": 18,
-            "comment_count": 3
+            "impression_count": 2553,
+            "page_view_count": 56,
+            "like_count": 26,
+            "comment_count": 4
           },
           "latest_totals": {
-            "impression_count": 17048,
-            "page_view_count": 423,
-            "like_count": 279,
-            "comment_count": 74
+            "impression_count": 8699,
+            "page_view_count": 441,
+            "like_count": 267,
+            "comment_count": 86
+          }
+        },
+        {
+          "note_key": "n0f37547f235a",
+          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
+          "published_at": "2026-12-15T11:39:24.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1579,
+            "page_view_count": 31,
+            "like_count": 20,
+            "comment_count": 2
+          },
+          "latest_totals": {
+            "impression_count": 5852,
+            "page_view_count": 222,
+            "like_count": 182,
+            "comment_count": 46
           }
         }
       ],
@@ -735,63 +735,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-19",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 3394,
-            "page_view_count": 254,
-            "like_count": 113,
+            "impression_count": 3586,
+            "page_view_count": 257,
+            "like_count": 116,
             "comment_count": 50
           },
           "latest_totals": {
-            "impression_count": 4546,
-            "page_view_count": 326,
-            "like_count": 197,
+            "impression_count": 4738,
+            "page_view_count": 329,
+            "like_count": 200,
             "comment_count": 57
-          }
-        },
-        {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 4237,
-            "page_view_count": 192,
-            "like_count": 130,
-            "comment_count": 32
-          },
-          "latest_totals": {
-            "impression_count": 5458,
-            "page_view_count": 252,
-            "like_count": 198,
-            "comment_count": 34
-          }
-        },
-        {
-          "note_key": "ndadc90b3ab73",
-          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
-          "published_at": "2026-12-18T11:05:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-18",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 4161,
-            "page_view_count": 202,
-            "like_count": 125,
-            "comment_count": 28
-          },
-          "latest_totals": {
-            "impression_count": 5307,
-            "page_view_count": 243,
-            "like_count": 188,
-            "comment_count": 31
           }
         },
         {
@@ -801,19 +757,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 1796,
-            "page_view_count": 99,
-            "like_count": 77,
+            "impression_count": 2830,
+            "page_view_count": 146,
+            "like_count": 100,
+            "comment_count": 42
+          },
+          "latest_totals": {
+            "impression_count": 3654,
+            "page_view_count": 191,
+            "like_count": 162,
+            "comment_count": 45
+          }
+        },
+        {
+          "note_key": "ndadc90b3ab73",
+          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
+          "published_at": "2026-12-18T11:05:03.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-18",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 4284,
+            "page_view_count": 202,
+            "like_count": 126,
             "comment_count": 28
           },
           "latest_totals": {
-            "impression_count": 2620,
-            "page_view_count": 144,
-            "like_count": 139,
+            "impression_count": 5430,
+            "page_view_count": 243,
+            "like_count": 189,
             "comment_count": 31
+          }
+        },
+        {
+          "note_key": "n0e5a1ca30a35",
+          "title": "【音のタネ】出会ってくれてありがとう ～ Thank You for Being You ～",
+          "published_at": "2026-12-24T10:56:10.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-24",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1811,
+            "page_view_count": 99,
+            "like_count": 68,
+            "comment_count": 24
+          },
+          "latest_totals": {
+            "impression_count": 2792,
+            "page_view_count": 139,
+            "like_count": 134,
+            "comment_count": 28
+          }
+        },
+        {
+          "note_key": "nd92aa5717acc",
+          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
+          "published_at": "2026-12-16T11:05:57.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 2365,
+            "page_view_count": 110,
+            "like_count": 49,
+            "comment_count": 16
+          },
+          "latest_totals": {
+            "impression_count": 5500,
+            "page_view_count": 252,
+            "like_count": 198,
+            "comment_count": 34
           }
         },
         {
@@ -822,108 +844,20 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
+            "start": "2026-12-17",
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 2181,
-            "page_view_count": 88,
-            "like_count": 63,
-            "comment_count": 11
+            "impression_count": 2057,
+            "page_view_count": 92,
+            "like_count": 56,
+            "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 22263,
-            "page_view_count": 792,
-            "like_count": 685,
-            "comment_count": 90
-          }
-        },
-        {
-          "note_key": "n4a5a519ed19f",
-          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
-          "published_at": "2026-11-06T10:10:00.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 338,
-            "page_view_count": 100,
-            "like_count": 12,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 23445,
-            "page_view_count": 1242,
-            "like_count": 379,
-            "comment_count": 147
-          }
-        },
-        {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 1051,
-            "page_view_count": 58,
-            "like_count": 14,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 5806,
-            "page_view_count": 342,
-            "like_count": 208,
-            "comment_count": 46
-          }
-        },
-        {
-          "note_key": "n0f37547f235a",
-          "title": "【研究所だより】✨スキタネ研究所の庭に、温室ができました🌱",
-          "published_at": "2026-12-15T11:39:24.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-16",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 2446,
-            "page_view_count": 69,
-            "like_count": 39,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 5823,
-            "page_view_count": 222,
-            "like_count": 182,
-            "comment_count": 46
-          }
-        },
-        {
-          "note_key": "n1fccf6f22fe5",
-          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
-          "published_at": "2026-12-20T05:52:36.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-20",
-            "end": "2026-12-24"
-          },
-          "growth": {
-            "impression_count": 1760,
-            "page_view_count": 115,
-            "like_count": 80,
-            "comment_count": 8
-          },
-          "latest_totals": {
-            "impression_count": 3390,
-            "page_view_count": 215,
-            "like_count": 146,
-            "comment_count": 10
+            "impression_count": 22484,
+            "page_view_count": 803,
+            "like_count": 692,
+            "comment_count": 91
           }
         },
         {
@@ -933,19 +867,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-24"
+            "end": "2026-12-25"
           },
           "growth": {
-            "impression_count": 891,
-            "page_view_count": 23,
-            "like_count": 19,
+            "impression_count": 1482,
+            "page_view_count": 41,
+            "like_count": 30,
+            "comment_count": 11
+          },
+          "latest_totals": {
+            "impression_count": 4406,
+            "page_view_count": 194,
+            "like_count": 187,
+            "comment_count": 38
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 1962,
+            "page_view_count": 118,
+            "like_count": 82,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3815,
-            "page_view_count": 176,
-            "like_count": 176,
-            "comment_count": 35
+            "impression_count": 3592,
+            "page_view_count": 218,
+            "like_count": 148,
+            "comment_count": 10
+          }
+        },
+        {
+          "note_key": "nd0ed59d6dc32",
+          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
+          "published_at": "2026-12-12T11:03:07.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 854,
+            "page_view_count": 50,
+            "like_count": 10,
+            "comment_count": 7
+          },
+          "latest_totals": {
+            "impression_count": 5829,
+            "page_view_count": 343,
+            "like_count": 209,
+            "comment_count": 46
+          }
+        },
+        {
+          "note_key": "n4a5a519ed19f",
+          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "published_at": "2026-11-06T10:10:00.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-17",
+            "end": "2026-12-25"
+          },
+          "growth": {
+            "impression_count": 295,
+            "page_view_count": 80,
+            "like_count": 11,
+            "comment_count": 6
+          },
+          "latest_totals": {
+            "impression_count": 23474,
+            "page_view_count": 1243,
+            "like_count": 380,
+            "comment_count": 147
           }
         }
       ]
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +48,158、PV +2,041、スキ +1,300、コメント +246。"
+      "text": "期間中にインプレッション +47,590、PV +2,071、スキ +1,332、コメント +261。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて28.8%減少。"
+      "text": "PVの増加量は前の7日間と比べて21.4%減少。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて33.8%減少。"
+      "text": "インプレッションの増加量は前の7日間と比べて30.5%減少。"
     },
     {
       "type": "top_article",
       "note_key": "n699c2df2ab36",
-      "text": "期間中もっともPVが伸びた記事は「【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨」で +254PV。"
+      "text": "期間中もっともPVが伸びた記事は「【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨」で +257PV。"
     }
   ]
 }
