@@ -1,89 +1,67 @@
 {
-  "generated_at": "2026-12-27T18:10:39Z",
+  "generated_at": "2026-12-28T22:50:08Z",
   "version": 1,
   "summary": {
-    "available_snapshot_days": 88,
+    "available_snapshot_days": 89,
     "comparison_type": "7_day",
     "period": {
-      "start": "2026-12-19",
-      "end": "2026-12-27"
+      "start": "2026-12-20",
+      "end": "2026-12-28"
     },
     "latest_totals": {
-      "impression_count": 1606196,
-      "page_view_count": 65326,
-      "like_count": 44546,
-      "comment_count": 7802
+      "impression_count": 1612210,
+      "page_view_count": 65607,
+      "like_count": 44682,
+      "comment_count": 7848
     },
     "current_period_growth": {
-      "impression_count": 47461,
-      "page_view_count": 1995,
-      "like_count": 1301,
-      "comment_count": 276
+      "impression_count": 45909,
+      "page_view_count": 1915,
+      "like_count": 1250,
+      "comment_count": 304
     },
     "rates": {
-      "pv_per_impression_percent": 4.2,
-      "like_per_pv_percent": 65.21,
-      "comment_per_pv_percent": 13.83
+      "pv_per_impression_percent": 4.17,
+      "like_per_pv_percent": 65.27,
+      "comment_per_pv_percent": 15.87
     },
     "previous_period_growth": {
-      "impression_count": 63284,
-      "page_view_count": 2297,
+      "impression_count": 61452,
+      "page_view_count": 2360,
       "like_count": 1384,
-      "comment_count": 317
+      "comment_count": 308
     },
     "period_comparison": {
       "impression_count": {
-        "current": 47461,
-        "previous": 63284,
-        "difference": -15823,
-        "change_percent": -25.0
+        "current": 45909,
+        "previous": 61452,
+        "difference": -15543,
+        "change_percent": -25.3
       },
       "page_view_count": {
-        "current": 1995,
-        "previous": 2297,
-        "difference": -302,
-        "change_percent": -13.1
+        "current": 1915,
+        "previous": 2360,
+        "difference": -445,
+        "change_percent": -18.9
       },
       "like_count": {
-        "current": 1301,
+        "current": 1250,
         "previous": 1384,
-        "difference": -83,
-        "change_percent": -6.0
+        "difference": -134,
+        "change_percent": -9.7
       },
       "comment_count": {
-        "current": 276,
-        "previous": 317,
-        "difference": -41,
-        "change_percent": -12.9
+        "current": 304,
+        "previous": 308,
+        "difference": -4,
+        "change_percent": -1.3
       }
     }
   },
   "articles": {
-    "article_count": 266,
+    "article_count": 267,
     "rankings": {
       "impression_count": [
-        {
-          "note_key": "n699c2df2ab36",
-          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
-          "published_at": "2026-12-19T10:26:30.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 3777,
-            "page_view_count": 271,
-            "like_count": 119,
-            "comment_count": 53
-          },
-          "latest_totals": {
-            "impression_count": 4929,
-            "page_view_count": 343,
-            "like_count": 203,
-            "comment_count": 60
-          }
-        },
         {
           "note_key": "nd3a9abc2a90d",
           "title": "【音のタネ】魔法のソリで巡る！世界のクリスマス文化と伝統の秘密🎄",
@@ -91,18 +69,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3698,
-            "page_view_count": 164,
-            "like_count": 111,
+            "impression_count": 4028,
+            "page_view_count": 169,
+            "like_count": 112,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4522,
-            "page_view_count": 209,
-            "like_count": 173,
+            "impression_count": 4852,
+            "page_view_count": 214,
+            "like_count": 174,
             "comment_count": 50
           }
         },
@@ -113,19 +91,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-25",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3106,
-            "page_view_count": 161,
-            "like_count": 116,
-            "comment_count": 36
+            "impression_count": 3915,
+            "page_view_count": 218,
+            "like_count": 132,
+            "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 3680,
-            "page_view_count": 198,
-            "like_count": 172,
-            "comment_count": 39
+            "impression_count": 4489,
+            "page_view_count": 255,
+            "like_count": 188,
+            "comment_count": 50
           }
         },
         {
@@ -135,63 +113,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-24",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3047,
-            "page_view_count": 147,
-            "like_count": 92,
-            "comment_count": 31
-          },
-          "latest_totals": {
-            "impression_count": 4028,
-            "page_view_count": 187,
-            "like_count": 158,
-            "comment_count": 35
-          }
-        },
-        {
-          "note_key": "ndadc90b3ab73",
-          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
-          "published_at": "2026-12-18T11:05:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 2698,
-            "page_view_count": 127,
-            "like_count": 60,
-            "comment_count": 14
-          },
-          "latest_totals": {
-            "impression_count": 5641,
-            "page_view_count": 260,
-            "like_count": 192,
+            "impression_count": 3372,
+            "page_view_count": 166,
+            "like_count": 96,
             "comment_count": 34
-          }
-        },
-        {
-          "note_key": "n1fccf6f22fe5",
-          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
-          "published_at": "2026-12-20T05:52:36.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-20",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 2210,
-            "page_view_count": 120,
-            "like_count": 84,
-            "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3840,
-            "page_view_count": 220,
-            "like_count": 150,
-            "comment_count": 10
+            "impression_count": 4353,
+            "page_view_count": 206,
+            "like_count": 162,
+            "comment_count": 38
           }
         },
         {
@@ -201,19 +135,85 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2160,
-            "page_view_count": 48,
-            "like_count": 37,
+            "impression_count": 2430,
+            "page_view_count": 51,
+            "like_count": 38,
             "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 5084,
-            "page_view_count": 201,
-            "like_count": 194,
+            "impression_count": 5354,
+            "page_view_count": 204,
+            "like_count": 195,
             "comment_count": 39
+          }
+        },
+        {
+          "note_key": "n1fccf6f22fe5",
+          "title": "ソラリウムだより Vol.001｜これから、どんなお話をしましょうか？",
+          "published_at": "2026-12-20T05:52:36.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 2307,
+            "page_view_count": 123,
+            "like_count": 84,
+            "comment_count": 8
+          },
+          "latest_totals": {
+            "impression_count": 3937,
+            "page_view_count": 223,
+            "like_count": 150,
+            "comment_count": 10
+          }
+        },
+        {
+          "note_key": "n699c2df2ab36",
+          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
+          "published_at": "2026-12-19T10:26:30.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 2159,
+            "page_view_count": 170,
+            "like_count": 60,
+            "comment_count": 46
+          },
+          "latest_totals": {
+            "impression_count": 5002,
+            "page_view_count": 347,
+            "like_count": 204,
+            "comment_count": 60
+          }
+        },
+        {
+          "note_key": "na73a32abd491",
+          "title": "【自己紹介】🌱はじめての方へ｜このnoteの歩き方✨",
+          "published_at": "2026-11-08T10:56:55.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 1885,
+            "page_view_count": 89,
+            "like_count": 58,
+            "comment_count": 15
+          },
+          "latest_totals": {
+            "impression_count": 23097,
+            "page_view_count": 827,
+            "like_count": 706,
+            "comment_count": 96
           }
         },
         {
@@ -222,20 +222,42 @@
           "published_at": "2026-12-11T10:19:47.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2137,
-            "page_view_count": 22,
-            "like_count": 10,
+            "impression_count": 1868,
+            "page_view_count": 20,
+            "like_count": 8,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 17519,
-            "page_view_count": 426,
+            "impression_count": 17693,
+            "page_view_count": 427,
             "like_count": 281,
             "comment_count": 74
+          }
+        },
+        {
+          "note_key": "ndadc90b3ab73",
+          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
+          "published_at": "2026-12-18T11:05:03.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 1841,
+            "page_view_count": 76,
+            "like_count": 30,
+            "comment_count": 12
+          },
+          "latest_totals": {
+            "impression_count": 5716,
+            "page_view_count": 265,
+            "like_count": 193,
+            "comment_count": 36
           }
         },
         {
@@ -244,65 +266,65 @@
           "published_at": "2026-12-14T10:42:25.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2065,
-            "page_view_count": 27,
-            "like_count": 14,
+            "impression_count": 1641,
+            "page_view_count": 21,
+            "like_count": 11,
             "comment_count": 2
           },
           "latest_totals": {
-            "impression_count": 8998,
-            "page_view_count": 444,
+            "impression_count": 9106,
+            "page_view_count": 445,
             "like_count": 267,
             "comment_count": 86
-          }
-        },
-        {
-          "note_key": "na73a32abd491",
-          "title": "【自己紹介】🌱はじめての方へ｜このnoteの歩き方✨",
-          "published_at": "2026-11-08T10:56:55.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 1946,
-            "page_view_count": 89,
-            "like_count": 60,
-            "comment_count": 12
-          },
-          "latest_totals": {
-            "impression_count": 22865,
-            "page_view_count": 813,
-            "like_count": 704,
-            "comment_count": 91
           }
         }
       ],
       "page_view_count": [
+        {
+          "note_key": "n7829304da317",
+          "title": "【音のタネ】聖なる夜に誰か出ろ！｜30年前の高級ホテル裏側とクリスマス🎄AIで作ったMV",
+          "published_at": "2026-12-25T10:58:10.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-25",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 3915,
+            "page_view_count": 218,
+            "like_count": 132,
+            "comment_count": 47
+          },
+          "latest_totals": {
+            "impression_count": 4489,
+            "page_view_count": 255,
+            "like_count": 188,
+            "comment_count": 50
+          }
+        },
         {
           "note_key": "n699c2df2ab36",
           "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
           "published_at": "2026-12-19T10:26:30.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3777,
-            "page_view_count": 271,
-            "like_count": 119,
-            "comment_count": 53
+            "impression_count": 2159,
+            "page_view_count": 170,
+            "like_count": 60,
+            "comment_count": 46
           },
           "latest_totals": {
-            "impression_count": 4929,
-            "page_view_count": 343,
-            "like_count": 203,
+            "impression_count": 5002,
+            "page_view_count": 347,
+            "like_count": 204,
             "comment_count": 60
           }
         },
@@ -313,41 +335,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3698,
-            "page_view_count": 164,
-            "like_count": 111,
+            "impression_count": 4028,
+            "page_view_count": 169,
+            "like_count": 112,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4522,
-            "page_view_count": 209,
-            "like_count": 173,
+            "impression_count": 4852,
+            "page_view_count": 214,
+            "like_count": 174,
             "comment_count": 50
-          }
-        },
-        {
-          "note_key": "n7829304da317",
-          "title": "【音のタネ】聖なる夜に誰か出ろ！｜30年前の高級ホテル裏側とクリスマス🎄AIで作ったMV",
-          "published_at": "2026-12-25T10:58:10.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-25",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 3106,
-            "page_view_count": 161,
-            "like_count": 116,
-            "comment_count": 36
-          },
-          "latest_totals": {
-            "impression_count": 3680,
-            "page_view_count": 198,
-            "like_count": 172,
-            "comment_count": 39
           }
         },
         {
@@ -357,41 +357,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-24",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3047,
-            "page_view_count": 147,
-            "like_count": 92,
-            "comment_count": 31
-          },
-          "latest_totals": {
-            "impression_count": 4028,
-            "page_view_count": 187,
-            "like_count": 158,
-            "comment_count": 35
-          }
-        },
-        {
-          "note_key": "ndadc90b3ab73",
-          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
-          "published_at": "2026-12-18T11:05:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 2698,
-            "page_view_count": 127,
-            "like_count": 60,
-            "comment_count": 14
-          },
-          "latest_totals": {
-            "impression_count": 5641,
-            "page_view_count": 260,
-            "like_count": 192,
+            "impression_count": 3372,
+            "page_view_count": 166,
+            "like_count": 96,
             "comment_count": 34
+          },
+          "latest_totals": {
+            "impression_count": 4353,
+            "page_view_count": 206,
+            "like_count": 162,
+            "comment_count": 38
           }
         },
         {
@@ -401,17 +379,17 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-20",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2210,
-            "page_view_count": 120,
+            "impression_count": 2307,
+            "page_view_count": 123,
             "like_count": 84,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3840,
-            "page_view_count": 220,
+            "impression_count": 3937,
+            "page_view_count": 223,
             "like_count": 150,
             "comment_count": 10
           }
@@ -422,42 +400,64 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 1946,
+            "impression_count": 1885,
             "page_view_count": 89,
-            "like_count": 60,
-            "comment_count": 12
+            "like_count": 58,
+            "comment_count": 15
           },
           "latest_totals": {
-            "impression_count": 22865,
-            "page_view_count": 813,
-            "like_count": 704,
-            "comment_count": 91
+            "impression_count": 23097,
+            "page_view_count": 827,
+            "like_count": 706,
+            "comment_count": 96
           }
         },
         {
-          "note_key": "n4a5a519ed19f",
-          "title": "【創作アート】✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
-          "published_at": "2026-11-06T10:10:00.000Z",
+          "note_key": "ndadc90b3ab73",
+          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
+          "published_at": "2026-12-18T11:05:03.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 246,
-            "page_view_count": 58,
-            "like_count": 6,
-            "comment_count": 4
+            "impression_count": 1841,
+            "page_view_count": 76,
+            "like_count": 30,
+            "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 23522,
-            "page_view_count": 1251,
-            "like_count": 380,
-            "comment_count": 147
+            "impression_count": 5716,
+            "page_view_count": 265,
+            "like_count": 193,
+            "comment_count": 36
+          }
+        },
+        {
+          "note_key": "n4a657a1f3809",
+          "title": "✨カレントボディ LEDマスク8週間レビュー！肌の変化と、気持ちの変化〜自分だけのケアにも挑戦🌸【PR】",
+          "published_at": "2026-12-26T22:01:19.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-27",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 1103,
+            "page_view_count": 70,
+            "like_count": 37,
+            "comment_count": 20
+          },
+          "latest_totals": {
+            "impression_count": 2735,
+            "page_view_count": 160,
+            "like_count": 125,
+            "comment_count": 30
           }
         },
         {
@@ -467,18 +467,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2160,
-            "page_view_count": 48,
-            "like_count": 37,
+            "impression_count": 2430,
+            "page_view_count": 51,
+            "like_count": 38,
             "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 5084,
-            "page_view_count": 201,
-            "like_count": 194,
+            "impression_count": 5354,
+            "page_view_count": 204,
+            "like_count": 195,
             "comment_count": 39
           }
         },
@@ -488,18 +488,18 @@
           "published_at": "2026-12-05T10:07:54.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 940,
-            "page_view_count": 46,
+            "impression_count": 845,
+            "page_view_count": 47,
             "like_count": 13,
             "comment_count": 0
           },
           "latest_totals": {
-            "impression_count": 20835,
-            "page_view_count": 586,
+            "impression_count": 20864,
+            "page_view_count": 587,
             "like_count": 305,
             "comment_count": 106
           }
@@ -507,47 +507,25 @@
       ],
       "like_count": [
         {
-          "note_key": "n699c2df2ab36",
-          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
-          "published_at": "2026-12-19T10:26:30.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 3777,
-            "page_view_count": 271,
-            "like_count": 119,
-            "comment_count": 53
-          },
-          "latest_totals": {
-            "impression_count": 4929,
-            "page_view_count": 343,
-            "like_count": 203,
-            "comment_count": 60
-          }
-        },
-        {
           "note_key": "n7829304da317",
           "title": "【音のタネ】聖なる夜に誰か出ろ！｜30年前の高級ホテル裏側とクリスマス🎄AIで作ったMV",
           "published_at": "2026-12-25T10:58:10.000Z",
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-25",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3106,
-            "page_view_count": 161,
-            "like_count": 116,
-            "comment_count": 36
+            "impression_count": 3915,
+            "page_view_count": 218,
+            "like_count": 132,
+            "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 3680,
-            "page_view_count": 198,
-            "like_count": 172,
-            "comment_count": 39
+            "impression_count": 4489,
+            "page_view_count": 255,
+            "like_count": 188,
+            "comment_count": 50
           }
         },
         {
@@ -557,18 +535,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3698,
-            "page_view_count": 164,
-            "like_count": 111,
+            "impression_count": 4028,
+            "page_view_count": 169,
+            "like_count": 112,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4522,
-            "page_view_count": 209,
-            "like_count": 173,
+            "impression_count": 4852,
+            "page_view_count": 214,
+            "like_count": 174,
             "comment_count": 50
           }
         },
@@ -579,19 +557,19 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-24",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3047,
-            "page_view_count": 147,
-            "like_count": 92,
-            "comment_count": 31
+            "impression_count": 3372,
+            "page_view_count": 166,
+            "like_count": 96,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4028,
-            "page_view_count": 187,
-            "like_count": 158,
-            "comment_count": 35
+            "impression_count": 4353,
+            "page_view_count": 206,
+            "like_count": 162,
+            "comment_count": 38
           }
         },
         {
@@ -601,63 +579,63 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-20",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2210,
-            "page_view_count": 120,
+            "impression_count": 2307,
+            "page_view_count": 123,
             "like_count": 84,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3840,
-            "page_view_count": 220,
+            "impression_count": 3937,
+            "page_view_count": 223,
             "like_count": 150,
             "comment_count": 10
           }
         },
         {
+          "note_key": "n699c2df2ab36",
+          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
+          "published_at": "2026-12-19T10:26:30.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 2159,
+            "page_view_count": 170,
+            "like_count": 60,
+            "comment_count": 46
+          },
+          "latest_totals": {
+            "impression_count": 5002,
+            "page_view_count": 347,
+            "like_count": 204,
+            "comment_count": 60
+          }
+        },
+        {
           "note_key": "na73a32abd491",
           "title": "【自己紹介】🌱はじめての方へ｜このnoteの歩き方✨",
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 1946,
+            "impression_count": 1885,
             "page_view_count": 89,
-            "like_count": 60,
-            "comment_count": 12
+            "like_count": 58,
+            "comment_count": 15
           },
           "latest_totals": {
-            "impression_count": 22865,
-            "page_view_count": 813,
-            "like_count": 704,
-            "comment_count": 91
-          }
-        },
-        {
-          "note_key": "ndadc90b3ab73",
-          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
-          "published_at": "2026-12-18T11:05:03.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 2698,
-            "page_view_count": 127,
-            "like_count": 60,
-            "comment_count": 14
-          },
-          "latest_totals": {
-            "impression_count": 5641,
-            "page_view_count": 260,
-            "like_count": 192,
-            "comment_count": 34
+            "impression_count": 23097,
+            "page_view_count": 827,
+            "like_count": 706,
+            "comment_count": 96
           }
         },
         {
@@ -667,89 +645,89 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2160,
-            "page_view_count": 48,
-            "like_count": 37,
+            "impression_count": 2430,
+            "page_view_count": 51,
+            "like_count": 38,
             "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 5084,
-            "page_view_count": 201,
-            "like_count": 194,
+            "impression_count": 5354,
+            "page_view_count": 204,
+            "like_count": 195,
             "comment_count": 39
           }
         },
         {
-          "note_key": "nd92aa5717acc",
-          "title": "【研究所だより】✨ メンバーシップ「ソラリウム」を始めます🌱スキタネ研究所の温室",
-          "published_at": "2026-12-16T11:05:57.000Z",
+          "note_key": "n4a657a1f3809",
+          "title": "✨カレントボディ LEDマスク8週間レビュー！肌の変化と、気持ちの変化〜自分だけのケアにも挑戦🌸【PR】",
+          "published_at": "2026-12-26T22:01:19.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-27",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 1187,
-            "page_view_count": 36,
-            "like_count": 15,
-            "comment_count": 0
+            "impression_count": 1103,
+            "page_view_count": 70,
+            "like_count": 37,
+            "comment_count": 20
           },
           "latest_totals": {
-            "impression_count": 5571,
-            "page_view_count": 253,
-            "like_count": 198,
-            "comment_count": 34
+            "impression_count": 2735,
+            "page_view_count": 160,
+            "like_count": 125,
+            "comment_count": 30
           }
         },
         {
-          "note_key": "n8782341aff8e",
-          "title": "【研究所だより】30数年前のオーストラリアの記憶から、MF Lab.の誕生まで。人のつながりって面白い！｜スキのタネ研究所だより Vol.013",
-          "published_at": "2026-12-14T10:42:25.000Z",
+          "note_key": "ndadc90b3ab73",
+          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
+          "published_at": "2026-12-18T11:05:03.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2065,
-            "page_view_count": 27,
-            "like_count": 14,
-            "comment_count": 2
+            "impression_count": 1841,
+            "page_view_count": 76,
+            "like_count": 30,
+            "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 8998,
-            "page_view_count": 444,
-            "like_count": 267,
-            "comment_count": 86
+            "impression_count": 5716,
+            "page_view_count": 265,
+            "like_count": 193,
+            "comment_count": 36
+          }
+        },
+        {
+          "note_key": "ncd92ef8f9d4c",
+          "title": "【エッセイ】３０数年前のオーストラリア🇦🇺ワーホリ！ツッコミが止まらない動物たちとの日々🦘",
+          "published_at": "2026-12-05T10:07:54.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 845,
+            "page_view_count": 47,
+            "like_count": 13,
+            "comment_count": 0
+          },
+          "latest_totals": {
+            "impression_count": 20864,
+            "page_view_count": 587,
+            "like_count": 305,
+            "comment_count": 106
           }
         }
       ],
       "comment_count": [
-        {
-          "note_key": "n699c2df2ab36",
-          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
-          "published_at": "2026-12-19T10:26:30.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 3777,
-            "page_view_count": 271,
-            "like_count": 119,
-            "comment_count": 53
-          },
-          "latest_totals": {
-            "impression_count": 4929,
-            "page_view_count": 343,
-            "like_count": 203,
-            "comment_count": 60
-          }
-        },
         {
           "note_key": "nd3a9abc2a90d",
           "title": "【音のタネ】魔法のソリで巡る！世界のクリスマス文化と伝統の秘密🎄",
@@ -757,18 +735,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3698,
-            "page_view_count": 164,
-            "like_count": 111,
+            "impression_count": 4028,
+            "page_view_count": 169,
+            "like_count": 112,
             "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 4522,
-            "page_view_count": 209,
-            "like_count": 173,
+            "impression_count": 4852,
+            "page_view_count": 214,
+            "like_count": 174,
             "comment_count": 50
           }
         },
@@ -779,19 +757,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-25",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3106,
-            "page_view_count": 161,
-            "like_count": 116,
-            "comment_count": 36
+            "impression_count": 3915,
+            "page_view_count": 218,
+            "like_count": 132,
+            "comment_count": 47
           },
           "latest_totals": {
-            "impression_count": 3680,
-            "page_view_count": 198,
-            "like_count": 172,
-            "comment_count": 39
+            "impression_count": 4489,
+            "page_view_count": 255,
+            "like_count": 188,
+            "comment_count": 50
+          }
+        },
+        {
+          "note_key": "n699c2df2ab36",
+          "title": "【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨",
+          "published_at": "2026-12-19T10:26:30.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 2159,
+            "page_view_count": 170,
+            "like_count": 60,
+            "comment_count": 46
+          },
+          "latest_totals": {
+            "impression_count": 5002,
+            "page_view_count": 347,
+            "like_count": 204,
+            "comment_count": 60
           }
         },
         {
@@ -801,41 +801,41 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-24",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 3047,
-            "page_view_count": 147,
-            "like_count": 92,
-            "comment_count": 31
+            "impression_count": 3372,
+            "page_view_count": 166,
+            "like_count": 96,
+            "comment_count": 34
           },
           "latest_totals": {
-            "impression_count": 4028,
-            "page_view_count": 187,
-            "like_count": 158,
-            "comment_count": 35
+            "impression_count": 4353,
+            "page_view_count": 206,
+            "like_count": 162,
+            "comment_count": 38
           }
         },
         {
-          "note_key": "ndadc90b3ab73",
-          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
-          "published_at": "2026-12-18T11:05:03.000Z",
+          "note_key": "n4a657a1f3809",
+          "title": "✨カレントボディ LEDマスク8週間レビュー！肌の変化と、気持ちの変化〜自分だけのケアにも挑戦🌸【PR】",
+          "published_at": "2026-12-26T22:01:19.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-27",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2698,
-            "page_view_count": 127,
-            "like_count": 60,
-            "comment_count": 14
+            "impression_count": 1103,
+            "page_view_count": 70,
+            "like_count": 37,
+            "comment_count": 20
           },
           "latest_totals": {
-            "impression_count": 5641,
-            "page_view_count": 260,
-            "like_count": 192,
-            "comment_count": 34
+            "impression_count": 2735,
+            "page_view_count": 160,
+            "like_count": 125,
+            "comment_count": 30
           }
         },
         {
@@ -844,20 +844,42 @@
           "published_at": "2026-11-08T10:56:55.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 1946,
+            "impression_count": 1885,
             "page_view_count": 89,
-            "like_count": 60,
+            "like_count": 58,
+            "comment_count": 15
+          },
+          "latest_totals": {
+            "impression_count": 23097,
+            "page_view_count": 827,
+            "like_count": 706,
+            "comment_count": 96
+          }
+        },
+        {
+          "note_key": "ndadc90b3ab73",
+          "title": "✨ハッピーライティングマラソンお題#75｜ふり返ってみると、あの選択が転機だったなと思うことは？",
+          "published_at": "2026-12-18T11:05:03.000Z",
+          "status": "PUBLISHED",
+          "period": {
+            "start": "2026-12-20",
+            "end": "2026-12-28"
+          },
+          "growth": {
+            "impression_count": 1841,
+            "page_view_count": 76,
+            "like_count": 30,
             "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 22865,
-            "page_view_count": 813,
-            "like_count": 704,
-            "comment_count": 91
+            "impression_count": 5716,
+            "page_view_count": 265,
+            "like_count": 193,
+            "comment_count": 36
           }
         },
         {
@@ -867,18 +889,18 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-23",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2160,
-            "page_view_count": 48,
-            "like_count": 37,
+            "impression_count": 2430,
+            "page_view_count": 51,
+            "like_count": 38,
             "comment_count": 12
           },
           "latest_totals": {
-            "impression_count": 5084,
-            "page_view_count": 201,
-            "like_count": 194,
+            "impression_count": 5354,
+            "page_view_count": 204,
+            "like_count": 195,
             "comment_count": 39
           }
         },
@@ -889,17 +911,17 @@
           "status": "PUBLISHED",
           "period": {
             "start": "2026-12-20",
-            "end": "2026-12-27"
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 2210,
-            "page_view_count": 120,
+            "impression_count": 2307,
+            "page_view_count": 123,
             "like_count": 84,
             "comment_count": 8
           },
           "latest_totals": {
-            "impression_count": 3840,
-            "page_view_count": 220,
+            "impression_count": 3937,
+            "page_view_count": 223,
             "like_count": 150,
             "comment_count": 10
           }
@@ -910,42 +932,20 @@
           "published_at": "2026-11-06T10:10:00.000Z",
           "status": "PUBLISHED",
           "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
+            "start": "2026-12-20",
+            "end": "2026-12-28"
           },
           "growth": {
-            "impression_count": 246,
-            "page_view_count": 58,
-            "like_count": 6,
-            "comment_count": 4
+            "impression_count": 208,
+            "page_view_count": 43,
+            "like_count": 3,
+            "comment_count": 3
           },
           "latest_totals": {
-            "impression_count": 23522,
-            "page_view_count": 1251,
+            "impression_count": 23542,
+            "page_view_count": 1252,
             "like_count": 380,
             "comment_count": 147
-          }
-        },
-        {
-          "note_key": "nd0ed59d6dc32",
-          "title": " 【MF Lab.】 ✨恋人は、友達より大切でなければいけないの？｜「あり、と言える人」",
-          "published_at": "2026-12-12T11:03:07.000Z",
-          "status": "PUBLISHED",
-          "period": {
-            "start": "2026-12-19",
-            "end": "2026-12-27"
-          },
-          "growth": {
-            "impression_count": 558,
-            "page_view_count": 27,
-            "like_count": 5,
-            "comment_count": 4
-          },
-          "latest_totals": {
-            "impression_count": 5884,
-            "page_view_count": 345,
-            "like_count": 209,
-            "comment_count": 46
           }
         }
       ]
@@ -954,20 +954,20 @@
   "insights": [
     {
       "type": "period_summary",
-      "text": "期間中にインプレッション +47,461、PV +1,995、スキ +1,301、コメント +276。"
+      "text": "期間中にインプレッション +45,909、PV +1,915、スキ +1,250、コメント +304。"
     },
     {
       "type": "week_comparison",
-      "text": "PVの増加量は前の7日間と比べて13.1%減少。"
+      "text": "PVの増加量は前の7日間と比べて18.9%減少。"
     },
     {
       "type": "impression_comparison",
-      "text": "インプレッションの増加量は前の7日間と比べて25.0%減少。"
+      "text": "インプレッションの増加量は前の7日間と比べて25.3%減少。"
     },
     {
       "type": "top_article",
-      "note_key": "n699c2df2ab36",
-      "text": "期間中もっともPVが伸びた記事は「【創作アート】【42名190作品】魔法のガラスドーム美術館に16名84作品が仲間入り✨」で +271PV。"
+      "note_key": "n7829304da317",
+      "text": "期間中もっともPVが伸びた記事は「【音のタネ】聖なる夜に誰か出ろ！｜30年前の高級ホテル裏側とクリスマス🎄AIで作ったMV」で +218PV。"
     }
   ]
 }
