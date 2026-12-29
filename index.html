@@ -331,6 +331,27 @@ function renderActivityLog(){
       .ops-value { font-size:19px; }
     }
 
+    #reviewHub {border-top:3px solid var(--note-green);overflow-wrap:anywhere}
+    #reviewHub .rh-line {display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+    #reviewHub small,#rh-caption {color:var(--text-secondary);font-size:12px}
+    #reviewHub :is(input,button,select) {max-width:100%;font:inherit;font-size:13px;line-height:1.5;border:1px solid var(--border);color:var(--text-primary);background:var(--surface);padding:8px 11px;border-radius:8px}
+    #reviewHub button {cursor:pointer}
+    #reviewHub button:hover {background:var(--surface-2)}
+    #reviewHub button[aria-pressed=true],#rh-focus button {background:#116653;color:white}
+    #rh-query {flex:1;min-width:150px}
+    #rh-focus {background:var(--surface-2);border-radius:12px;padding:16px;margin:6px 0 14px}
+    #rh-focus h3 {font-size:16px;line-height:1.6}
+    #rh-focus button,#reviewHub details details {margin-top:10px}
+    #rh-rows {max-height:410px;overflow:auto}
+    #rh-rows button {width:100%;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;text-align:left;border-width:0 0 1px;border-radius:0;padding:12px 4px}
+    #rh-rows span {font-variant-numeric:tabular-nums;white-space:nowrap}
+    #rh-detail {background:var(--surface);color:var(--text-primary);width:min(640px,94vw);max-height:85vh;overflow:auto;padding:20px;border-radius:14px;border:1px solid var(--border);margin:auto}
+    #rh-detail::backdrop {background:#09261c88}
+    #rh-detail form {text-align:right}
+    #rh-body .rh-bars {display:flex;align-items:end;gap:3px;margin:12px 0;font-size:11px;overflow-x:auto}
+    #rh-body .rh-bars div {flex:1;min-width:16px;text-align:center}
+    #rh-body b {display:block;background:#92bdb3;margin:4px 0}
+    #rh-body div:nth-child(n+8) b {background:var(--note-green)}
   </style>
 </head>
 <body>
@@ -379,6 +400,35 @@ function renderActivityLog(){
 
 
 <div class="ops">
+  <section class="ops-card" id="reviewHub" aria-label="過去記事の見直し">
+    <div class="rh-line"><h2>今日やること</h2><small id="rh-source"></small></div>
+    <div id="rh-focus" aria-live="polite">記事の日次記録を読み込み中…</div>
+    <details id="rh-expand">
+      <summary>今週の候補・全記事・改題した13本を見る</summary>
+      <div class="rh-line" id="rh-tabs">
+        <button type="button">今週の候補</button><button type="button">全記事</button><button type="button">改題した13本</button>
+      </div>
+      <div class="rh-line">
+        <input type="search" id="rh-query" placeholder="記事タイトルを検索" aria-label="見直す記事を検索">
+        <select id="rh-category" aria-label="見直すカテゴリー"></select>
+        <select id="rh-sort" aria-label="見直し順"><option>おすすめ順</option><option>直近・改題後の多い順</option><option>増加幅の大きい順</option></select>
+      </div>
+      <p id="rh-caption" aria-live="polite"></p>
+      <div id="rh-rows"></div>
+      <p>記事を選ぶと日ごとの推移とスキ・コメントを確認できます。横線は記録不足です。</p>
+      <details><summary>候補の選び方と比較期間</summary>
+        <p>この欄は上の期間タブにかかわらず直近7日とその前の7日を比較します。日次ビューは初回観測から21日以上、手元のPVは公開から21日以上の記事が対象です。</p>
+        <p>直近3以上・前週の2倍以上で2日以上増加したら「再浮上」、両週とも3日以上増加したら「継続」。途中欠測時は週の両端がある場合に限り増加幅を比較し「参考」とします。再浮上、継続、参考の順で、各区分は直近の多い順です。</p>
+        <p>研究所だより Vol.001〜013 は2026年12月18日を除く前後7日間。Vol.009は書式変更もあり、数字の差を改題の効果とは断定できません。</p>
+      </details>
+      <details><summary>手元のV2集計に切り替える（任意）</summary>
+        <p>保存済みの note-dashboard.html を選ぶとこの欄だけがその日のPVに切り替わります。ファイルの集計値をメモリ内で読み、再読み込みで通常表示に戻ります。</p>
+        <input id="rh-file" type="file" accept=".html" aria-label="保存済みのV2集計"><button type="button" id="rh-reset">日次ビューに戻す</button>
+        <p id="rh-msg" role="status"></p>
+      </details>
+    </details>
+    <dialog id="rh-detail" aria-label="記事の分析"><form method="dialog"><button>閉じる ×</button></form><div id="rh-body"></div></dialog>
+  </section>
   <section id="periodAnalysis" aria-label="期間の運営分析" aria-live="polite">
     <h2>運営の振り返り</h2><p>日次集計を読み込み中…</p>
   </section>
@@ -730,6 +780,7 @@ async function loadFromRepo() {
   console.warn('Activity log load skipped', e);
 }
   
+  try {reviewHub(S);} catch(error) {console.warn('Review unavailable',error);}
   renderSummary();
   if (loaded > 0) {
     setStatus('loaded', `${loaded}ファイル読込済`);
@@ -757,7 +808,7 @@ function processFiles(files) {
       reader.readAsText(file,'UTF-8'); return;
     }
     if(!lowerName.endsWith('.csv'))return;
-    reader.onload=e2=>{ parseAndStore(file.name.replace('.csv',''), e2.target.result); renderSummary(); };
+    reader.onload=e2=>{ parseAndStore(file.name.replace('.csv',''), e2.target.result); renderSummary(); reviewHub(S); };
     reader.readAsText(file,'UTF-8');
   });
 }
@@ -791,6 +842,131 @@ function renderV2Source() {
     `GraphQL V2 元データ（独立集計 ${period?.start || '—'} → ${period?.end || '—'}）`;
   document.getElementById('v2Raw').textContent = JSON.stringify(data, null, 2);
 }
+
+// The daily view series and an optional local PV export stay separate.
+function reviewData(rows, categories) {
+  const grouped = new Map(), cats = new Map(categories.map(c=>[c.key,c.category_primary]));
+  let latest='';
+  for (const r of rows) {
+    if (!/^n[a-z0-9]+$/i.test(r.key)||!/^\d{4}-\d\d-\d\d$/.test(r.date)) continue;
+    if (latest<r.date) latest=r.date;
+    if (!grouped.has(r.key)) grouped.set(r.key,{key:r.key,p:r.date,last:'',values:new Map()});
+    const a=grouped.get(r.key);
+    if(r.date<a.p) a.p=r.date;
+    if(r.date>a.last){a.title=r.title;a.last=r.date;}
+    const values=[r.read_count,r.like_count,r.comment_count].map(v=>/^\d+$/.test(v)?Number(v):null);
+    a.values.set(r.date,a.values.has(r.date)?null:values);
+  }
+  if(!latest) return null;
+  const offset=n=>new Date(Date.parse(latest)+n*86400000).toISOString().slice(0,10);
+  const days=Array.from({length:15},(_,i)=>offset(i-14));
+  const articles=[];
+  for(const a of grouped.values()){
+    if(a.last!==latest) continue;
+    function delta(start,end){
+      const x=a.values.get(start),y=a.values.get(end);
+      if(!x||!y)return null;
+      return y.map((v,i)=>v==null||x[i]==null?null:v-x[i]);
+    }
+    const daily=days.slice(1).map((d,i)=>delta(days[i],d));
+    const w1=delta(days[0],days[7]),w2=delta(days[7],latest);
+    const gaps=days.filter(d=>a.values.get(d)?.[0]==null).length;
+    const values=days.map(d=>a.values.get(d)?.[0]).filter(Number.isFinite);
+    const active=week=>week.filter(v=>v?.[0]>0).length;
+    let kind='通常';
+    if(a.p>offset(-21)) kind='観測21日未満';
+    else if(w1?.[0]==null||w2?.[0]==null) kind='記録不足';
+    else if(values.some((v,i)=>i&&v<values[i-1])) kind='累計減少';
+    else if(w2[0]>=3&&w2[0]>=2*w1[0]&&(gaps||active(daily.slice(7))>=2)) kind=gaps?'参考':'再浮上';
+    else if(!gaps&&active(daily.slice(0,7))>=3&&active(daily.slice(7))>=3) kind='継続';
+    else if(gaps)kind='途中欠測';
+    articles.push({key:a.key,title:a.title,cat:cats.get(a.key)||'未分類',w1,w2,kind,gaps,daily,
+      series:/研究所だより.*Vol\.\s*0(?:0[1-9]|1[0-3])\b/i.test(a.title),
+      before:delta('2026-12-10','2026-12-17'),after:delta('2026-12-18','2026-12-25')});
+  }
+  return {articles,days,next:offset(7)};
+}
+const reviewHub=(()=>{
+  const el=id=>document.getElementById('rh-'+id);
+  const tabs=[...el('tabs').children], rank=a=>['再浮上','継続','参考'].indexOf(a.kind);
+  const fmt=v=>Number.isFinite(v)?v.toLocaleString('ja-JP'):'—';
+  const button=(title,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=title;b.onclick=fn;return b;};
+  const text=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e;};
+  const pair=a=>mode===2?[a.before,a.after]:[a.w1,a.w2];
+  const change=a=>pair(a).map(v=>fmt(v?.[0])).join(' → ');
+  let mode=0,local=null,standard=null,src=null,unit='';
+  function detail(a){
+    const body=el('body'),bars=text('div','');
+    bars.className='rh-bars';
+    const max=Math.max(1,...a.daily.map(d=>d?.[0]||0));
+    a.daily.forEach((d,i)=>{
+      const col=text('div',fmt(d?.[0])),bar=text('b','');
+      bar.style.height=Math.max(1,70*(d?.[0]||0)/max)+'px';
+      col.append(bar,src.days[i+1].slice(-2));bars.append(col);
+    });
+    body.replaceChildren(text('h2',a.title),text('p',src.days[1]+' 〜 '+src.days[14]+' の日別増分（'+unit+'）'),bars);
+    for(const [label,v] of [['前週',a.w1],['直近7日',a.w2],...(a.series?[['改題前',a.before],['改題後',a.after]]:[])]){
+      const i=local?2:1;
+      body.append(text('p',label+'　'+fmt(v?.[0])+' '+unit+' ／ スキ '+fmt(v?.[i])+' ／ コメント '+fmt(v?.[i+1])));
+    }
+    if(a.gaps)body.append(text('p','途中に欠測があります。週の増分は両端の記録から計算しています。'));
+    const link=text('a','noteで記事を開く ↗');
+    link.href='https://note.com/compass_m360/n/'+a.key;link.target='_blank';link.rel='noopener noreferrer';
+    body.append(link);el('detail').showModal();el('detail').scrollTop=0;
+  }
+  function draw(){
+    if(!src)return;
+    const D=src.days,q=el('query').value.trim().toLowerCase(),cat=el('category').value;
+    const order=(a,b)=>rank(a)-rank(b)||b.w2[0]-a.w2[0];
+    const all=src.articles.filter(a=>(!cat||cat===a.cat)&&a.title.toLowerCase().includes(q));
+    const candidates=all.filter(a=>rank(a)>=0).sort(order);
+    const a=candidates[0],focus=el('focus');
+    focus.replaceChildren();
+    if(new Date(Date.now()+32400000).toISOString().slice(0,10)>=src.next){
+      focus.append(text('p','集計から7日以上経っています。更新日を確認してください。'));
+    }else if(a){
+      const action=['次の研究所だよりで再紹介するか検討しましょう。','記事末のリンクから次に読んでほしい記事へ進めるか確認しましょう。','途中に欠測があります。直近の告知履歴を確認しましょう。'][rank(a)];
+      focus.append(text('h3',a.title),text('p',a.kind+'候補　前週 '+fmt(a.w1[0])+' → 直近 '+fmt(a.w2[0])+' '+unit+'　／　次の確認日 '+src.next),text('p',action),button('この記事の分析を見る',()=>detail(a)));
+    }else focus.append(text('p',all.length?'今週の見直し候補はありません。次の確認日 '+src.next:'条件に合う記事がありません。'));
+    tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(mode===i)));
+    const rows=mode===0?candidates:mode===1?all:all.filter(v=>v.series);
+    const metric=x=>pair(x)[1]?.[0]??-Infinity;
+    const diff=x=>pair(x)[0]?.[0]==null?-Infinity:metric(x)-pair(x)[0][0];
+    if(el('sort').selectedIndex===2) rows.sort((x,y)=>diff(y)-diff(x));
+    else if(el('sort').selectedIndex===1||mode===1)rows.sort((x,y)=>metric(y)-metric(x));
+    else if(mode===2)rows.sort((x,y)=>x.title.slice(-3).localeCompare(y.title.slice(-3)));
+    el('caption').textContent=rows.length+'件　'+unit+'　'+(mode===2?'2026/12/11〜17 → 12/19〜25（期間不足は — ）':D[1].slice(5)+'〜'+D[7].slice(5)+' → '+D[8].slice(5)+'〜'+D[14].slice(5));
+    el('rows').replaceChildren(...rows.map(x=>{
+      const b=button('',()=>detail(x));
+      b.append(text('div',(mode===2?'':x.kind+' ｜ ')+x.title),text('span',change(x)));return b;
+    }));
+    el('rows').scrollTop=0;
+  }
+  function bind(){
+    src=local||standard;unit=local?'PV':'ビュー';
+    if(!src){el('focus').textContent='日次記録がありません。';return;}
+    el('source').textContent=(local?'手元のV2・PV':'日次ビュー（read_count）')+' ｜ '+src.days[14]+' 集計分 ｜ '+src.articles.length+'記事';
+    el('category').replaceChildren(new Option('全カテゴリー',''),...[...new Set(src.articles.map(a=>a.cat))].sort().map(c=>new Option(c,c)));
+    el('query').value='';mode=0;draw();
+  }
+  tabs.forEach((b,i)=>b.onclick=()=>{mode=i;el('query').value='';el('category').value='';draw();});
+  for(const k of ['query','category','sort'])el(k).oninput=draw;
+  el('reset').onclick=()=>{local=null;el('file').value='';el('msg').textContent='';bind();};
+  el('file').onchange=async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{
+      if(file.size>5000000)throw Error();
+      const raw=await file.text();
+      if(el('file').files[0]!==file)return;
+      const d=JSON.parse(raw.match(/const data=(\{"days":.*\});\r?\nconst \$/)[1]);
+      const valid=v=>v===null||Array.isArray(v)&&v.length===4&&v.every(Number.isFinite);
+      if(!Array.isArray(d.days)||d.days.length!==15||![...d.days,d.next].every(v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d$/.test(v))||
+        !Array.isArray(d.articles)||!d.articles.every(a=>typeof a.title==='string'&&typeof a.cat==='string'&&typeof a.kind==='string'&&typeof a.key==='string'&&/^n[a-z0-9]+$/i.test(a.key)&&Array.isArray(a.daily)&&a.daily.length===14&&[...a.daily,a.before,a.after,a.w1,a.w2].every(valid)&&(rank(a)<0||a.w1&&a.w2)))throw Error();
+      local=d;bind();el('msg').textContent='手元のPVを表示中です。';
+    }catch{el('msg').textContent='対応する集計HTMLを読み込めませんでした。';}
+  };
+  return state=>{standard=reviewData(state.articles,state.articleClassification);if(!local)bind();};
+})();
 
 let periodAnalysis;
 function renderSummary() {
