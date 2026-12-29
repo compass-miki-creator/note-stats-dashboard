@@ -429,6 +429,20 @@ function renderActivityLog(){
     </details>
     <dialog id="rh-detail" aria-label="記事の分析"><form method="dialog"><button>閉じる ×</button></form><div id="rh-body"></div></dialog>
   </section>
+<section id="readers" class="ops-card"><details><summary style="cursor:pointer;font-size:18px;font-weight:bold">🌱 読者とのつながり ｜ コメントとスキ</summary>
+<style>
+#readers{min-width:0;line-height:1.7}#readers p{font-size:14px;margin:12px 0}#readers input,#readers select,#readers button{color:inherit;background:transparent;border:1px solid #719b8c;border-radius:8px;padding:7px;max-width:100%;margin:4px}#readers button{cursor:pointer}#rd-list{overflow:auto;max-height:440px}#rd-list button{display:grid;grid-template-columns:1.1fr 1fr 1fr;width:98%;gap:6px;text-align:left;overflow-wrap:anywhere;font-size:14px;padding:12px}#rd-list button:hover,#rd-list button:focus{background:#719b8c22}#rd-detail{overflow:auto;max-height:450px}#readers a{color:inherit;text-decoration:underline}#readers small{display:block;opacity:.85}
+</style>
+<p>① <a href="https://github.com/compass-miki-creator/note-stats-tracker/blob/main/data/interaction/readers.json" target="_blank" rel="noopener noreferrer">非公開の読者データを開く</a> → Download raw file　② ここで readers.json を選択</p>
+<input type="file" id="rd-file" accept=".json" aria-label="読者データ"><button id="rd-clear" type="button">履歴を閉じる</button>
+<p id="rd-status" role="status">この画面でのみ集計します。読者データは公開ページに保存しません。</p>
+<div hidden id="rd-main">
+<p id="rd-overview"></p>
+<details><summary>集計範囲・件数に差がある記事</summary><p>記事欄の表示総数（表示なしの場合は日次集計）と取得件数を照合。0件の記事は日次集計に基づきます。本人の返信を除き、コメント時点のプロフィールURLとスキ記録のアカウント名を照合。アカウント名の変更や再利用、削除、非表示により誤差が生じます。初回・最終は記録内の日時。反応の空白は離脱や未読を意味しません。スキは保存分のみです。</p><div id="rd-gaps"></div></details>
+<input id="rd-query" type="search" placeholder="アカウント・記事名・カテゴリー" aria-label="読者検索">
+<select id="rd-filter" aria-label="交流パターン"><option>コメントあり</option><option>コメントとスキの両方</option><option>複数記事にコメント</option><option>複数カテゴリーにコメント</option><option>直近30日にコメント</option><option>90日間コメント記録なし</option><option>コメント後にスキのみ（直近30日）</option><option>60日以上空けて再コメント</option><option>スキのみ</option><option>すべて</option></select>
+<label>初コメント月 <input type="month" id="rd-month"></label><button id="rd-reset">絞り込み解除</button>
+<p id="rd-summary"></p><div id="rd-detail"></div><div id="rd-list"></div><button id="rd-more">次の50人</button></div></details></section>
 <section class="ops-card" id="year-review">
 <style>
 #year-review{line-height:1.7;min-width:0}#year-review summary{cursor:pointer;font-weight:bold;padding:10px 0}#year-review input,#year-review select{max-width:100%;padding:6px;border:1px solid #799a91;border-radius:6px;background:transparent;color:inherit}#year-review table{width:100%;white-space:nowrap;font-size:13px}#year-review td,#year-review th{text-align:left;padding:8px;border-bottom:1px solid #899a9633;max-width:340px;white-space:normal;min-width:82px}#year-review td:first-child{min-width:155px}#year-review h3{margin-top:20px}#year-review p{margin:10px 0;font-size:14px}
@@ -1485,6 +1499,61 @@ function toggleTheme() {
   renderSummary();
 }
 
+function readerStats(data,meta){
+ if(data.version!=='readers1'||!Array.isArray(data.events)||!/^\d{4}-\d\d-\d\d$/.test(data.date))throw Error();
+ const people=new Map(),day=t=>new Date((t+32400)*1000).toISOString().slice(0,10);
+ for(const [t,id,k,c] of data.events){
+ if(!Number.isInteger(t)||!Number.isInteger(id)||!Number.isInteger(k)||![0,1].includes(c)||typeof data.users[id]!=='string')throw Error();
+ const key=data.coverage[k][0],m=meta.get(key)||{title:key,cat:'未分類'};
+ if(!people.has(id))people.set(id,{name:data.users[id],events:[]});
+ people.get(id).events.push({t,key,c,day:day(t),...m})
+ }
+ const since=(n)=>new Date(Date.parse(data.date)-(n-1)*86400000).toISOString().slice(0,10);
+ return [...people.values()].map(p=>{
+ const e=p.events.sort((a,b)=>a.t-b.t),comments=e.filter(x=>x.c),likes=e.filter(x=>!x.c),first=comments[0],last=comments.at(-1),count=new Set(comments.map(x=>x.key)).size,cats=new Set(comments.map(x=>x.cat).filter(x=>!['未分類','要確認','その他'].includes(x))),back=comments.filter((x,i)=>i&&x.t-comments[i-1].t>=5184000);
+ const modes=[!!last,!!last&&!!likes.length,count>1,cats.size>1,last?.day>=since(30),!!last&&last.day<since(90),!!last&&last.day<since(30)&&likes.at(-1)?.day>=since(30),!!back.length,!last,true];
+ return {...p,comments,likes,first,last,count,cats,back,modes}
+ }).sort((a,b)=>(b.last?.t||0)-(a.last?.t||0)||b.events.at(-1).t-a.events.at(-1).t)
+}
+(()=>{
+const q=k=>document.getElementById('rd-'+k);
+let data,people=[],filtered=[],limit=50;
+function show(p){
+ const monthly=new Map(),cats=new Map();
+ for(const x of p.events)for(const [m,k] of [[monthly,x.day.slice(0,7)],[cats,x.cat]]){if(!m.has(k))m.set(k,[0,0]);m.get(k)[x.c]++}
+ const summary=m=>[...m].map(([k,[l,c]])=>esc(k)+' '+c+' / '+l).join('　');
+ q('detail').innerHTML='<button id="rd-close">閉じる ×</button><strong>@'+esc(p.name)+'</strong><p>初コメント　'+esc(p.first?.day||'—')+' '+esc(p.first?.title)+'<br>最終コメント　'+esc(p.last?.day||'—')+' '+esc(p.last?.title)+'<br>最終スキ　'+esc(p.likes.at(-1)?.day||'—')+'</p><small>コメント / スキ</small><p>'+summary(cats)+'</p><p>'+summary(monthly)+'</p>'+[...p.events].reverse().map(x=>'<div>'+esc(x.day)+'　'+(x.c?'💬':'♡')+' '+(p.back.includes(x)?'再コメント　':'')+esc(x.cat)+' ｜ '+esc(x.title)+'</div>').join('');
+ q('close').onclick=()=>q('detail').replaceChildren();q('detail').scrollTop=0;q('detail').scrollIntoView({block:'nearest'})
+}
+function draw(more=false){
+ const s=q('query').value.trim().replace(/^@/,'').toLowerCase(),month=q('month').value;
+ if(!more){limit=50;q('detail').replaceChildren();q('list').scrollTop=0}
+ filtered=people.filter(p=>p.modes[q('filter').selectedIndex]&&(!month||p.first?.day.startsWith(month))&&(!s||p.name.toLowerCase().includes(s)||p.events.some(x=>(x.title+' '+x.cat).toLowerCase().includes(s))));
+ q('summary').textContent=filtered.length+'人 ｜ 選ぶと記事・月・カテゴリー別の履歴を表示。検索は該当者の全履歴が対象です。';
+ q('list').innerHTML=filtered.slice(0,limit).map((p,i)=>'<button data-index="'+i+'"><span>@'+esc(p.name)+'<small>'+p.count+'記事・'+p.cats.size+'分類</small></span><span>💬 '+p.comments.length+'　♡ '+p.likes.length+'<small>初 '+(p.first?.day||'—')+'</small></span><span>最終コメント<small>'+(p.last?.day||'—')+'</small></span></button>').join('');
+ q('more').hidden=filtered.length<=limit;
+}
+q('list').onclick=e=>{const b=e.target.closest('button');if(b)show(filtered[+b.dataset.index])};
+q('more').onclick=()=>{limit+=50;draw(true)};
+q('reset').onclick=()=>{q('query').value=q('month').value='';q('filter').selectedIndex=0;draw()};
+for(const k of ['query','month','filter'])q(k).oninput=()=>draw();
+let seq=0;
+q('clear').onclick=()=>{seq++;people=[];data=null;q('file').value='';q('main').hidden=true;q('reset').onclick();for(const k of ['gaps','overview','detail','list'])q(k).replaceChildren();q('status').textContent='読者履歴を閉じました。'};
+q('file').onchange=async()=>{
+ const token=++seq;
+ try{
+ const d=JSON.parse(await q('file').files[0].text());if(token!==seq)return;
+ const meta=new Map(S.articleClassification.map(x=>[x.key,{title:x.title,cat:x.category_primary||'未分類'}]));
+ for(const x of S.articles)if(!meta.has(x.key))meta.set(x.key,{title:x.title,cat:'未分類'});
+ people=readerStats(d,meta);data=d;
+ const gaps=d.coverage.filter(x=>x[1]!==x[2]),num=i=>people.filter(p=>p.modes[i]).length;
+ q('status').textContent=d.date+' 時点の保存分（自動更新なし） ｜ '+d.coverage.length+'記事中 '+(d.coverage.length-gaps.length)+'記事で件数一致（本人返信を含む照合）。スキは2026年9月6日以降の保存分。';
+ q('gaps').innerHTML=gaps.map(([k,n,m])=>'<div>'+esc(meta.get(k)?.title||k)+'　取得 '+esc(m)+' / 集計 '+esc(n)+'</div>').join('')||'件数差なし';
+ q('overview').textContent='コメント '+num(0)+'人 ｜ 両方 '+num(1)+'人 ｜ 複数記事 '+num(2)+'人 ｜ 複数カテゴリー '+num(3)+'人 ｜ 60日以上空けて再コメント '+num(7)+'人';
+ q('main').hidden=false;q('reset').onclick()
+ }catch{q('clear').onclick();q('status').textContent='読者データを読み込めません。readers.json を確認してください。'}
+};
+})();
 // ── INIT ──────────────────────────────────────────────────────────────
 window.addEventListener('DOMContentLoaded', () => {
   loadFromRepo();
