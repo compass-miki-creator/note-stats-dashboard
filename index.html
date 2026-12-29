@@ -433,7 +433,8 @@ function renderActivityLog(){
 <style>
 #readers{min-width:0;line-height:1.7}#readers p{font-size:14px;margin:12px 0}#readers input,#readers select,#readers button{color:inherit;background:transparent;border:1px solid #719b8c;border-radius:8px;padding:7px;max-width:100%;margin:4px}#readers button{cursor:pointer}#rd-list{overflow:auto;max-height:440px}#rd-list button{display:grid;grid-template-columns:1.1fr 1fr 1fr;width:98%;gap:6px;text-align:left;overflow-wrap:anywhere;font-size:14px;padding:12px}#rd-list button:hover,#rd-list button:focus{background:#719b8c22}#rd-detail{overflow:auto;max-height:450px}#readers a{color:inherit;text-decoration:underline}#readers small{display:block;opacity:.85}
 </style>
-<p>① <a href="https://github.com/compass-miki-creator/note-stats-tracker/blob/main/data/interaction/readers.json" target="_blank" rel="noopener noreferrer">非公開の読者データを開く</a> → Download raw file　② ここで readers.json を選択</p>
+<p>初回のみ <a target="_blank" rel="noopener noreferrer" href="https://github.com/compass-miki-creator/note-stats-tracker/blob/main/tools/readers-sync/README.md">Macの同期設定</a> を済ませ、Chromeでホーム内の NoteReaders → readers.json を選択。「毎回許可」が選べる場合は許可すると次回から自動で読み込みます。</p>
+<button type="button" id="rd-connect">自動読込を設定</button><button type="button" id="rd-forget">自動読込を解除</button><small id="rd-sync">初回設定後はページを開くと同期先を確認します。</small><small>手動で確認する場合</small>
 <input type="file" id="rd-file" accept=".json" aria-label="読者データ"><button id="rd-clear" type="button">履歴を閉じる</button>
 <p id="rd-status" role="status">この画面でのみ集計します。読者データは公開ページに保存しません。</p>
 <div hidden id="rd-main">
@@ -811,6 +812,7 @@ async function loadFromRepo() {
   console.warn('Activity log load skipped', e);
 }
   
+  window.dispatchEvent(new Event('reader-source-ready'));
   try {reviewHub(S);} catch(error) {console.warn('Review unavailable',error);}
   renderSummary();
   if (loaded > 0) {
@@ -1538,21 +1540,65 @@ q('more').onclick=()=>{limit+=50;draw(true)};
 q('reset').onclick=()=>{q('query').value=q('month').value='';q('filter').selectedIndex=0;draw()};
 for(const k of ['query','month','filter'])q(k).oninput=()=>draw();
 let seq=0;
-q('clear').onclick=()=>{seq++;people=[];data=null;q('file').value='';q('main').hidden=true;q('reset').onclick();for(const k of ['gaps','overview','detail','list'])q(k).replaceChildren();q('status').textContent='読者履歴を閉じました。'};
+q('clear').onclick=()=>{paused=true;currentStamp='';seq++;people=[];data=null;q('file').value='';q('main').hidden=true;q('reset').onclick();for(const k of ['gaps','overview','detail','list'])q(k).replaceChildren();q('status').textContent='読者履歴を閉じました。'};
 q('file').onchange=async()=>{
  const token=++seq;
  try{
  const d=JSON.parse(await q('file').files[0].text());if(token!==seq)return;
+ paused=true;present(d);q('sync').textContent='手動表示中';
+ }catch{q('status').textContent='読者データを読み込めません。'}
+};
+function present(d){
  const meta=new Map(S.articleClassification.map(x=>[x.key,{title:x.title,cat:x.category_primary||'未分類'}]));
  for(const x of S.articles)if(!meta.has(x.key))meta.set(x.key,{title:x.title,cat:'未分類'});
  people=readerStats(d,meta);data=d;
- const gaps=d.coverage.filter(x=>x[1]!==x[2]),num=i=>people.filter(p=>p.modes[i]).length;
- q('status').textContent=d.date+' 時点の保存分（自動更新なし） ｜ '+d.coverage.length+'記事中 '+(d.coverage.length-gaps.length)+'記事で件数一致（本人返信を含む照合）。スキは2026年9月6日以降の保存分。';
+ const gaps=d.coverage.filter(x=>x[1]!==x[2]||d.pending?.includes(x[0])),num=i=>people.filter(p=>p.modes[i]).length;
+ q('status').textContent=d.date+' 集計 ｜ 記事集計日 '+(d.articleDay||d.date)+' ｜ 再確認待ち '+(d.pending?.length||0)+'本 ｜ '+d.coverage.length+'記事中 '+(d.coverage.length-gaps.length)+'記事で件数一致（本人返信を含む照合）。スキは2026年9月6日以降の保存分。';
  q('gaps').innerHTML=gaps.map(([k,n,m])=>'<div>'+esc(meta.get(k)?.title||k)+'　取得 '+esc(m)+' / 集計 '+esc(n)+'</div>').join('')||'件数差なし';
  q('overview').textContent='コメント '+num(0)+'人 ｜ 両方 '+num(1)+'人 ｜ 複数記事 '+num(2)+'人 ｜ 複数カテゴリー '+num(3)+'人 ｜ 60日以上空けて再コメント '+num(7)+'人';
  q('main').hidden=false;q('reset').onclick()
- }catch{q('clear').onclick();q('status').textContent='読者データを読み込めません。readers.json を確認してください。'}
+}
+function savedSource(op,value){
+ return new Promise((resolve,reject)=>{
+ const r=indexedDB.open('note-reader-source',1);
+ r.onupgradeneeded=()=>r.result.createObjectStore('files');
+ r.onerror=()=>reject(r.error);
+ r.onsuccess=()=>{
+ const db=r.result,tx=db.transaction('files',op==='get'?'readonly':'readwrite'),files=tx.objectStore('files');
+ const action=op==='get'?files.get('source'):op==='put'?files.put(value,'source'):files.delete('source');
+ tx.oncomplete=()=>{db.close();resolve(action.result)};
+ tx.onabort=()=>{db.close();reject(tx.error)};
+ };
+ })
+}
+let currentStamp='',paused=false;
+async function syncReaders(force=false){
+ const token=seq;if(paused||document.hidden)return;
+ try{
+ const h=await savedSource('get');if(!h||token!==seq)return;
+ if(await h.queryPermission({mode:'read'})!=='granted'){q('connect').textContent='読み取りを再許可';q('sync').textContent='ブラウザで再許可が必要です';return}
+ const f=await h.getFile();
+ if(!force&&currentStamp===f.lastModified+':'+f.size)return;
+ const d=JSON.parse(await f.text());if(token!==seq||paused)return;
+ present(d);currentStamp=f.lastModified+':'+f.size;
+ q('sync').textContent='自動読込中 ｜ 最終確認 '+new Date().toLocaleString('ja-JP');
+ }catch{q('sync').textContent='自動読込できません。Macの同期状況とファイルの権限を確認してください。'}
+}
+q('connect').onclick=async()=>{
+ try{
+ if(!window.showOpenFilePicker){q('sync').textContent='自動読込はMacのChromeで設定してください';return}
+ let h=await savedSource('get');
+ if(!h||await h.queryPermission({mode:'read'})==='granted')[h]=await window.showOpenFilePicker({multiple:false,types:[{description:'readers.json',accept:{'application/json':['.json']}}]});
+ if(await h.requestPermission({mode:'read'})!=='granted')return;
+ const d=JSON.parse(await (await h.getFile()).text());readerStats(d,new Map());
+ await savedSource('put',h);paused=false;seq++;q('connect').textContent='同期先を変更';await syncReaders(true)
+ }catch(e){if(e.name!=='AbortError')q('sync').textContent='同期先を保存できません。readers.json を確認してください。'}
 };
+q('forget').onclick=async()=>{q('clear').onclick();await savedSource('delete');q('sync').textContent='自動読込を解除しました';q('connect').textContent='自動読込を設定'};
+window.addEventListener('reader-source-ready',()=>syncReaders(true));
+window.addEventListener('focus',()=>syncReaders());
+q('main').closest('details').addEventListener('toggle',e=>{if(e.target.open){paused=false;syncReaders(true)}});
+setInterval(()=>syncReaders(),300000);
 })();
 // ── INIT ──────────────────────────────────────────────────────────────
 window.addEventListener('DOMContentLoaded', () => {
