@@ -429,6 +429,23 @@ function renderActivityLog(){
     </details>
     <dialog id="rh-detail" aria-label="記事の分析"><form method="dialog"><button>閉じる ×</button></form><div id="rh-body"></div></dialog>
   </section>
+<section class="ops-card" id="year-review">
+<style>
+#year-review{line-height:1.7;min-width:0}#year-review summary{cursor:pointer;font-weight:bold;padding:10px 0}#year-review input,#year-review select{max-width:100%;padding:6px;border:1px solid #799a91;border-radius:6px;background:transparent;color:inherit}#year-review table{width:100%;white-space:nowrap;font-size:13px}#year-review td,#year-review th{text-align:left;padding:8px;border-bottom:1px solid #899a9633;max-width:340px;white-space:normal;min-width:82px}#year-review td:first-child{min-width:155px}#year-review h3{margin-top:20px}#year-review p{margin:10px 0;font-size:14px}
+</style>
+<details><summary>📚 年別の答え合わせ ｜ カテゴリー・公開7日後・28日推移・改題</summary>
+<label>公開年 <input type="number" id="yc-year" value="2026" min="2000" max="2100"></label>
+<label>集計最終日 <input type="date" id="yc-date"></label>
+<p>通常は日次ビュー。新指標は手元の note_metrics_v2_article_snapshots.csv を選択。ファイルはこの画面で集計し、保存しません。上の「今日やること」の切替とは独立しています。</p>
+<input type="file" accept=".csv" id="yc-file" aria-label="V2日次CSV"><button type="button" id="yc-reset">日次ビューに戻す</button>
+<p id="yc-status" role="status"></p><div id="yc-out"></div>
+<details><summary>固定記事・棚・相談や加入につながった記事を記録</summary>
+<p>このブラウザに記事ごとの設定だけを保存。固定歴は手動指定。相談・仕事・加入は記事との関係を確認できた場合のみ選択。</p>
+<select id="yc-key" aria-label="記事"></select>
+<label><input type="checkbox" id="yc-pin">固定歴あり</label>
+<select id="yc-shelf" aria-label="棚"><option>未分類</option><option>夢</option><option>求められている</option></select>
+<select id="yc-result" aria-label="交流の結果"><option>未記録</option><option>相談</option><option>仕事</option><option>加入</option></select>
+<span id="yc-save"></span></details></details></section>
   <section id="periodAnalysis" aria-label="期間の運営分析" aria-live="polite">
     <h2>運営の振り返り</h2><p>日次集計を読み込み中…</p>
   </section>
@@ -886,6 +903,62 @@ function reviewData(rows, categories) {
   }
   return {articles,days,next:offset(7)};
 }
+function yearCheck(rows,cats,flags,end,year){
+ const shift=(d,n)=>new Date(Date.parse(d)+86400000*n).toISOString().slice(0,10), days=new Map(),cat=new Map(cats.map(c=>[c.key,c.category_primary]));
+ for(const [d,k,t,p,v,i,c] of rows){
+ if(!/^n[a-z0-9]+$/i.test(k)||!/^\d{4}-\d\d-\d\d$/.test(d)||d>end||!Number.isFinite(v))continue;
+ if(!days.has(d))days.set(d,new Map());
+ days.get(d).set(k,{k,t,p,v,i,c,cat:cat.get(k)||'未分類',...flags[k]});
+ }
+ const list=d=>[...(days.get(d)||new Map()).values()],latest=[...days.keys()].sort().pop(),all=list(latest),sum=a=>a.reduce((s,x)=>s+x,0);
+ function stats(a){
+ const v=a.map(x=>x.v).sort((a,b)=>b-a),n=v.length,total=sum(v),imp=sum(a.map(x=>x.i));
+ return [n,n?Math.round(total/n):'—',n?(v[n>>1]+v[(n-1)>>1])/2:'—',imp>0?(100*total/imp).toFixed(2)+'%':'—',total?(100*sum(v.slice(0,2))/total).toFixed(1)+'%':'—',sum(a.map(x=>x.c)),a.sort((a,b)=>b.v-a.v)[0]?.t||'—']
+ }
+ const cohort=all.filter(x=>x.p?.startsWith(year)).map(x=>({...x,d7:days.get(shift(x.p,7))?.get(x.k)})), groups=[...new Set(cohort.map(x=>x.cat))].map(c=>{
+ const a=cohort.filter(x=>x.cat===c),b=a.map(x=>x.d7).filter(Boolean);
+ return [c,...stats(a),...stats(b).slice(0,3)]});
+ const windows=[];
+ for(let j=0;j<13;j++){
+ const b=shift(end,-28*j),a=shift(b,-28);if(!days.has(b)||!days.has(a)){windows.push([shift(a,1),b,'欠測']);continue}
+ const now=list(b),fresh=now.filter(x=>x.p>a&&x.p<=b);
+ windows.push([shift(a,1),b,sum(now.map(x=>x.v))-sum(list(a).map(x=>x.v)),...stats(fresh).slice(0,3)])
+ }
+ const change=all.filter(x=>/研究所だより.*Vol\.\s*0(?:0[1-9]|1[0-3])\b/i.test(x.t)).map(x=>[x.t,...['2026-12-10','2026-12-18'].map(d=>days.get(shift(d,7))?.get(x.k)?.v-days.get(d)?.get(x.k)?.v)]);
+ return {latest,groups,windows,change,cohort,overall:stats([...cohort]),d7:stats(cohort.map(x=>x.d7).filter(Boolean)),ranking:cohort.filter(x=>!x.pin).sort((a,b)=>b.v-a.v).slice(0,10)}
+}
+const refreshYear=(()=>{
+const el=k=>document.getElementById('yc-'+k),key='note-review-flags-v1';
+let v2=null,flags={},base=[],cats=[];
+try{flags=JSON.parse(localStorage.getItem(key))||{}}catch{}
+const table=(head,rows)=>'<div style="overflow:auto;max-height:420px"><table><thead><tr>'+head.split('|').map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+esc(Number.isNaN(x)?'—':x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+function pick(){const f=flags[el('key').value]||{};el('pin').checked=!!f.pin;el('shelf').value=f.shelf||'未分類';el('result').value=f.result||'未記録'}
+function draw(){
+ const rows=v2||base;if(!rows.length)return;
+ const end=el('date').value||rows.reduce((a,r)=>a>r[0]?a:r[0],'');el('date').value=end;
+ const a=yearCheck(rows,cats,flags,end,el('year').value),unit=v2?'PV':'ビュー',list=a.cohort;
+ el('status').textContent=(a.latest||'記録なし')+' 時点 ｜ '+unit+' ｜ 対象 '+list.length+'本 ｜ 公開7日後の記録 '+a.d7[0]+'本';
+ const old=el('key').value;el('key').innerHTML=list.map(x=>'<option value="'+x.k+'">'+esc(x.t)+'</option>').join('');if(list.some(x=>x.k===old))el('key').value=old;pick();
+ const head='本数|平均|中央値|PV÷表示|上位2本占有率|コメント|最多記事',pairs=a.change.filter(r=>r.slice(1).every(Number.isFinite));
+ el('out').innerHTML='<h3>公開年別の集計</h3>'+table('対象|'+head,[['累計',...a.overall],['公開7日後',...a.d7]])+
+ '<p>累計は公開期間の差を含みます。公開7日後は公開日＋7暦日の記録のみ。PV÷表示は合計同士の比率でV2のみ。各区分3本以下は判断保留。カテゴリーは現行分類。</p>'+
+ table('カテゴリー|'+head+'|7日後本数|7日後平均|7日後中央値',a.groups)+
+ '<h3>28日ごとの推移（公開年を問わず）</h3><p>全体は累計合計の差で、記事の削除や公開範囲の変更も影響します。新作は各期間末の累計。欠測は開始前日か最終日の記録なし。</p>'+
+ table('開始|終了|全体増減|新作数|新作平均|新作中央値',a.windows)+
+ '<h3>12月18日改題の前後（2026年）</h3><p>12/11〜17と12/19〜25。両期間を比較できる '+pairs.length+'本で '+[1,2].map(j=>pairs.reduce((n,r)=>n+r[j],0)).join(' → ')+' '+unit+'。Vol.009は書式も変更。因果関係は未確定。</p>'+table('記事|変更前|変更後',a.change)+
+ '<h3>棚の構成と交流</h3>'+table('棚|本数|構成比|コメント|相談|仕事|加入',['夢','求められている','未分類'].map(s=>{let b=list.filter(x=>(x.shelf||'未分類')===s);return [s,b.length,list.length?(100*b.length/list.length).toFixed(1)+'%':'—',b.reduce((n,x)=>n+x.c,0),...['相談','仕事','加入'].map(t=>b.filter(x=>x.result===t).length)]}))+
+ '<p>相談・仕事・加入は手動で記録した記事数。各記事の主な結果を1つ集計。</p><h3>累計上位10本 ｜ 固定指定 '+list.filter(x=>x.pin).length+'本を除外</h3>'+table('記事|'+unit+'|コメント',a.ranking.map(x=>[x.t,x.v,x.c]));
+}
+el('key').onchange=pick;
+for(const k of ['pin','shelf','result'])el(k).onchange=()=>{if(!el('key').value)return;flags[el('key').value]={pin:el('pin').checked,shelf:el('shelf').value,result:el('result').value};try{localStorage.setItem(key,JSON.stringify(flags));el('save').textContent='保存済み'}catch{el('save').textContent='端末に保存できません'}draw()};
+el('date').onchange=el('year').onchange=draw;
+el('reset').onclick=()=>{v2=null;el('file').value=el('date').value='';draw()};
+el('file').onchange=async()=>{
+ try{const r=parseCSV(await el('file').files[0].text()).filter(x=>x.status==='PUBLISHED'&&x.note_key&&x.snapshot_date&&x.page_view_count&&x.impression_count).map(x=>[x.snapshot_date,x.note_key,x.title,new Date(Date.parse(x.published_at)+32400000).toISOString().slice(0,10),+x.page_view_count,+x.impression_count,+x.comment_count]);if(!r.length)throw Error();v2=r;el('date').value='';draw()}catch{el('status').textContent='V2 CSVを確認してください。前の集計を保持しています。'}
+};
+return state=>{cats=state.articleClassification;const dates=new Map(state.publicationAge.map(x=>[x.key,x.published_date]));base=state.articles.filter(x=>x.read_count!=='').map(x=>[x.date,x.key,x.title,dates.get(x.key),+x.read_count,NaN,+x.comment_count]);draw()}
+})();
+
 const reviewHub=(()=>{
   const el=id=>document.getElementById('rh-'+id);
   const tabs=[...el('tabs').children], rank=a=>['再浮上','継続','参考'].indexOf(a.kind);
@@ -965,7 +1038,7 @@ const reviewHub=(()=>{
       local=d;bind();el('msg').textContent='手元のPVを表示中です。';
     }catch{el('msg').textContent='対応する集計HTMLを読み込めませんでした。';}
   };
-  return state=>{standard=reviewData(state.articles,state.articleClassification);if(!local)bind();};
+  return state=>{try{refreshYear(state)}catch(e){console.warn(e)}standard=reviewData(state.articles,state.articleClassification);if(!local)bind();};
 })();
 
 let periodAnalysis;
